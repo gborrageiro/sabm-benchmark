@@ -1,0 +1,28 @@
+baseline,headline,signal_time,signal_price,forecast_probability,observed_outcome,brier_component,clears_order_threshold
+semantic,"Democrat Christian Menefee wins election for US House , narrowing GOP slim majority",1769920200,0.9941848517237006,0.99,1.0,0.00010000000000000018,False
+semantic,Christian Menefee Secures Victory in Texa Democrat Stronghold Special Election,1769922900,0.9941848517237006,0.99,1.0,0.00010000000000000018,False
+semantic,"Democrat Christian Menefee wins election for US House , narrowing GOP slim majority – Brandon Sun",1769925600,0.9941848517237006,0.99,1.0,0.00010000000000000018,False
+semantic,Democrat Christian Menefee wins Texas special election runoff,1769930100,0.935,0.951,1.0,0.0024010000000000043,True
+semantic,Christian Menefee Secures Special Election Victory for Texas U . S . House Seat,1769939100,0.996,0.99,1.0,0.00010000000000000018,False
+semantic,Houston Democrat Christian Menefee wins special election to complete Sylvester Turner term in Congress – The Gilmer Mirror,1769957100,0.993,0.99,1.0,0.00010000000000000018,False
+semantic,Christian Menefee victory seen as boost for Democrats in Texas,1769960700,0.993,0.99,1.0,0.00010000000000000018,False
+semantic,Christian Menefee wins election for U . S . House,1769963400,0.993,0.99,1.0,0.00010000000000000018,False
+semantic,Democrat Christian Menefee wins special U . S . House election in Texas,1769969700,0.999,0.99,1.0,0.00010000000000000018,False
+signal_blend,"Democrat Christian Menefee wins election for US House , narrowing GOP slim majority",1769920200,0.9941848517237006,0.99,1.0,0.00010000000000000018,False
+signal_blend,Christian Menefee Secures Victory in Texa Democrat Stronghold Special Election,1769922900,0.9941848517237006,0.99,1.0,0.00010000000000000018,False
+signal_blend,"Democrat Christian Menefee wins election for US House , narrowing GOP slim majority – Brandon Sun",1769925600,0.9941848517237006,0.99,1.0,0.00010000000000000018,False
+signal_blend,Democrat Christian Menefee wins Texas special election runoff,1769930100,0.935,0.9510975609756098,1.0,0.0023914485425341994,True
+signal_blend,Christian Menefee Secures Special Election Victory for Texas U . S . House Seat,1769939100,0.996,0.99,1.0,0.00010000000000000018,False
+signal_blend,Houston Democrat Christian Menefee wins special election to complete Sylvester Turner term in Congress – The Gilmer Mirror,1769957100,0.993,0.99,1.0,0.00010000000000000018,False
+signal_blend,Christian Menefee victory seen as boost for Democrats in Texas,1769960700,0.993,0.99,1.0,0.00010000000000000018,False
+signal_blend,Christian Menefee wins election for U . S . House,1769963400,0.993,0.99,1.0,0.00010000000000000018,False
+signal_blend,Democrat Christian Menefee wins special U . S . House election in Texas,1769969700,0.999,0.99,1.0,0.00010000000000000018,False
+zi,"Democrat Christian Menefee wins election for US House , narrowing GOP slim majority",1769920200,0.9941848517237006,0.99,1.0,0.00010000000000000018,False
+zi,Christian Menefee Secures Victory in Texa Democrat Stronghold Special Election,1769922900,0.9941848517237006,0.99,1.0,0.00010000000000000018,False
+zi,"Democrat Christian Menefee wins election for US House , narrowing GOP slim majority – Brandon Sun",1769925600,0.9941848517237006,0.99,1.0,0.00010000000000000018,False
+zi,Democrat Christian Menefee wins Texas special election runoff,1769930100,0.935,0.9016288352416582,1.0,0.009676886055912836,True
+zi,Christian Menefee Secures Special Election Victory for Texas U . S . House Seat,1769939100,0.996,0.99,1.0,0.00010000000000000018,False
+zi,Houston Democrat Christian Menefee wins special election to complete Sylvester Turner term in Congress – The Gilmer Mirror,1769957100,0.993,0.99,1.0,0.00010000000000000018,False
+zi,Christian Menefee victory seen as boost for Democrats in Texas,1769960700,0.993,0.99,1.0,0.00010000000000000018,False
+zi,Christian Menefee wins election for U . S . House,1769963400,0.993,0.99,1.0,0.00010000000000000018,False
+zi,Democrat Christian Menefee wins special U . S . House election in Texas,1769969700,0.999,0.99,1.0,0.00010000000000000018,False

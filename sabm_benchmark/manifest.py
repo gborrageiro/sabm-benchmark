@@ -33,11 +33,18 @@ def _coerce_artifact_spec(item: dict[str, Any]) -> ArtifactSpec:
 
 
 def _coerce_output_spec(item: dict[str, Any]) -> OutputSpec:
+    source_artifact = str(item.get("source_artifact", "")).strip()
+    source_artifacts = tuple(
+        str(value).strip()
+        for value in item.get("source_artifacts", [])
+        if str(value).strip()
+    )
     return OutputSpec(
         name=str(item["name"]).strip(),
-        source_artifact=str(item["source_artifact"]).strip(),
+        source_artifact=source_artifact,
         output_path=str(item["output_path"]).strip(),
         kind=str(item.get("kind", "copy")).strip(),
+        source_artifacts=source_artifacts,
         builder=str(item.get("builder", "copy")).strip(),
         description=str(item.get("description", "")).strip(),
         x_column=str(item.get("x_column", "")).strip(),

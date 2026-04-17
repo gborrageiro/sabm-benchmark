@@ -1,0 +1,3 @@
+timestamp,title,url,domain,sourcecountry,direction,sentiment,semantic_target,event_family_label,positive_outcome_label,winning_direction,related_market_links
+1770618600,| Election  26 | Socialist António José Seguro wins presidency – PortugalPortuguese American Journal,https://portuguese-american-journal.com/election26-socialist-antonio-jose-seguro-wins-presidency-portugal/,portuguese-american-journal.com,Portugal,win,0.95,0.99,,,,[]
+1770641100,"Portugal : Socialist Antonio José Seguro elected president , beating far right",https://www.lemonde.fr/en/international/article/2026/02/09/portugal-socialist-antonio-jose-seguro-elected-president-beating-far-right_6750290_4.html,lemonde.fr,France,win,0.95,0.99,,,,[]

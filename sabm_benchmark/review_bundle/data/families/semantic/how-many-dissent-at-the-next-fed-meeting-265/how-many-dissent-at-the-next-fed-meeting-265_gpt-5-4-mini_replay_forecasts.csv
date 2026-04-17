@@ -1,0 +1,118 @@
+baseline,headline,signal_time,signal_price,forecast_probability,observed_outcome,brier_component,clears_order_threshold
+semantic,"Asian stocks today : Markets trade mixed ahead of Fed rate cut decision ; HSI dips over 1 %, Nikkei flat adding over 40 points",1765176300,0.42,0.3893,1.0,0.37295449,True
+semantic,Asia stocks dither ahead of Fed meeting ; Japan Q3 GDP in focus,1765180800,0.35000000407936144,0.3807,1.0,0.38353248999999995,True
+semantic,S & P 500 Navigates Choppy Waters Ahead of Pivotal Federal Reserve Decision : AI and Nvidia in the Spotlight,1765211400,0.43,0.3993,1.0,0.36084049,True
+semantic,How Crypto Powers Polymarket : The Blockchain Infrastructure Behind $35B In Predictions - Grayscale Bitcoin Mini Trust ( BTC ) ( ARCA : BTC ),1765217700,0.43,0.4607,1.0,0.29084449,True
+semantic,"Stock market today : Dow , S & P 500 , Nasdaq futures climb as Nvidia jumps ahead of Fed rate meeting kickoff",1765238400,0.42,0.39,1.0,0.3721,True
+semantic,"New Zealand Dollar declines below 0 . 5800 ahead of US employment data , Fed rate decision",1765244700,0.46,0.4293,1.0,0.32569849,True
+semantic,"Bitcoin above $90 , 000 ahead of US Fed rate decision",1765256400,0.46,0.4293,1.0,0.32569849,True
+semantic,CAC 40 Remains Stationary Ahead of Fed Decisions,1765267200,0.4649058174001865,0.4342,1.0,0.3201296400000001,True
+semantic,"Sensex slides 1046 pts in 2 days , Nifty below 25 , 850 ; more downside ahead ?",1765278000,0.51,0.4793,1.0,0.27112848999999994,True
+semantic,CAC 40 Slides Again Ahead of Fed Decisions,1765281600,0.51,0.4793,1.0,0.27112848999999994,True
+semantic,"Gold price today , Tuesday , December 9 , 2025 : Gold holds above $4 , 200 ahead of Fed meeting and rate projections",1765286100,0.51,0.479,1.0,0.27144100000000004,True
+semantic,CAC40 : Tenth Consecutive Session of Stagnation as Yields Plateau Ahead of FOMC Decision,1765298700,0.4400000037333339,0.4093,1.0,0.34892649,True
+semantic,"BTC Breaks $94K Ahead Of FOMC , But This Metric Lags Price",1765320300,0.5,0.4693,1.0,0.28164248999999997,True
+semantic,NZD / USD steadies below 0 . 5800 ahead of China inflation data,1765331100,0.45,0.4193,1.0,0.33721249,True
+semantic,"Silver price today , December 10 : Rates hit $60 for the first time ahead of Fed rate decision ; Check 24K , 22K , 18K prices in your city",1765334700,0.5,0.4693,1.0,0.28164248999999997,True
+semantic,"Bitcoin Breaks $94 , 000 Ahead Of Fed Rate Cut Decision ; Ethereum , Dogecoin , XRP Rise : Analyst Hails  Great Move , Says BTC On  Bullish Trajectory  - Grayscale Bitcoin Mini Trust ( BTC ) ( ARCA : BTC )",1765336500,0.5,0.4693,1.0,0.28164248999999997,True
+semantic,"Gold inches up ahead of Fed verdict , silver powers to fresh records above $60",1765341900,0.5,0.4693,1.0,0.28164248999999997,True
+semantic,"Bitcoin Stabilizes Near $90 , 000 Ahead of FOMC Meeting : Explore the Latest Forecasts",1765348200,0.5,0.4693,1.0,0.28164248999999997,True
+semantic,USD / JPY Forecast : Markets Calm Under 157 . 00 Ahead of Fed,1765352700,0.49,0.4593,1.0,0.29235648999999997,True
+semantic,Gold steady ahead of Fed rate cut decision ; silver extends rally above $60,1765359000,0.49,0.459,1.0,0.2926809999999999,True
+semantic,"Dow S & P Nasdaq rise before Fed rate cut : US stock futures today : Dow , S & P 500 , Nasdaq climb ahead of pivotal Fed meeting with a rate cut on the line ; silver breaking records above $61",1765360800,0.49,0.4593,1.0,0.29235648999999997,True
+semantic,DAX Slids More Than 0 . 5 % In Cautious Trade Ahead Of Fed Rate Decision,1765365300,0.49,0.4593,1.0,0.29235648999999997,True
+semantic,Bitcoin Price Jumps 2 . 7 % Ahead Of Fed Rate Cut Decision Today,1765371600,0.47,0.4393,1.0,0.31438448999999996,True
+semantic,"Dow S & P 500 Nasdaq stall ahead of Fed verdict today : US stock market today : Dow , S & P 500 , Nasdaq on pause as all eyes on Fed verdict a likely rate cut ; silver tops the charts while Nvidia and Intel slip",1765383300,0.48,0.4493,1.0,0.30327048999999995,True
+semantic,Oil powers to 17 % weekly gain as West Asia war rips through the market,1772797500,0.999,0.965,1.0,0.0012250000000000021,True
+semantic,Non - Farm Payrolls Large Miss and Oil Explodes Higher to $90 – A Stagflation Cocktail Ahead of Weekend Risk,1772817300,0.999,0.948,1.0,0.002704000000000005,True
+semantic,[ Vantage Point ] The ₱90 per liter oil warning : How Gulf conflict could hit local fuel and power prices,1772846100,0.999,0.9593,1.0,0.0016564899999999966,True
+semantic,Markets Weekly Outlook - Geopolitics Overpower Fundamentals : The $150 oil warning and the rate cut dilemma,1772848800,0.999,0.9593,1.0,0.0016564899999999966,True
+semantic,Markets Weekly Outlook - Geopolitics Overpower Fundamentals : The $150 Oil Warning and Rate Cut,1772855100,0.999,0.9593,1.0,0.0016564899999999966,True
+semantic,Oil could hit $120 if West Asia conflict drags on : Infomerics Chief Economist,1772868600,0.999,0.9593,1.0,0.0016564899999999966,True
+semantic,Week Ahead : 9 March 2026,1772994600,0.999,0.9593,1.0,0.0016564899999999966,True
+semantic,Oil Prices Surge Past $100 as Iran Names New Supreme Leader,1773015300,0.999,0.959,1.0,0.001681000000000003,True
+semantic,"Nigeria Week Ahead : Equities Sink , Oil Surpasses $100 , CPI In Focus",1773195300,0.999,0.96,1.0,0.001600000000000003,True
+semantic,"Gold Slips Below $5 , 200 Ahead Of US CPI Data",1773225000,0.999,0.959,1.0,0.001681000000000003,True
+semantic,Ahead of Market : 10 things that will decide stock market action on Thursday,1773246600,0.999,0.9593,1.0,0.0016564899999999966,True
+semantic,"Dow Futures Sink 475 Points , Oil Spikes Over 7 % As Iran Warns Of $200 Price Tag And Trump Declares  We Won",1773281700,0.999,0.963,1.0,0.0013690000000000024,True
+semantic,"Dow falls nearly 600 points , oil hits $100 as Iran new leader to keep Strait of Hormuz blocked",1773329400,0.999,0.972,1.0,0.0007840000000000014,True
+semantic,"Wall Street : Clôture sa 3ème semaine de consolidation , au plus bas",1773449100,0.999,0.99,1.0,0.00010000000000000018,False
+semantic,"U . S .- Israel War With Iran : Oil Tops $100 , Kharg Island Struck , and New Supreme Leader Breaks Silence Day 14",1773489600,0.999,0.962,1.0,0.0014440000000000026,True
+signal_blend,"Asian stocks today : Markets trade mixed ahead of Fed rate cut decision ; HSI dips over 1 %, Nikkei flat adding over 40 points",1765176300,0.42,0.38926829268292684,1.0,0.3729932183224271,True
+signal_blend,Asia stocks dither ahead of Fed meeting ; Japan Q3 GDP in focus,1765180800,0.35000000407936144,0.3807317113964346,1.0,0.3834932132699888,True
+signal_blend,S & P 500 Navigates Choppy Waters Ahead of Pivotal Federal Reserve Decision : AI and Nvidia in the Spotlight,1765211400,0.43,0.39926829268292685,1.0,0.36087858417608565,True
+signal_blend,How Crypto Powers Polymarket : The Blockchain Infrastructure Behind $35B In Predictions - Grayscale Bitcoin Mini Trust ( BTC ) ( ARCA : BTC ),1765217700,0.43,0.4607317073170732,1.0,0.29081029149315885,True
+signal_blend,"Stock market today : Dow , S & P 500 , Nasdaq futures climb as Nvidia jumps ahead of Fed rate meeting kickoff",1765238400,0.42,0.38926829268292684,1.0,0.3729932183224271,True
+signal_blend,"New Zealand Dollar declines below 0 . 5800 ahead of US employment data , Fed rate decision",1765244700,0.46,0.4292682926829269,1.0,0.3257346817370612,True
+signal_blend,"Bitcoin above $90 , 000 ahead of US Fed rate decision",1765256400,0.46,0.4292682926829269,1.0,0.3257346817370612,True
+signal_blend,CAC 40 Remains Stationary Ahead of Fed Decisions,1765267200,0.4649058174001865,0.4341741100831133,1.0,0.32015893770023673,True
+signal_blend,"Sensex slides 1046 pts in 2 days , Nifty below 25 , 850 ; more downside ahead ?",1765278000,0.51,0.4792682926829268,1.0,0.27116151100535396,True
+signal_blend,CAC 40 Slides Again Ahead of Fed Decisions,1765281600,0.51,0.4792682926829268,1.0,0.27116151100535396,True
+signal_blend,"Gold price today , Tuesday , December 9 , 2025 : Gold holds above $4 , 200 ahead of Fed meeting and rate projections",1765286100,0.51,0.4792682926829268,1.0,0.27116151100535396,True
+signal_blend,CAC40 : Tenth Consecutive Session of Stagnation as Yields Plateau Ahead of FOMC Decision,1765298700,0.4400000037333339,0.4092682964162607,1.0,0.3489639456189468,True
+signal_blend,"BTC Breaks $94K Ahead Of FOMC , But This Metric Lags Price",1765320300,0.5,0.4692682926829268,1.0,0.2816761451516954,True
+signal_blend,NZD / USD steadies below 0 . 5800 ahead of China inflation data,1765331100,0.45,0.41926829268292687,1.0,0.3372493158834027,True
+signal_blend,"Silver price today , December 10 : Rates hit $60 for the first time ahead of Fed rate decision ; Check 24K , 22K , 18K prices in your city",1765334700,0.5,0.4692682926829268,1.0,0.2816761451516954,True
+signal_blend,"Bitcoin Breaks $94 , 000 Ahead Of Fed Rate Cut Decision ; Ethereum , Dogecoin , XRP Rise : Analyst Hails  Great Move , Says BTC On  Bullish Trajectory  - Grayscale Bitcoin Mini Trust ( BTC ) ( ARCA : BTC )",1765336500,0.5,0.4692682926829268,1.0,0.2816761451516954,True
+signal_blend,"Gold inches up ahead of Fed verdict , silver powers to fresh records above $60",1765341900,0.5,0.4692682926829268,1.0,0.2816761451516954,True
+signal_blend,"Bitcoin Stabilizes Near $90 , 000 Ahead of FOMC Meeting : Explore the Latest Forecasts",1765348200,0.5,0.4692682926829268,1.0,0.2816761451516954,True
+signal_blend,USD / JPY Forecast : Markets Calm Under 157 . 00 Ahead of Fed,1765352700,0.49,0.4592682926829268,1.0,0.2923907792980369,True
+signal_blend,Gold steady ahead of Fed rate cut decision ; silver extends rally above $60,1765359000,0.49,0.4592682926829268,1.0,0.2923907792980369,True
+signal_blend,"Dow S & P Nasdaq rise before Fed rate cut : US stock futures today : Dow , S & P 500 , Nasdaq climb ahead of pivotal Fed meeting with a rate cut on the line ; silver breaking records above $61",1765360800,0.49,0.4592682926829268,1.0,0.2923907792980369,True
+signal_blend,DAX Slids More Than 0 . 5 % In Cautious Trade Ahead Of Fed Rate Decision,1765365300,0.49,0.4592682926829268,1.0,0.2923907792980369,True
+signal_blend,Bitcoin Price Jumps 2 . 7 % Ahead Of Fed Rate Cut Decision Today,1765371600,0.47,0.4392682926829268,1.0,0.3144200475907199,True
+signal_blend,"Dow S & P 500 Nasdaq stall ahead of Fed verdict today : US stock market today : Dow , S & P 500 , Nasdaq on pause as all eyes on Fed verdict a likely rate cut ; silver tops the charts while Nvidia and Intel slip",1765383300,0.48,0.4492682926829268,1.0,0.3033054134443784,True
+signal_blend,Oil powers to 17 % weekly gain as West Asia war rips through the market,1772797500,0.999,0.9592682926829268,1.0,0.001659071980963715,True
+signal_blend,Non - Farm Payrolls Large Miss and Oil Explodes Higher to $90 – A Stagflation Cocktail Ahead of Weekend Risk,1772817300,0.999,0.9592682926829268,1.0,0.001659071980963715,True
+signal_blend,[ Vantage Point ] The ₱90 per liter oil warning : How Gulf conflict could hit local fuel and power prices,1772846100,0.999,0.9592682926829268,1.0,0.001659071980963715,True
+signal_blend,Markets Weekly Outlook - Geopolitics Overpower Fundamentals : The $150 oil warning and the rate cut dilemma,1772848800,0.999,0.9592682926829268,1.0,0.001659071980963715,True
+signal_blend,Markets Weekly Outlook - Geopolitics Overpower Fundamentals : The $150 Oil Warning and Rate Cut,1772855100,0.999,0.9592682926829268,1.0,0.001659071980963715,True
+signal_blend,Oil could hit $120 if West Asia conflict drags on : Infomerics Chief Economist,1772868600,0.999,0.9592682926829268,1.0,0.001659071980963715,True
+signal_blend,Week Ahead : 9 March 2026,1772994600,0.999,0.9592682926829268,1.0,0.001659071980963715,True
+signal_blend,Oil Prices Surge Past $100 as Iran Names New Supreme Leader,1773015300,0.999,0.9592682926829268,1.0,0.001659071980963715,True
+signal_blend,"Nigeria Week Ahead : Equities Sink , Oil Surpasses $100 , CPI In Focus",1773195300,0.999,0.9592682926829268,1.0,0.001659071980963715,True
+signal_blend,"Gold Slips Below $5 , 200 Ahead Of US CPI Data",1773225000,0.999,0.9592682926829268,1.0,0.001659071980963715,True
+signal_blend,Ahead of Market : 10 things that will decide stock market action on Thursday,1773246600,0.999,0.9592682926829268,1.0,0.001659071980963715,True
+signal_blend,"Dow Futures Sink 475 Points , Oil Spikes Over 7 % As Iran Warns Of $200 Price Tag And Trump Declares  We Won",1773281700,0.999,0.9510731707317073,1.0,0.002393834622248666,True
+signal_blend,"Dow falls nearly 600 points , oil hits $100 as Iran new leader to keep Strait of Hormuz blocked",1773329400,0.999,0.9592682926829268,1.0,0.001659071980963715,True
+signal_blend,"Wall Street : Clôture sa 3ème semaine de consolidation , au plus bas",1773449100,0.999,0.99,1.0,0.00010000000000000018,False
+signal_blend,"U . S .- Israel War With Iran : Oil Tops $100 , Kharg Island Struck , and New Supreme Leader Breaks Silence Day 14",1773489600,0.999,0.9592682926829268,1.0,0.001659071980963715,True
+zi,"Asian stocks today : Markets trade mixed ahead of Fed rate cut decision ; HSI dips over 1 %, Nikkei flat adding over 40 points",1765176300,0.42,0.424231916096596,1.0,0.3315088864417973,False
+zi,Asia stocks dither ahead of Fed meeting ; Japan Q3 GDP in focus,1765180800,0.35000000407936144,0.28173192425531896,1.0,0.5159090286339669,True
+zi,S & P 500 Navigates Choppy Waters Ahead of Pivotal Federal Reserve Decision : AI and Nvidia in the Spotlight,1765211400,0.43,0.4610733493500036,1.0,0.2904419347808232,True
+zi,How Crypto Powers Polymarket : The Blockchain Infrastructure Behind $35B In Predictions - Grayscale Bitcoin Mini Trust ( BTC ) ( ARCA : BTC ),1765217700,0.43,0.46107334361666935,1.0,0.2904419409605165,True
+zi,"Stock market today : Dow , S & P 500 , Nasdaq futures climb as Nvidia jumps ahead of Fed rate meeting kickoff",1765238400,0.42,0.4083333333333333,1.0,0.35006944444444443,True
+zi,"New Zealand Dollar declines below 0 . 5800 ahead of US employment data , Fed rate decision",1765244700,0.46,0.4858333333333333,1.0,0.2643673611111111,True
+zi,"Bitcoin above $90 , 000 ahead of US Fed rate decision",1765256400,0.46,0.4858333333333333,1.0,0.2643673611111111,True
+zi,CAC 40 Remains Stationary Ahead of Fed Decisions,1765267200,0.4649058174001865,0.4939783014670397,1.0,0.25605795938618214,True
+zi,"Sensex slides 1046 pts in 2 days , Nifty below 25 , 850 ; more downside ahead ?",1765278000,0.51,0.5282634561993358,1.0,0.22253536675699598,True
+zi,CAC 40 Slides Again Ahead of Fed Decisions,1765281600,0.51,0.5190195855902258,1.0,0.23134215904579816,False
+zi,"Gold price today , Tuesday , December 9 , 2025 : Gold holds above $4 , 200 ahead of Fed meeting and rate projections",1765286100,0.51,0.5190195855902258,1.0,0.23134215904579816,False
+zi,CAC40 : Tenth Consecutive Session of Stagnation as Yields Plateau Ahead of FOMC Decision,1765298700,0.4400000037333339,0.377352926390227,1.0,0.3876893782748141,True
+zi,"BTC Breaks $94K Ahead Of FOMC , But This Metric Lags Price",1765320300,0.5,0.5025000094064762,1.0,0.24750624064055626,False
+zi,NZD / USD steadies below 0 . 5800 ahead of China inflation data,1765331100,0.45,0.4041666763842539,1.0,0.35501734953098635,True
+zi,"Silver price today , December 10 : Rates hit $60 for the first time ahead of Fed rate decision ; Check 24K , 22K , 18K prices in your city",1765334700,0.5,0.5100000031419645,1.0,0.24009999692087483,True
+zi,"Bitcoin Breaks $94 , 000 Ahead Of Fed Rate Cut Decision ; Ethereum , Dogecoin , XRP Rise : Analyst Hails  Great Move , Says BTC On  Bullish Trajectory  - Grayscale Bitcoin Mini Trust ( BTC ) ( ARCA : BTC )",1765336500,0.5,0.5100000031419645,1.0,0.24009999692087483,True
+zi,"Gold inches up ahead of Fed verdict , silver powers to fresh records above $60",1765341900,0.5,0.5100000031419645,1.0,0.24009999692087483,True
+zi,"Bitcoin Stabilizes Near $90 , 000 Ahead of FOMC Meeting : Explore the Latest Forecasts",1765348200,0.5,0.5100000031419645,1.0,0.24009999692087483,True
+zi,USD / JPY Forecast : Markets Calm Under 157 . 00 Ahead of Fed,1765352700,0.49,0.48999999999999994,1.0,0.2601,False
+zi,Gold steady ahead of Fed rate cut decision ; silver extends rally above $60,1765359000,0.49,0.48999999999999994,1.0,0.2601,False
+zi,"Dow S & P Nasdaq rise before Fed rate cut : US stock futures today : Dow , S & P 500 , Nasdaq climb ahead of pivotal Fed meeting with a rate cut on the line ; silver breaking records above $61",1765360800,0.49,0.48999999999999994,1.0,0.2601,False
+zi,DAX Slids More Than 0 . 5 % In Cautious Trade Ahead Of Fed Rate Decision,1765365300,0.49,0.48999999999999994,1.0,0.2601,False
+zi,Bitcoin Price Jumps 2 . 7 % Ahead Of Fed Rate Cut Decision Today,1765371600,0.47,0.4583333307005603,1.0,0.2934027806299485,True
+zi,"Dow S & P 500 Nasdaq stall ahead of Fed verdict today : US stock market today : Dow , S & P 500 , Nasdaq on pause as all eyes on Fed verdict a likely rate cut ; silver tops the charts while Nvidia and Intel slip",1765383300,0.48,0.48168579972288245,1.0,0.2686496102089079,False
+zi,Oil powers to 17 % weekly gain as West Asia war rips through the market,1772797500,0.999,0.99,1.0,0.00010000000000000018,False
+zi,Non - Farm Payrolls Large Miss and Oil Explodes Higher to $90 – A Stagflation Cocktail Ahead of Weekend Risk,1772817300,0.999,0.99,1.0,0.00010000000000000018,False
+zi,[ Vantage Point ] The ₱90 per liter oil warning : How Gulf conflict could hit local fuel and power prices,1772846100,0.999,0.99,1.0,0.00010000000000000018,False
+zi,Markets Weekly Outlook - Geopolitics Overpower Fundamentals : The $150 oil warning and the rate cut dilemma,1772848800,0.999,0.99,1.0,0.00010000000000000018,False
+zi,Markets Weekly Outlook - Geopolitics Overpower Fundamentals : The $150 Oil Warning and Rate Cut,1772855100,0.999,0.99,1.0,0.00010000000000000018,False
+zi,Oil could hit $120 if West Asia conflict drags on : Infomerics Chief Economist,1772868600,0.999,0.99,1.0,0.00010000000000000018,False
+zi,Week Ahead : 9 March 2026,1772994600,0.999,0.99,1.0,0.00010000000000000018,False
+zi,Oil Prices Surge Past $100 as Iran Names New Supreme Leader,1773015300,0.999,0.99,1.0,0.00010000000000000018,False
+zi,"Nigeria Week Ahead : Equities Sink , Oil Surpasses $100 , CPI In Focus",1773195300,0.999,0.99,1.0,0.00010000000000000018,False
+zi,"Gold Slips Below $5 , 200 Ahead Of US CPI Data",1773225000,0.999,0.99,1.0,0.00010000000000000018,False
+zi,Ahead of Market : 10 things that will decide stock market action on Thursday,1773246600,0.999,0.99,1.0,0.00010000000000000018,False
+zi,"Dow Futures Sink 475 Points , Oil Spikes Over 7 % As Iran Warns Of $200 Price Tag And Trump Declares  We Won",1773281700,0.999,0.99,1.0,0.00010000000000000018,False
+zi,"Dow falls nearly 600 points , oil hits $100 as Iran new leader to keep Strait of Hormuz blocked",1773329400,0.999,0.99,1.0,0.00010000000000000018,False
+zi,"Wall Street : Clôture sa 3ème semaine de consolidation , au plus bas",1773449100,0.999,0.99,1.0,0.00010000000000000018,False
+zi,"U . S .- Israel War With Iran : Oil Tops $100 , Kharg Island Struck , and New Supreme Leader Breaks Silence Day 14",1773489600,0.999,0.99,1.0,0.00010000000000000018,False

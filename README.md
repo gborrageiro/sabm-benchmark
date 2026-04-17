@@ -17,9 +17,12 @@ The canonical commands are:
 uv python install 3.13
 uv sync --dev
 uv run sabm-benchmark quickcheck
+uv run sabm-benchmark review-ready
 uv run sabm-benchmark validate
-uv run sabm-benchmark review-ready --bundle-root /path/to/review-bundle --output-root build/review
 ```
+
+`quickcheck` uses the bundled smoke bundle. `review-ready` and `validate` default
+to the full frozen review bundle shipped with the public package.
 
 ## What ships here
 
@@ -38,8 +41,9 @@ uv run sabm-benchmark review-ready --bundle-root /path/to/review-bundle --output
 ## Repository layout
 
 - [pyproject.toml](pyproject.toml) defines the `uv` and packaging contract.
-- [sabm_benchmark/](sabm_benchmark/) contains the public CLI, manifest loaders, file helpers, and figure builder.
+- [sabm_benchmark/](sabm_benchmark/) contains the public CLI, manifest loaders, review workflow, and manuscript builders.
 - [sabm_benchmark/sample_bundle/](sabm_benchmark/sample_bundle/) contains the bundled smoke-test bundle.
+- [sabm_benchmark/review_bundle/](sabm_benchmark/review_bundle/) contains the frozen manuscript review bundle and provenance manifest.
 - [prompts/semantic_macro_trader_prompt.md](prompts/semantic_macro_trader_prompt.md) is the prompt-transparency surface.
 
 ## Quick start
@@ -47,8 +51,23 @@ uv run sabm-benchmark review-ready --bundle-root /path/to/review-bundle --output
 1. Install Python 3.13 with `uv`.
 2. Sync the development environment with `uv sync --dev`.
 3. Run `uv run sabm-benchmark quickcheck` to rebuild the bundled smoke-test outputs.
-4. Run `uv run sabm-benchmark review-ready --bundle-root <review-bundle> --output-root build/review` to rebuild the manuscript-facing outputs from a frozen review bundle.
-5. Run `uv run sabm-benchmark validate --bundle-root <review-bundle> --output-root build/review` to check the rebuilt outputs against the manifest.
+4. Run `uv run sabm-benchmark review-ready` to rebuild the manuscript-facing outputs from the bundled frozen review bundle.
+5. Run `uv run sabm-benchmark validate` to check the rebuilt outputs against the manifest.
+
+## Manuscript output map
+
+- Main-text role summary table: `outputs/tables/role_evidence_summary.csv`
+- Extended Data Table 1: `outputs/tables/extended_data_table_1_family_inventory.csv`
+- Tier 2 summary table: `outputs/tables/tier2_condition_summary.csv`
+- Tier 2 figure: `outputs/figures/tier2_condition_summary.png`
+- Hormuz market figure: `outputs/figures/hormuz_market_vwap.png`
+- Hormuz cumulative PnL figure: `outputs/figures/hormuz_cumulative_pnl.png`
+- Unified semantic scored-panel matrix: `outputs/tables/semantic_scored_panel_manuscript_matrix.csv`
+- Unified semantic scored-panel benchmark summary: `outputs/tables/semantic_scored_panel_benchmark_summary.csv`
+- Unified heuristic panel matrix: `outputs/tables/heuristic_panel_manuscript_matrix.csv`
+- Unified heuristic benchmark summary: `outputs/tables/heuristic_panel_benchmark_summary.csv`
+- Scored-panel spec and admissibility files: `outputs/supporting/`
+- Bundle provenance manifest: `outputs/manifests/bundle_provenance.csv`
 
 ## Public artifact policy
 
@@ -61,6 +80,6 @@ uv run sabm-benchmark review-ready --bundle-root /path/to/review-bundle --output
 ## Status
 
 This repo is being built out as the review-ready public reference implementation.
-The current implementation provides the canonical CLI, sample bundle, validation
-path, and the public packaging contract. The full manuscript review bundle will be
-added through the artifact pipeline described in the NMI plan.
+The current implementation provides the canonical CLI, the smoke-test bundle, the
+full frozen manuscript review bundle, checksum-backed validation, and the public
+packaging contract.

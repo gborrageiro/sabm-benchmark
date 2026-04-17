@@ -8,6 +8,7 @@ from pathlib import Path
 from sabm_benchmark.contracts import ValidationCheck
 from sabm_benchmark.review import (
     build_contract,
+    default_review_bundle_root,
     default_sample_bundle_root,
     quickcheck_contract,
     rebuild_outputs,
@@ -15,11 +16,15 @@ from sabm_benchmark.review import (
 )
 
 
-def _add_common_arguments(parser: argparse.ArgumentParser) -> None:
+def _add_common_arguments(
+    parser: argparse.ArgumentParser,
+    *,
+    default_bundle_root: Path,
+) -> None:
     parser.add_argument(
         "--bundle-root",
         type=Path,
-        default=default_sample_bundle_root(),
+        default=default_bundle_root,
         help="Root directory containing manifests, data, and prompt files.",
     )
     parser.add_argument(
@@ -57,19 +62,28 @@ def build_parser() -> argparse.ArgumentParser:
         "quickcheck",
         help="Run the bundled smoke test against the sample review bundle.",
     )
-    _add_common_arguments(quickcheck_parser)
+    _add_common_arguments(
+        quickcheck_parser,
+        default_bundle_root=default_sample_bundle_root(),
+    )
 
     validate_parser = subparsers.add_parser(
         "validate",
         help="Validate the review bundle and any existing rebuilt outputs.",
     )
-    _add_common_arguments(validate_parser)
+    _add_common_arguments(
+        validate_parser,
+        default_bundle_root=default_review_bundle_root(),
+    )
 
     review_ready_parser = subparsers.add_parser(
         "review-ready",
         help="Rebuild all manuscript-facing outputs from frozen artifacts.",
     )
-    _add_common_arguments(review_ready_parser)
+    _add_common_arguments(
+        review_ready_parser,
+        default_bundle_root=default_review_bundle_root(),
+    )
 
     return parser
 

@@ -14,7 +14,21 @@ from sabm_benchmark.contracts import (
     ValidationCheck,
 )
 from sabm_benchmark.figures import build_line_bar_figure
+from sabm_benchmark.hormuz import (
+    build_hormuz_cumulative_pnl_figure,
+    build_hormuz_market_vwap_figure,
+)
 from sabm_benchmark.manifest import load_artifact_inventory, load_output_map
+from sabm_benchmark.tables import (
+    write_extended_data_family_inventory,
+    write_role_evidence_summary,
+    write_semantic_scored_panel_benchmark_summary,
+    write_semantic_scored_panel_manuscript_matrix,
+)
+from sabm_benchmark.tier2 import (
+    write_condition_figure,
+    write_condition_summary_table,
+)
 
 
 @dataclass(frozen=True)
@@ -29,6 +43,12 @@ def default_sample_bundle_root() -> Path:
     """Return the bundled sample review bundle root."""
 
     return Path(__file__).resolve().parent / "sample_bundle"
+
+
+def default_review_bundle_root() -> Path:
+    """Return the bundled full review bundle root."""
+
+    return Path(__file__).resolve().parent / "review_bundle"
 
 
 def build_contract(
@@ -50,6 +70,28 @@ def build_contract(
 
 def _artifact_index(artifacts: list[ArtifactSpec]) -> dict[str, ArtifactSpec]:
     return {artifact.name: artifact for artifact in artifacts}
+
+
+def _source_artifact_names(output: OutputSpec) -> tuple[str, ...]:
+    if output.source_artifacts:
+        return output.source_artifacts
+    return (output.source_artifact,)
+
+
+def _resolve_source_paths(
+    contract: ReviewContract,
+    output: OutputSpec,
+    inventory: dict[str, ArtifactSpec],
+) -> list[Path]:
+    source_paths: list[Path] = []
+    for artifact_name in _source_artifact_names(output):
+        if artifact_name not in inventory:
+            raise KeyError(
+                f"Output {output.name} refers to unknown artifact {artifact_name}."
+            )
+        source_spec = inventory[artifact_name]
+        source_paths.append(contract.bundle_root / source_spec.relative_path)
+    return source_paths
 
 
 def _validate_checksum(path: Path, expected_sha256: str | None) -> ValidationCheck:
@@ -156,20 +198,69 @@ def _build_output(
     output: OutputSpec,
     inventory: dict[str, ArtifactSpec],
 ) -> ValidationCheck:
-    source_spec = inventory[output.source_artifact]
-    source_path = contract.bundle_root / source_spec.relative_path
+    source_paths = _resolve_source_paths(contract, output, inventory)
     destination = contract.output_root / output.output_path
 
     if output.kind == "copy":
-        copy_file(source_path, destination)
-    elif output.kind == "figure":
-        if output.builder != "line_bar":
-            raise ValueError(
-                f"Unsupported figure builder '{output.builder}' for {output.name}."
-            )
-        build_line_bar_figure(source_path, destination, output)
+        if len(source_paths) != 1:
+            raise ValueError(f"Copy output {output.name} requires exactly one source.")
+        copy_file(source_paths[0], destination)
     else:
-        raise ValueError(f"Unsupported output kind '{output.kind}' for {output.name}.")
+        if output.kind == "figure":
+            figure_builders = {
+                "line_bar": lambda: build_line_bar_figure(
+                    source_paths[0], destination, output
+                ),
+                "tier2_condition_figure": lambda: write_condition_figure(
+                    source_paths[0], destination
+                ),
+                "hormuz_market_vwap": lambda: build_hormuz_market_vwap_figure(
+                    source_paths, destination
+                ),
+                "hormuz_cumulative_pnl": lambda: build_hormuz_cumulative_pnl_figure(
+                    source_paths, destination
+                ),
+            }
+            builder = figure_builders.get(output.builder)
+            if builder is None:
+                raise ValueError(
+                    f"Unsupported figure builder '{output.builder}' for {output.name}."
+                )
+            builder()
+        elif output.kind == "table":
+            table_builders = {
+                "tier2_condition_table": lambda: write_condition_summary_table(
+                    source_paths[0], destination
+                ),
+                "semantic_scored_panel_benchmark_summary": (
+                    lambda: write_semantic_scored_panel_benchmark_summary(
+                        source_paths, destination
+                    )
+                ),
+                "semantic_scored_panel_manuscript_matrix": (
+                    lambda: write_semantic_scored_panel_manuscript_matrix(
+                        source_paths, destination
+                    )
+                ),
+                "extended_data_family_inventory": (
+                    lambda: write_extended_data_family_inventory(
+                        source_paths, destination
+                    )
+                ),
+                "role_evidence_summary": lambda: write_role_evidence_summary(
+                    source_paths, destination
+                ),
+            }
+            builder = table_builders.get(output.builder)
+            if builder is None:
+                raise ValueError(
+                    f"Unsupported table builder '{output.builder}' for {output.name}."
+                )
+            builder()
+        else:
+            raise ValueError(
+                f"Unsupported output kind '{output.kind}' for {output.name}."
+            )
 
     checksum = sha256_file(destination)
     return ValidationCheck(output.name, "ok", f"Built {destination} ({checksum}).")
@@ -191,10 +282,6 @@ def rebuild_outputs(contract: ReviewContract) -> list[ValidationCheck]:
 
     checks: list[ValidationCheck] = []
     for output in outputs:
-        if output.source_artifact not in inventory:
-            raise KeyError(
-                f"Output {output.name} refers to unknown artifact {output.source_artifact}."
-            )
         checks.append(_build_output(contract, output, inventory))
 
     build_report = {

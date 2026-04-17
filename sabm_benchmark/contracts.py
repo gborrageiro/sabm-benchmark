@@ -25,6 +25,7 @@ class OutputSpec:
     source_artifact: str
     output_path: str
     kind: str
+    source_artifacts: tuple[str, ...] = ()
     builder: str = "copy"
     description: str = ""
     x_column: str = ""

@@ -1,0 +1,7 @@
+baseline,headline,signal_time,signal_price,forecast_probability,observed_outcome,brier_component,clears_order_threshold
+semantic,| Election  26 | Socialist António José Seguro wins presidency – PortugalPortuguese American Journal,1770618600,0.999,0.99,1.0,0.00010000000000000018,False
+semantic,"Portugal : Socialist Antonio José Seguro elected president , beating far right",1770641100,0.999,0.99,1.0,0.00010000000000000018,False
+signal_blend,| Election  26 | Socialist António José Seguro wins presidency – PortugalPortuguese American Journal,1770618600,0.999,0.99,1.0,0.00010000000000000018,False
+signal_blend,"Portugal : Socialist Antonio José Seguro elected president , beating far right",1770641100,0.999,0.99,1.0,0.00010000000000000018,False
+zi,| Election  26 | Socialist António José Seguro wins presidency – PortugalPortuguese American Journal,1770618600,0.999,0.99,1.0,0.00010000000000000018,False
+zi,"Portugal : Socialist Antonio José Seguro elected president , beating far right",1770641100,0.999,0.99,1.0,0.00010000000000000018,False

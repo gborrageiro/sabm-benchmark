@@ -19,7 +19,13 @@ classifiers = [
     "Development Status :: 3 - Alpha",
     "Programming Language :: Python :: 3.13",
 ]
-dependencies = ["matplotlib>=3.9"]
+dependencies = [
+    "kaleido>=0.2.1",
+    "matplotlib>=3.9",
+    "pandas>=2.2",
+    "plotly>=6.0",
+    "pyarrow>=20.0",
+]
 
 [project.scripts]
 sabm-benchmark = "sabm_benchmark.cli:main"
@@ -32,7 +38,7 @@ packages = ["sabm_benchmark"]
 include-package-data = true
 
 [tool.setuptools.package-data]
-sabm_benchmark = ["sample_bundle/**/*"]
+sabm_benchmark = ["review_bundle/**/*", "sample_bundle/**/*"]
 
 [tool.ruff]
 exclude = [".git", ".ruff_cache", ".venv", "build", "dist"]

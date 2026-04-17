@@ -24,12 +24,25 @@ class CliTests(unittest.TestCase):
             )
 
     def test_review_ready_command_runs(self) -> None:
-        """Review-ready should rebuild the bundled smoke-test outputs."""
+        """Review-ready should rebuild the bundled manuscript-facing outputs."""
 
         with tempfile.TemporaryDirectory() as tmp_dir:
             output_root = Path(tmp_dir) / "build"
             exit_code = main(["review-ready", "--output-root", str(output_root)])
             self.assertEqual(exit_code, 0)
+            self.assertTrue(
+                (
+                    output_root
+                    / "outputs"
+                    / "tables"
+                    / "semantic_scored_panel_manuscript_matrix.csv"
+                ).exists()
+            )
+            self.assertTrue(
+                (
+                    output_root / "outputs" / "figures" / "hormuz_market_vwap.png"
+                ).exists()
+            )
 
 
 if __name__ == "__main__":

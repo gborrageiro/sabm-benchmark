@@ -1,0 +1,13 @@
+event_id,slug,title,end_date,neg_risk,market_count,token_count,decoded_trades,first_trade_timestamp,last_trade_timestamp
+35090,fed-decision-in-december,Fed decision in December?,2025-12-10T00:00:00Z,True,4,8,661412,2025-07-31T19:53:34+00:00,2025-12-10T22:17:30+00:00
+67950,how-many-dissent-at-the-next-fed-meeting-265,How many dissent at the next Fed meeting?,2025-12-10T00:00:00Z,True,5,10,5531,2025-10-30T21:09:03+00:00,2025-12-10T21:32:16+00:00
+91091,fed-decision-dissent-combo-in-december,Fed decision & dissent combo in December?,2025-12-12T00:00:00Z,True,5,10,2493,2025-11-27T14:09:03+00:00,2025-12-10T22:23:48+00:00
+160345,vietnam-communist-party-general-secretary-election,Vietnam Communist Party General Secretary Election,2026-01-25T00:00:00Z,True,20,40,143229,2026-01-14T17:59:22+00:00,2026-01-23T10:48:48+00:00
+162306,fed-decision-dissent-combo-in-january,Fed Decision & Dissent Combo in January?,2026-01-28T00:00:00Z,True,5,10,1114,2026-01-14T23:39:30+00:00,2026-01-28T20:11:52+00:00
+45883,fed-decision-in-january,Fed decision in January?,2026-01-28T00:00:00Z,True,4,8,767561,2025-09-17T23:22:26+00:00,2026-01-28T22:50:54+00:00
+139379,what-day-will-trump-announce-fed-chair-nominee,What day will Trump announce Fed Chair nominee?,2026-01-31T00:00:00Z,True,31,62,24190,2026-01-02T23:04:55+00:00,2026-01-30T15:25:24+00:00
+159840,us-next-strikes-iran-on,US next strikes Iran on...?,2026-01-31T00:00:00Z,True,21,42,457964,2026-01-12T18:19:01+00:00,2026-02-03T08:22:42+00:00
+189560,texas-house-special-election-runoff-margin-of-victory,Texas House Special Election Runoff Margin of Victory,2026-01-31T00:00:00Z,True,7,14,417,2026-01-27T05:49:27+00:00,2026-02-11T23:51:41+00:00
+41298,texas-house-special-election-winner,Texas House Special Election Winner,2026-01-31T00:00:00Z,True,28,56,8063,2025-09-03T03:25:38+00:00,2026-02-01T20:11:28+00:00
+95022,nj-11-special-election-democratic-primary-winner,NJ-11 Special Election Democratic Primary Winner,2026-02-05T00:00:00Z,True,28,56,8057,2025-12-01T23:58:30+00:00,2026-02-11T07:24:23+00:00
+34587,portugal-presidential-election,Portugal Presidential Election,2026-02-08T14:00:00Z,True,47,94,460226,2025-08-29T21:59:25+00:00,2026-02-09T04:26:45+00:00

@@ -1,0 +1,643 @@
+baseline,headline,signal_time,signal_price,forecast_probability,observed_outcome,brier_component,clears_order_threshold
+semantic,"Asian shares swoon and Kospi sinks nearly 12 %, as the war with Iran widens and oil surges higher",1772605800,0.13999988239998118,0.2,1.0,0.6400000000000001,True
+semantic,Stock Market Drops … Gas / Oil Price Rise … Trump War,1772607600,0.13999988239998118,0.18,1.0,0.6724000000000001,True
+semantic,Oil jumps 3 % as Iran crisis disrupts Middle East supply,1772616600,0.30835032442285804,0.39,1.0,0.3721,True
+semantic,Markets in Europe gain while Asian shares swoon as the war with Iran widens and oil surges higher,1772618400,0.30835032442285804,0.39,1.0,0.3721,True
+semantic,Oil prices jump as Hormuz tensions escalate amid Iran threat,1772622000,0.21,0.28,1.0,0.5184,True
+semantic,Oil price rise slows after Trump signals tanker escorts in Hormuz,1772625600,0.25,0.29,1.0,0.5041,True
+semantic,Oil falls for first time since U . S . launched war against Iran,1772632800,0.28,0.243,1.0,0.573049,True
+semantic,"Dow Jones Today | US stock market LIVE Updates : Stocks open higher as oil surge eases , traders cautious amid Iran conflict",1772639100,0.21,0.173,1.0,0.6839289999999999,True
+semantic,"Gas prices rise again , crude oil prices ease amid conflict with Iran",1772644500,0.18999999402857135,0.153,1.0,0.717409,True
+semantic,Oil Jumps 3 % as Gulf Conflict Shakes Markets,1772651700,0.18999999402857135,0.255,1.0,0.555025,True
+semantic,Oil prices climb as Iran conflict disrupts shipping and fuels supply fears,1772662500,0.16,0.225,1.0,0.6006250000000001,True
+semantic,Middle East oil and LNG shipping costs hit record highs amid Strait of Hormuz closure,1772667900,0.14,0.19,1.0,0.6561000000000001,True
+semantic,"Oil Surges , Stocks Dive : Trump Fails to Calm Strait of Hormuz Panic",1772676000,0.1787239046442508,0.24,1.0,0.5776,True
+semantic,"U . S . Stocks Fall , Oil Prices Surge Following U . S .- Israel Strikes on Iran – NaturalNews . com",1772680500,0.1787239046442508,0.22,1.0,0.6084,True
+semantic,Crude oil futures rise after US - Iran naval clash - The HinduBusinessLine,1772687700,0.22,0.27,1.0,0.5328999999999999,True
+semantic,"Iran - Israel War : Hormuz tensions threaten India energy lifeline as oil risk premium spikes , says Goldman Sachs",1772700300,0.23606551984949717,0.3,1.0,0.48999999999999994,True
+semantic,World shares are mixed as oil prices climb higher and Iran launches new attacks,1772706600,0.19,0.255,1.0,0.555025,True
+semantic,Oil Surges 3 % On Supply Concerns As Iran Conflict,1772708400,0.2,0.258,1.0,0.5505639999999999,True
+semantic,Dow drops 600 points as oil jumps after Iran tanker strike ; investors watch Strait of Hormuz,1772728200,0.23,0.29,1.0,0.5041,True
+semantic,US stocks fall as crude oil prices climb again because of the war with Iran,1772738100,0.31265073608980615,0.36,1.0,0.4096,True
+semantic,India scrambles for crude as Gulf war hits supplies,1772740800,0.4299999870999978,0.52,1.0,0.2304,True
+semantic,Strait of Hormuz closed : Iran leverage over global oil and gas,1772746200,0.36,0.47,1.0,0.28090000000000004,True
+semantic,FinancialContent - Global Oil Prices Surge as Conflict Erupts in the Strait of Hormuz,1772749800,0.36,0.46,1.0,0.2916,True
+semantic,Trump promises further action to tackle oil price rises due to war,1772753400,0.39,0.4269,1.0,0.32844360999999994,True
+semantic,Dow tumbles nearly 800 points and oil surges as Iran conflict spills beyond the Middle East,1772758800,0.42999992207573245,0.52,1.0,0.2304,True
+semantic,Oil Prices Surge as Strait of Hormuz Disruption and Middle East Conflict Threaten Global Supply,1772762400,0.38,0.46,1.0,0.2916,True
+semantic,Iran war briefing : US lets India buy Russian oil after energy prices jump,1772777700,0.38,0.4169,1.0,0.34000560999999996,True
+semantic,Wall Street Stocks Tumble As Oil Prices Spike Amid Iran War Escalation,1772780400,0.4,0.4369,1.0,0.3170816099999999,True
+semantic,Crude eases as China negotiates safe passage through Hormuz ; US jobs awaits - Newsquawk EU Market Open,1772789400,0.45,0.413,1.0,0.34456899999999996,True
+semantic,Iran : Oil price could hit $150 / barrel soon - Qatar warns,1772798400,0.48,0.52,1.0,0.2304,True
+semantic,FinancialContent - Global Energy Markets Shaken as U . S . and Israeli Strikes on Iran Trigger 8 % Oil Price Surge,1772810100,0.52,0.57,1.0,0.18490000000000004,True
+semantic,"US Oil Prices : Could oil prices reach $100 : US oil prices finally explode , now up 10 % as Trump demands Iran surrender could $100 crude ignite a new inflation shock across the U . S . economy ?",1772813700,0.47,0.54,1.0,0.21159999999999995,True
+semantic,Oil posts its biggest weekly jump since 2020 as the Iran war disrupts Hormuz,1772817300,0.5,0.58,1.0,0.17640000000000003,True
+semantic,Oil prices spike after Qatari minister warns Gulf output will be shut down  within days,1772822700,0.54,0.61,1.0,0.1521,True
+semantic,"Strait of Hormuz closure likely temporary , oil price impact limited : Fitch",1772831700,0.569999972247182,0.59,1.0,0.16810000000000003,True
+semantic,Oil surges past $90 as Strait of Hormuz shipping collapses,1772838000,0.5899999928357141,0.73,1.0,0.0729,True
+semantic,Oman oil hits $100 as global prices soars after Trump demand on Iran,1772844300,0.5899999933547866,0.651,1.0,0.12180099999999998,True
+semantic,Oil prices could climb to $90 / bbl should Iran conflict persist – UBS | Hellenic Shipping News Worldwide,1772848800,0.6,0.6389,1.0,0.13039320999999998,True
+semantic,"Oil jumps to highest price since 2023 amid Iran war , weak US jobs data rattles Wall Street stocks",1772854200,0.61,0.655,1.0,0.11902499999999998,True
+semantic,"US Stocks Fall on Jobs Report , Oil Prices Spike on Iran Conflict",1772858700,0.65,0.6869,1.0,0.09803161000000003,True
+semantic,Oil and gas prices rapidly rise as Iran war shows no signs of letting up,1772864100,0.65,0.71,1.0,0.08410000000000002,True
+semantic,Oil Prices Surge Above $90 on Iran Conflict Fears,1772871300,0.67,0.73,1.0,0.0729,True
+semantic,Iran : Oil prices surge to two - year high of above $90 as Qatar issues fresh warning,1772875800,0.62,0.63,1.0,0.1369,True
+semantic,Oil and gas prices surge as Iran war expands,1772898300,0.580000002767365,0.580000002767365,1.0,0.17639999767541345,False
+semantic,Oil and gas prices rise rapidly amid Iran war,1772902800,0.6099999786499901,0.62,1.0,0.1444,True
+semantic,Oil and gas prices rapidly rise amid Iran war – NBC10 Philadelphia,1772906400,0.5899998465998865,0.6,1.0,0.16000000000000003,True
+semantic,Crude oil jumps over 30 % amid Iran – Israel war concerns,1772910900,0.58,0.59,1.0,0.16810000000000003,True
+semantic,Oil and gas prices rapidly rise amid Iran war – NBC 6 South Florida,1772924400,0.6099999786499901,0.62,1.0,0.1444,True
+semantic,Oil and gas prices rapidly rise amid Iran war – NBC 7 San Diego,1772929800,0.59,0.59,1.0,0.16810000000000003,False
+semantic,"Crude surges past $90 as tankers avoid the Strait of Hormuz , and Trump moves havent calmed the markets",1772931600,0.6,0.71,1.0,0.08410000000000002,True
+semantic,Kuwait cuts oil production as Strait of Hormuz closure disrupts global energy markets – What does this mean ? Explained,1772937900,0.66,0.67,1.0,0.10889999999999997,True
+semantic,Oil and gas prices rapidly rise as Iran war shows no signs of letting up  | Peak Oil News and Message Boards,1772938800,0.66,0.67,1.0,0.10889999999999997,True
+semantic,"Oil and gas prices rapidly rise , Iran war shows no signs of letting up",1772942400,0.66,0.67,1.0,0.10889999999999997,True
+semantic,US oil prices notch biggest weekly surge since at least 1985 as Iran war disrupts Strait of Hormuz,1772951400,0.65,0.66,1.0,0.11559999999999998,True
+semantic,Israel claims Iran F - 14 jets destroyed in attack on Isfahan airport ; oil depots hit in Tehran,1772959500,0.68,0.68,1.0,0.10239999999999996,False
+semantic,Oil prices rapidly rise amid Iran war,1772963100,0.6899999585999611,0.7,1.0,0.09000000000000002,True
+semantic,Trump Says US Gave India Temporary Waiver to Buy Russian Oil  To Ease Global Pressure  Amid Iran Conflict - Pragativadi I Latest Odisha News in English I Breaking News,1772965800,0.67,0.67,1.0,0.10889999999999997,False
+semantic,Oil Prices Surge Above $90 Amid US - Israel Strikes on Iran,1772970300,0.68,0.68,1.0,0.10239999999999996,False
+semantic,Fuel oil shortage hits Asia as Hormuz shipments collapse,1772987400,0.68,0.68,1.0,0.10239999999999996,False
+semantic,Trump White House says oil price spike from Iran conflict short - term,1772990100,0.68,0.7169,1.0,0.08014561,True
+semantic,Russia a  big winner  in oil crisis sparked by Middle East war and Strait of Hormuz closure,1772997300,0.68,0.68,1.0,0.10239999999999996,False
+semantic,Chris Wright Dismisses Strait Of Hormuz Fears As Oil Prices Surge,1773001800,0.68,0.68,1.0,0.10239999999999996,False
+semantic,"Iraq oil production collapses , Strait of Hormuz blocked",1773008100,0.72,0.73,1.0,0.0729,True
+semantic,Oil prices soar past $100 a barrel as war escalates in Iran,1773010800,0.77,0.77,1.0,0.05289999999999999,False
+semantic,Oil surges above $100 a barrel ; Trump says  small price to pay  for defeating Iran,1773014400,0.6600000790041638,0.6600000790041638,1.0,0.11559994627717486,False
+semantic,U . S . stock futures sink after oil surges above $100 a barrel as Iran conflict rages,1773018900,0.7477249078690656,0.76,1.0,0.0576,True
+semantic,Oil rises above US$100 a barrel as Middle East war and Hormuz disruption hit supply,1773021600,0.74,0.75,1.0,0.0625,True
+semantic,Oil prices surge 20 % as expanding US - Israeli war with Iran cuts supplies from Mideast,1773026100,0.7799999133332467,0.79,1.0,0.044099999999999986,True
+semantic,"US - Iran war : Crude oil price hits 52 - week high , logging 20 % intraday gain , gold - silver rates crash up to 3 . 5 %",1773029700,0.77,0.78,1.0,0.04839999999999999,True
+semantic,"Iran names Khamenei hardline son Mojtaba as new supreme leader , oil surges",1773033300,0.7600000144000005,0.7600000144000005,1.0,0.05759999308799995,False
+semantic,"Oil surges over 25 %, on track for record daily jump due to escalating Iran war",1773038700,0.76,0.77,1.0,0.05289999999999999,True
+semantic,The Latest : Oil prices soar after Iran names new supreme leader and launches more attacks,1773039600,0.76,0.76,1.0,0.0576,False
+semantic,Petrol cost likely to rise as oil price surges over Iran war,1773044100,0.7300000064513276,0.7300000064513276,1.0,0.07289999651628315,False
+semantic,Crude oil prices spike near $120 a barrel as the Iran war impedes production and shipping,1773046800,0.7439885711428798,0.7439885711428798,1.0,0.06554185170546434,False
+semantic,"Stock Market Today : Dow Jones , S & P 500 Futures Plunge As Oil Prices Jump , Trump Dismisses  Short Term  Spike Hims & Hers , Ovintiv , Uniqure In Focus - State Street SPDR S & P 500 ETF Trust ( ARCA : SPY )",1773050400,0.7300000630000063,0.7300000630000063,1.0,0.07289996598000056,False
+semantic,"Iran : EU leaders set for meeting , oil prices soar amid war",1773054000,0.75,0.76,1.0,0.0576,True
+semantic,"Oil prices spike near $120 a barrel as the Iran war impedes production , shipping",1773060300,0.729999999416,0.74,1.0,0.06760000000000001,True
+semantic,Oil Hits $119 as Trump Energy Promise Faces Reality - State Street Energy Select Sector SPDR ETF ( ARCA : XLE ),1773065700,0.7299998101998596,0.74,1.0,0.06760000000000001,True
+semantic,Oil prices soar as Iran names new supreme leader and digs in,1773068400,0.7,0.71,1.0,0.08410000000000002,True
+semantic,Oil Prices Surge Amid U . S . and Israel War Against Iran,1773073800,0.65,0.66,1.0,0.11559999999999998,True
+semantic,Oil prices surge as Iran lashes out,1773076500,0.6599999889119997,0.6599999889119997,1.0,0.1156000075398403,False
+semantic,Chuck Schumer calls on Trump to release oil reserves amid price spike,1773079200,0.66,0.66,1.0,0.11559999999999998,False
+semantic,Crude oil prices spike as a broadening Iran war threatens production,1773082800,0.67,0.68,1.0,0.10239999999999996,True
+semantic,Trump limited options to curb Iran war oil price surge,1773087300,0.38,0.39,1.0,0.3721,True
+semantic,"Oil prices jump and markets slide as Iran names new supreme leader and digs in - WSVN 7News | Miami News , Weather , Sports",1773090000,0.40473919657972707,0.40473919657972707,1.0,0.35433542408854873,False
+semantic,Gas prices surge as oil spikes amid Iran war . Here how much Americans are paying .,1773097200,0.38,0.39,1.0,0.3721,True
+semantic,"Oil soars then retreats , gold drops as Iran war jolts global commodity markets",1773100800,0.4717667235787183,0.4717667235787183,1.0,0.2790303943187622,False
+semantic,Trump says some oil sanctions will be lifted as crude surges during Iran war,1773107100,0.48,0.48,1.0,0.27040000000000003,False
+semantic,Oil dives $20 to below $90 / bbl in record intraday reversal as Trump signals possible end to war,1773116100,0.49,0.48,1.0,0.27040000000000003,True
+semantic,Oil falls over 6 % as Trump predicts war will end soon – Ya Libnan,1773120600,0.49,0.49,1.0,0.2601,False
+semantic,Oil Price Tumbles to $90 As Trump Insists Choice of New Iran Leader  Big Mistake  – THISDAYLIVE,1773122400,0.51,0.51,1.0,0.24009999999999998,False
+semantic,"Oil prices fall after Trump says Iran war will be short lived , US will remove oil - related sanctions",1773126000,0.4856287215411559,0.4856287215411559,1.0,0.26457781210338577,False
+semantic,Oil prices LIVE : Iran war latest as Crude drops to $92 and Trump vows  fire and fury  | World | News,1773129600,0.47,0.47,1.0,0.28090000000000004,False
+semantic,Trump vows to reopen Strait of Hormuz as oil soars to eye - watering prices,1773134100,0.47,0.48,1.0,0.27040000000000003,True
+semantic,"Crude oil prices drop for first time since Iran , US - Israel war",1773136800,0.46,0.46,1.0,0.2916,False
+semantic,Oil prices drop amid US - Israel Iran war but markets remain volatile,1773141300,0.41624,0.41624,1.0,0.3407757376000001,False
+semantic,Oil Drops 7 % After Trump Predicts War Could End,1773144000,0.4,0.375,1.0,0.390625,True
+semantic,Oil and gas prices fall after Trump says war is  very complete,1773162900,0.37,0.37,1.0,0.39690000000000003,False
+semantic,Crude Sinks To $79 As US Navy Escorts Oil Tanker Through Strait Of Hormuz - United States Oil Fund ( ARCA : USO ),1773168300,0.38,0.38,1.0,0.3844,False
+semantic,Oil prices sink 13 % as Trump predicts Middle East de - escalation,1773169200,0.4014285692493877,0.4014285692493877,1.0,0.358287757710835,False
+semantic,"Oil plunges , stocks mostly rise as Trump says Iran war over  very soon",1773179100,0.39,0.39,1.0,0.3721,False
+semantic,Oil prices plunge to $87 . 8 per barrel as IEA eyes emergency release with Strait of Hormuz in focus,1773180900,0.47,0.47,1.0,0.28090000000000004,False
+semantic,Oil price drops to $87 / barrel amid reports US escorts tanker through Hormuz,1773184500,0.42,0.36,1.0,0.4096,True
+semantic,Oil prices tumble by 15 % after Trump Middle East prediction,1773189900,0.42,0.42,1.0,0.3364000000000001,False
+semantic,"Brent Falls to $87 , WTI to $83 After U . S . Denies Tanker Escort Through Hormuz - Oil & Gas",1773195300,0.46,0.4231,1.0,0.33281361,True
+semantic,Oil could hit $150 as Hormuz disruptions raise stagflation fears,1773202500,0.46,0.46,1.0,0.2916,False
+semantic,"Strait of Hormuz minelaying boats struck by US as Iran war intensifies , oil prices surge",1773211500,0.45,0.46,1.0,0.2916,True
+semantic,Oil drops 12 % as uncertainty surrounds Strait of Hormuz tanker traffic,1773213300,0.44,0.415,1.0,0.34222499999999995,True
+semantic,Pakistan begins importing oil via Red Sea route after Strait of Hormuz closure : sources,1773217800,0.45,0.45,1.0,0.30250000000000005,False
+semantic,"Oil rises despite reserve release talks , Trump suggesting Iran war nearing end",1773234000,0.489999997482955,0.5,1.0,0.25,True
+semantic,Oil price rises above $90 after ship attack in Strait of Hormuz as Iran conflict disrupts global energy markets,1773248400,0.43,0.52,1.0,0.2304,True
+semantic,IEA tackles Iran war oil price spikes with record stocks release plan,1773254700,0.45999995951999545,0.45999995951999545,1.0,0.2916000437184065,False
+semantic,"Iran warns of  continuous strike , says crude oil could hit $200 per barrel",1773262800,0.45,0.46,1.0,0.2916,True
+semantic,"Shares skid , oil surges again as Iran attacks Gulf shipping",1773278100,0.44,0.45,1.0,0.30250000000000005,True
+semantic,"Dow Futures Sink 475 Points , Oil Spikes Over 7 % As Iran Warns Of $200 Price Tag And Trump Declares  We Won",1773281700,0.55,0.56,1.0,0.19359999999999997,True
+semantic,"US - Israel - Iran war LIVE Updates : Brent crude hits $100 per barrel , US to release 172 mn barrels from strategic reserve",1773289800,0.65,0.72,1.0,0.07840000000000001,True
+semantic,Well fill it up : US turns to emergency oil stockpile as crude prices surge amid Iran war,1773291600,0.65,0.72,1.0,0.07840000000000001,True
+semantic,Oil returns to $100 as Iran intensifies attacks on shipping,1773296100,0.65,0.66,1.0,0.11559999999999998,True
+semantic,Oil Surges Past $100 Again After Two Days Of Relief On Iran Tanker Attacks,1773300600,0.5999999759999961,0.61,1.0,0.1521,True
+semantic,Oil near $100 : Brent jumps 7 % as Hormuz attacks rattle markets despite IEA reserve plan,1773304200,0.6,0.61,1.0,0.1521,True
+semantic,Brent back at $100 as Iran steps up Gulf shipping attacks,1773308700,0.6,0.61,1.0,0.1521,True
+semantic,Traders put 72 % odds on oil returning to $100 as Iran conflict hits new phase,1773309600,0.6,0.61,1.0,0.1521,True
+semantic,Oil Prices Surge Over $100 Amid Gulf Conflict ; IEA Record Release ; India LPG Stabilization Efforts,1773315000,0.57,0.64,1.0,0.1296,True
+semantic,"Oil prices surge above $100 per barrel after six ships attacked in Persian Gulf , Strait of Hormuz",1773317700,0.57,0.58,1.0,0.17640000000000003,True
+semantic,Oil Prices Surge Again After 7 Tankers Attacked By Iran,1773322200,0.5899999704999955,0.6,1.0,0.16000000000000003,True
+semantic,Oil Prices Surge Again After 7 Tankers Attacked By Iran | News Radio 1410 AM & 100 . 9 FM,1773324000,0.5899999704999955,0.6,1.0,0.16000000000000003,True
+semantic,"Dow falls nearly 600 points , oil hits $100 as Iran new leader to keep Strait of Hormuz blocked",1773329400,0.6,0.6,1.0,0.16000000000000003,False
+semantic,US - Iran war : How Strait of Hormuz closure impacts global oil supply - explained in 5 charts,1773331200,0.6,0.6,1.0,0.16000000000000003,False
+semantic,Energy Secretary wont rule out $200 oil prices as Iran hits ships,1773334800,0.58,0.64,1.0,0.1296,True
+semantic,FinancialContent - Global Energy Shock : Wall Street Reeling as Hormuz Closure Drives Brent Past $100,1773342000,0.5683350676378772,0.58,1.0,0.17640000000000003,True
+semantic,Oil jumps to $100 per barrel and stocks sink worldwide with no clear end in sight for the Iran war - Las Vegas Sun News,1773349200,0.57,0.58,1.0,0.17640000000000003,True
+semantic,Oil jumps to $100 per barrel and stocks sink worldwide with no clear end in sight for the Iran war,1773355500,0.6099999978037803,0.69,1.0,0.09610000000000003,True
+semantic,Iran says will make US regret war as oil prices soar,1773359100,0.6099999978037803,0.62,1.0,0.1444,True
+semantic,"The Latest : Crude oil hits $100 a barrel as Iran vows to keep fighting after 6 , 000 US airstrikes",1773362700,0.56,0.56,1.0,0.19359999999999997,False
+semantic,"Oil jumps to $100 per barrel and stocks sink worldwide with no clear end in sight for the Iran war - Boston News , Weather , Sports",1773363600,0.56,0.56,1.0,0.19359999999999997,False
+semantic,"Asian stocks slide as Iran war keeps oil near $100 , dents rate - cut bets",1773369000,0.5899999945282256,0.629,1.0,0.13764099999999999,True
+semantic,"US Stock Market | Wall Street ends sharply lower as Iran war intensifies , crude price soars",1773370800,0.5899999945282256,0.6,1.0,0.16000000000000003,True
+semantic,"Asian stocks slide as Iran war keeps oil near $100 , dents rate - cut bets - Markets",1773374400,0.5600000070400001,0.5600000070400001,1.0,0.19359999380479997,False
+semantic,Asian stocks slide as Iran war keeps oil near $100,1773378000,0.57,0.57,1.0,0.18490000000000004,False
+semantic,"Oil prices jump to $100 per barrel , stocks sink worldwide with no clear end in sight for Iran war",1773381600,0.5899998465998865,0.6,1.0,0.16000000000000003,True
+semantic,Asia shares are mostly lower and oil hovers near $100 a barrel over Iran war worries,1773387000,0.57,0.58,1.0,0.17640000000000003,True
+semantic,"Asian stocks slide as Iran war keeps oil near $100 , dents rate - cut bets | The Asahi Shimbun : Breaking News , Japan News and Analysis",1773389700,0.625,0.664,1.0,0.11289599999999998,True
+semantic,World most dangerous oil bottleneck : Are there alternative routes if Iran keeps Strait of Hormuz blocked ?,1773396000,0.58,0.58,1.0,0.17640000000000003,False
+semantic,India bonds pressured by oil surge ; RBI likely shielding 10 - yr bond as Iran war set to enter third week,1773405900,0.65,0.66,1.0,0.11559999999999998,True
+semantic,"Oil jumps to $100 per barrel and stocks sink worldwide with no clear end in sight for the Iran war | News , Sports , Jobs",1773416700,0.66,0.66,1.0,0.11559999999999998,False
+semantic,Crude futures turn positive on continued Hormuz closure,1773426600,0.619999968999986,0.63,1.0,0.1369,True
+semantic,Goldman Sachs Warns Oil Prices Could Exceed 2008 Peak as Hormuz Closure Persists  | Peak Oil News and Message Boards,1773435600,0.6599999969503271,0.67,1.0,0.10889999999999997,True
+semantic,Bitcoin Weakens as Oil Surges Back Above $100 on Iran War,1773446400,0.64,0.65,1.0,0.12249999999999998,True
+semantic,"US launches fresh strikes on Iran , oil prices rise",1773450000,0.65,0.74,1.0,0.06760000000000001,True
+semantic,"Global crude oil prices may hit USD 120 / barrel in short term , USD 150 if gulf war extends over a month : Kotak Chainwala",1773461700,0.6700001177193251,0.6700001177193251,1.0,0.10889992230525929,False
+semantic,Trump threatens Iran oil hub as strait tensions rise,1773469800,0.670000217800074,0.72,1.0,0.07840000000000001,True
+semantic,"White House begging world , including India , to buy Russian crude : Iran hits out at US",1773471600,0.670000217800074,0.707,1.0,0.08584900000000002,True
+semantic,"Begging the world , including India , to buy Russian oil : Iran Araghchi hits out at US",1773489600,0.67,0.7069,1.0,0.08590761000000001,True
+semantic,"MACAU DAILY TIMES 澳門每日時報Crude can jump to $150 per barrel , analysts say as no clear end in sight for the Iran war",1773493200,0.67,0.67,1.0,0.10889999999999997,False
+semantic,Iran threatens to strike oil facilities after U . S . hits Kharg Island – NBC New York,1773499500,0.7,0.7,1.0,0.09000000000000002,False
+semantic,Iran threatens to strike oil facilities after U . S . hits Kharg Island – NBC Connecticut,1773500400,0.7,0.71,1.0,0.08410000000000002,True
+semantic,World Economy Latest : Oil Hits $100 in Second Week of Iran War,1773516600,0.69,0.83,1.0,0.028900000000000012,True
+semantic,Strait of Hormuz open ? Iran FM says key oil route closed only to  enemies,1773535500,0.7399998963999731,0.7399998963999731,1.0,0.06760005387202472,False
+semantic,"Strait Of Hormuz Open To All , But …: Iran Says Key Oil Route Closed For US , Israel And Their Allies | World News",1773549000,0.6799999149999575,0.6799999149999575,1.0,0.10240005440003443,False
+semantic,US Israel Iran war : Will oil prices rise on Monday ? Here what we know,1773575100,0.68,0.68,1.0,0.10239999999999996,False
+semantic,"Individual investors are chasing oil Iran conflict surge , institutions are thinking what comes next",1773603000,0.73,0.73,1.0,0.0729,False
+semantic,Energy Secretary Chris Wright Says Trump Admin Has Trick Up Its Sleeve To Ease Oil Price Rise Amid Iran Conflict,1773604800,0.75,0.75,1.0,0.0625,False
+semantic,Oil prices climb past $105 a barrel as war in Iran enters third week,1773620100,0.7245555770720372,0.8,1.0,0.03999999999999998,True
+semantic,Oil prices rise after Trump claims US  totally demolished  Iran Kharg Island export hub | US - Israel war on Iran,1773624600,0.75,0.79,1.0,0.044099999999999986,True
+semantic,Oil Rises as Traders Assess U . S . Plan to Reopen Strait of Hormuz,1773631800,0.69,0.7,1.0,0.09000000000000002,True
+semantic,Dow Futures Rise While Oil Hovers Near $100 : Trump Warns NATO Of  Very Bad  Future If Allies Dont Help Reopen Strait Of Hormuz,1773635400,0.68,0.68,1.0,0.10239999999999996,False
+semantic,"Oil Prices Surge Nearly 4 % As US Strikes On Iran Kharg Island Escalate West Asia Conflict , Strait Of Hormuz Tensions Mount",1773639000,0.6899999917199968,0.7,1.0,0.09000000000000002,True
+semantic,Iran hits Gulf neighbors and keeps stranglehold on oil shipping as concerns rise of energy crisis,1773641700,0.6899999868899976,0.7,1.0,0.09000000000000002,True
+semantic,Oil rises as Trump urges nations to help reopen Hormuz,1773648000,0.7166555585018072,0.73,1.0,0.0729,True
+semantic,Iran hits Gulf neighbours and keeps stranglehold on oil shipping as concerns rise of energy crisis,1773651600,0.7099999431998909,0.72,1.0,0.07840000000000001,True
+semantic,Oil Will Be Over $300 A Barrel : Did Donald Trump Predict Strait Of Hormuz Closure A Decade Ago ? POTU 2011 Tweet Goes Viral Amid US - Iran War,1773665100,0.65,0.686,1.0,0.09859599999999996,True
+semantic,Oil eases on hopes for Strait of Hormuz passage,1773668700,0.65,0.65,1.0,0.12249999999999998,False
+semantic,"Oil eases , equities rise as market focuses on Strait of Hormuz",1773683100,0.63,0.63,1.0,0.1369,False
+semantic,Oil Prices Drop Below $100 . Here are the 2 Developments in Iran Affecting Major Oil Stocks .,1773693000,0.63,0.63,1.0,0.1369,False
+semantic,"Oil prices drop , stocks see their best day since Iran war began",1773698400,0.64,0.64,1.0,0.1296,False
+semantic,"US stocks climb to their best day since the Iran war began after oil prices ease | News , Sports , Jobs",1773711000,0.6660075074626212,0.6660075074626212,1.0,0.11155098507133106,False
+semantic,"Dow Futures Fall 100 Points , Oil Jumps Above $95 As US Allies Reject Trump Call To Escort Tankers In Hormuz",1773715500,0.65,0.66,1.0,0.11559999999999998,True
+semantic,Oil prices jump over 2 % as Hormuz disruption deepens supply crisis,1773718200,0.65,0.74,1.0,0.06760000000000001,True
+semantic,"Oil price today ( March 17 , 2026 ): Crude continues to climb amid Hormuz supply crisis ; Brent , WTI jump 2 %",1773721800,0.65,0.705,1.0,0.08702500000000002,True
+semantic,Oil Jumps Over 2 % To $102 . 69 As Iran War Fuels Supply Fears,1773723600,0.65,0.7,1.0,0.09000000000000002,True
+semantic,Oil surges as supply dwindles amid Iran war,1773731700,0.6699999966499998,0.6699999966499998,1.0,0.10890000221100017,False
+semantic,Oil Prices Rise as Trump Presses Allies on Strait of Hormuz Security,1773734400,0.6699999966499998,0.68,1.0,0.10239999999999996,True
+semantic,Dow Jones Top Energy Headlines at 4 AM ET : Oil prices drop more than 5 % as U . S . calls for international effort to secure Strait of Hormuz | Sable ...,1773738900,0.6699999921833308,0.6699999921833308,1.0,0.10890000515900171,False
+semantic,Stocks mixed as oil prices rise again after Iran strikes,1773741600,0.65,0.6869,1.0,0.09803161000000003,True
+semantic,Oil prices jump as Iran warns Strait of Hormuz  cannot be the same,1773748800,0.64,0.72,1.0,0.07840000000000001,True
+semantic,Trump threatens Iran oil infrastructure as gas prices surge nationwide,1773755100,0.62,0.63,1.0,0.1369,True
+semantic,Iran  Starts New Phase Of Oil War  After Energy Production Hit,1773759600,0.5993941018766756,0.5993941018766756,1.0,0.16048508561119534,False
+semantic,Oil surges 3 % as Iranian strikes on UAE renew supply fears,1773765000,0.6099999786499901,0.62,1.0,0.1444,True
+semantic,Oil prices jump as Iran warns Strait of Hormuz  cannot be the same  | News,1773767700,0.5816666666666667,0.5816666666666667,1.0,0.17500277777777778,False
+semantic,Oil and gas prices resume rise after Iran attacks production facilities,1773794700,0.64,0.74,1.0,0.06760000000000001,True
+semantic,Both sides in Iran war ratchet up attacks as oil prices surge,1773884700,0.75,0.8,1.0,0.03999999999999998,True
+semantic,Oil rises 3 % after Iran strikes Middle East energy facilities,1773887400,0.75,0.83,1.0,0.028900000000000012,True
+semantic,"Iran War Day 20 Live News : Energy site targets widen on both sides , US weighs boots on ground , oil surges over $108",1773892800,0.75,0.79,1.0,0.044099999999999986,True
+semantic,Oil rises after Iran strikes Middle East energy facilities,1773900900,0.75,0.75,1.0,0.0625,False
+semantic,Iran - US war live : Oil prices surge after Trump threatens to  massively blow up  Iranian gas field,1773922500,0.7599993311992509,0.7599993311992509,1.0,0.05760032102480687,False
+semantic,Oil Prices Spike Again After Iran War Attacks,1773927000,0.7599999927039999,0.77,1.0,0.05289999999999999,True
+semantic,Oil Prices Spike Again After Iran War Attacks | NewsRadio 1450 / 1370 WKIP,1773928800,0.7599993311992509,0.77,1.0,0.05289999999999999,True
+semantic,Oil Prices Spike Again After Iran War Attacks | News Radio 830 KHVH,1773932400,0.82,0.82,1.0,0.03240000000000002,False
+semantic,Oil Prices Spike Again After Iran War Attacks | NewsRadio 800 WVHU,1773936000,0.82,0.82,1.0,0.03240000000000002,False
+semantic,"Oil Prices Spike Again After Iran War Attacks | Newstalk 1400 , 104 . 5 , and 105 . 9 WJMX",1773939600,0.76,0.7969,1.0,0.04124960999999998,True
+semantic,Oil and gas prices soar after Iran attacks Qatar facility | News,1773947700,0.72,0.73,1.0,0.0729,True
+semantic,Oil and natural gas prices soar as Iran attacks Gulf energy facilities,1773953100,0.68,0.68,1.0,0.10239999999999996,False
+semantic,"Stocks tumble , oil jumps on Trump Iran ultimatum",1774269900,0.68,0.68,1.0,0.10239999999999996,False
+semantic,Oil falls over 13 % on Trump postponing military strikes on Iran energy infrastructure,1774272600,0.6,0.6,1.0,0.16000000000000003,False
+semantic,Oil prices tumble as global markets rebound after Trump halts Iran strikes,1774281600,0.64,0.64,1.0,0.1296,False
+semantic,Oil rises as markets assess supply risks after Iran denies US talks,1774314900,0.73,0.73,1.0,0.0729,False
+semantic,Oil falls below $ 100 as Trump postpones military strikes on Iranian power plants for five days,1774317600,0.73,0.72,1.0,0.07840000000000001,True
+semantic,"Oil prices rise as Iran denies US talks , supply fears return",1774328400,0.76,0.797,1.0,0.04120899999999998,True
+semantic,"Oil price rises , Australian dollar falls as Strait of Hormuz remains effectively shut",1774332000,0.76,0.76,1.0,0.0576,False
+semantic,Oil rises as markets assess supply risk after Iran denies US talks,1774339200,0.73,0.74,1.0,0.06760000000000001,True
+semantic,"Oil Rises as Iran Denies US Talks , Supply Risks",1774356300,0.62,0.62,1.0,0.1444,False
+semantic,"Oil Prices Surge Again , US Stocks Waver as Iran Rejects US Negotiations",1774359000,0.64,0.65,1.0,0.12249999999999998,True
+semantic,Crude Oil Soars Amid Conflicting Reports On U . S .- Iran Peace Talks,1774381500,0.69,0.7,1.0,0.09000000000000002,True
+semantic,Stocks Rebound as Crude Oil Sinks After President Trump Eases Iran Threats,1774390500,0.51,0.5,1.0,0.25,True
+signal_blend,"Asian shares swoon and Kospi sinks nearly 12 %, as the war with Iran widens and oil surges higher",1772605800,0.13999988239998118,0.176877931180469,1.0,0.6775299401777447,True
+signal_blend,Stock Market Drops … Gas / Oil Price Rise … Trump War,1772607600,0.13999988239998118,0.176877931180469,1.0,0.6775299401777447,True
+signal_blend,Oil jumps 3 % as Iran crisis disrupts Middle East supply,1772616600,0.30835032442285804,0.3452283732033459,1.0,0.4287258832579369,True
+signal_blend,Markets in Europe gain while Asian shares swoon as the war with Iran widens and oil surges higher,1772618400,0.30835032442285804,0.3452283732033459,1.0,0.4287258832579369,True
+signal_blend,Oil prices jump as Hormuz tensions escalate amid Iran threat,1772622000,0.21,0.2468780487804878,1.0,0.5671926734086853,True
+signal_blend,Oil price rise slows after Trump signals tanker escorts in Hormuz,1772625600,0.25,0.28687804878048784,1.0,0.5085429173111243,True
+signal_blend,Oil falls for first time since U . S . launched war against Iran,1772632800,0.28,0.24312195121951222,1.0,0.5728643807257585,True
+signal_blend,"Dow Jones Today | US stock market LIVE Updates : Stocks open higher as oil surge eases , traders cautious amid Iran conflict",1772639100,0.21,0.17312195121951218,1.0,0.6837273075550269,True
+signal_blend,"Gas prices rise again , crude oil prices ease amid conflict with Iran",1772644500,0.18999999402857135,0.15312194524808354,1.0,0.71720243962039,True
+signal_blend,Oil Jumps 3 % as Gulf Conflict Shakes Markets,1772651700,0.18999999402857135,0.22687804280905915,1.0,0.5977175606907511,True
+signal_blend,Oil prices climb as Iran conflict disrupts shipping and fuels supply fears,1772662500,0.16,0.1968780487804878,1.0,0.6450048685306367,True
+signal_blend,Middle East oil and LNG shipping costs hit record highs amid Strait of Hormuz closure,1772667900,0.14,0.17687804878048782,1.0,0.6775297465794169,True
+signal_blend,"Oil Surges , Stocks Dive : Trump Fails to Calm Strait of Hormuz Panic",1772676000,0.1787239046442508,0.21560195342473862,1.0,0.6152802954710859,True
+signal_blend,"U . S . Stocks Fall , Oil Prices Surge Following U . S .- Israel Strikes on Iran – NaturalNews . com",1772680500,0.1787239046442508,0.21560195342473862,1.0,0.6152802954710859,True
+signal_blend,Crude oil futures rise after US - Iran naval clash - The HinduBusinessLine,1772687700,0.22,0.2568780487804878,1.0,0.5522302343842951,True
+signal_blend,"Iran - Israel War : Hormuz tensions threaten India energy lifeline as oil risk premium spikes , says Goldman Sachs",1772700300,0.23606551984949717,0.272943568629985,1.0,0.5286110543965012,True
+signal_blend,World shares are mixed as oil prices climb higher and Iran launches new attacks,1772706600,0.19,0.2268780487804878,1.0,0.5977175514574659,True
+signal_blend,Oil Surges 3 % On Supply Concerns As Iran Conflict,1772708400,0.2,0.23687804878048782,1.0,0.5823551124330756,True
+signal_blend,Dow drops 600 points as oil jumps after Iran tanker strike ; investors watch Strait of Hormuz,1772728200,0.23,0.2668780487804878,1.0,0.5374677953599047,True
+signal_blend,US stocks fall as crude oil prices climb again because of the war with Iran,1772738100,0.31265073608980615,0.349528784870294,1.0,0.42311280171231636,True
+signal_blend,India scrambles for crude as Gulf war hits supplies,1772740800,0.4299999870999978,0.46687803588048565,1.0,0.28421902862664883,True
+signal_blend,Strait of Hormuz closed : Iran leverage over global oil and gas,1772746200,0.36,0.3968780487804878,1.0,0.3637560880428316,True
+signal_blend,FinancialContent - Global Oil Prices Surge as Conflict Erupts in the Strait of Hormuz,1772749800,0.36,0.3968780487804878,1.0,0.3637560880428316,True
+signal_blend,Trump promises further action to tackle oil price rises due to war,1772753400,0.39,0.4268780487804878,1.0,0.328468770969661,True
+signal_blend,Dow tumbles nearly 800 points and oil surges as Iran conflict spills beyond the Middle East,1772758800,0.42999992207573245,0.4668779708562203,1.0,0.2842190979583811,True
+signal_blend,Oil Prices Surge as Strait of Hormuz Disruption and Middle East Conflict Threaten Global Supply,1772762400,0.38,0.4168780487804878,1.0,0.34003120999405123,True
+signal_blend,Iran war briefing : US lets India buy Russian oil after energy prices jump,1772777700,0.38,0.4168780487804878,1.0,0.34003120999405123,True
+signal_blend,Wall Street Stocks Tumble As Oil Prices Spike Amid Iran War Escalation,1772780400,0.4,0.4368780487804878,1.0,0.3171063319452707,True
+signal_blend,Crude eases as China negotiates safe passage through Hormuz ; US jobs awaits - Newsquawk EU Market Open,1772789400,0.45,0.41312195121951223,1.0,0.34442584414039257,True
+signal_blend,Iran : Oil price could hit $150 / barrel soon - Qatar warns,1772798400,0.48,0.5168780487804878,1.0,0.2334068197501487,True
+signal_blend,FinancialContent - Global Energy Markets Shaken as U . S . and Israeli Strikes on Iran Trigger 8 % Oil Price Surge,1772810100,0.52,0.5568780487804879,1.0,0.1963570636525877,True
+signal_blend,"US Oil Prices : Could oil prices reach $100 : US oil prices finally explode , now up 10 % as Trump demands Iran surrender could $100 crude ignite a new inflation shock across the U . S . economy ?",1772813700,0.47,0.5068780487804878,1.0,0.24316925877453896,True
+signal_blend,Oil posts its biggest weekly jump since 2020 as the Iran war disrupts Hormuz,1772817300,0.5,0.5368780487804878,1.0,0.2144819417013682,True
+signal_blend,Oil prices spike after Qatari minister warns Gulf output will be shut down  within days,1772822700,0.54,0.5768780487804879,1.0,0.1790321856038072,True
+signal_blend,"Strait of Hormuz closure likely temporary , oil price impact limited : Fitch",1772831700,0.569999972247182,0.6068780210276699,1.0,0.15454489035112118,True
+signal_blend,Oil surges past $90 as Strait of Hormuz shipping collapses,1772838000,0.5899999928357141,0.626878041616202,1.0,0.1392199958281607,True
+signal_blend,Oman oil hits $100 as global prices soars after Trump demand on Iran,1772844300,0.5899999933547866,0.6289268226230793,1.0,0.13769530296860363,True
+signal_blend,Oil prices could climb to $90 / bbl should Iran conflict persist – UBS | Hellenic Shipping News Worldwide,1772848800,0.6,0.6389268292682927,1.0,0.13037383462224866,True
+signal_blend,"Oil jumps to highest price since 2023 amid Iran war , weak US jobs data rattles Wall Street stocks",1772854200,0.61,0.6468780487804878,1.0,0.12469511243307553,True
+signal_blend,"US Stocks Fall on Jobs Report , Oil Prices Spike on Iran Conflict",1772858700,0.65,0.6868780487804877,1.0,0.09804535633551462,True
+signal_blend,Oil and gas prices rapidly rise as Iran war shows no signs of letting up,1772864100,0.65,0.6868780487804877,1.0,0.09804535633551462,True
+signal_blend,Oil Prices Surge Above $90 on Iran Conflict Fears,1772871300,0.67,0.7089268292682926,1.0,0.08472359071980966,True
+signal_blend,Iran : Oil prices surge to two - year high of above $90 as Qatar issues fresh warning,1772875800,0.62,0.6589268292682927,1.0,0.11633090779298035,True
+signal_blend,Oil and gas prices surge as Iran war expands,1772898300,0.580000002767365,0.6168780515478528,1.0,0.14678242738576974,True
+signal_blend,Oil and gas prices rise rapidly amid Iran war,1772902800,0.6099999786499901,0.646878027430478,1.0,0.12469512751139028,True
+signal_blend,Oil and gas prices rapidly rise amid Iran war – NBC10 Philadelphia,1772906400,0.5899998465998865,0.6268778953803742,1.0,0.139220104955779,True
+signal_blend,Crude oil jumps over 30 % amid Iran – Israel war concerns,1772910900,0.58,0.6168780487804878,1.0,0.1467824295062463,True
+signal_blend,Oil and gas prices rapidly rise amid Iran war – NBC 6 South Florida,1772924400,0.6099999786499901,0.646878027430478,1.0,0.12469512751139028,True
+signal_blend,Oil and gas prices rapidly rise amid Iran war – NBC 7 San Diego,1772929800,0.59,0.6268780487804878,1.0,0.13921999048185604,True
+signal_blend,"Crude surges past $90 as tankers avoid the Strait of Hormuz , and Trump moves havent calmed the markets",1772931600,0.6,0.6368780487804878,1.0,0.13185755145746578,True
+signal_blend,Kuwait cuts oil production as Strait of Hormuz closure disrupts global energy markets – What does this mean ? Explained,1772937900,0.66,0.6968780487804878,1.0,0.09188291731112436,True
+signal_blend,Oil and gas prices rapidly rise as Iran war shows no signs of letting up  | Peak Oil News and Message Boards,1772938800,0.66,0.6968780487804878,1.0,0.09188291731112436,True
+signal_blend,"Oil and gas prices rapidly rise , Iran war shows no signs of letting up",1772942400,0.66,0.6968780487804878,1.0,0.09188291731112436,True
+signal_blend,US oil prices notch biggest weekly surge since at least 1985 as Iran war disrupts Strait of Hormuz,1772951400,0.65,0.6868780487804877,1.0,0.09804535633551462,True
+signal_blend,Israel claims Iran F - 14 jets destroyed in attack on Isfahan airport ; oil depots hit in Tehran,1772959500,0.68,0.7168780487804878,1.0,0.08015803926234386,True
+signal_blend,Oil prices rapidly rise amid Iran war,1772963100,0.6899999585999611,0.7268780073804489,1.0,0.0745956228524741,True
+signal_blend,Trump Says US Gave India Temporary Waiver to Buy Russian Oil  To Ease Global Pressure  Amid Iran Conflict - Pragativadi I Latest Odisha News in English I Breaking News,1772965800,0.67,0.6331219512195122,1.0,0.13459950267697798,True
+signal_blend,Oil Prices Surge Above $90 Amid US - Israel Strikes on Iran,1772970300,0.68,0.7189268292682927,1.0,0.0790021273051755,True
+signal_blend,Fuel oil shortage hits Asia as Hormuz shipments collapse,1772987400,0.68,0.7168780487804878,1.0,0.08015803926234386,True
+signal_blend,Trump White House says oil price spike from Iran conflict short - term,1772990100,0.68,0.7168780487804878,1.0,0.08015803926234386,True
+signal_blend,Russia a  big winner  in oil crisis sparked by Middle East war and Strait of Hormuz closure,1772997300,0.68,0.7168780487804878,1.0,0.08015803926234386,True
+signal_blend,Chris Wright Dismisses Strait Of Hormuz Fears As Oil Prices Surge,1773001800,0.68,0.7168780487804878,1.0,0.08015803926234386,True
+signal_blend,"Iraq oil production collapses , Strait of Hormuz blocked",1773008100,0.72,0.7568780487804878,1.0,0.059108283164782865,True
+signal_blend,Oil prices soar past $100 a barrel as war escalates in Iran,1773010800,0.77,0.8068780487804879,1.0,0.037296088042831625,True
+signal_blend,Oil surges above $100 a barrel ; Trump says  small price to pay  for defeating Iran,1773014400,0.6600000790041638,0.6968781277846516,1.0,0.09188286941533798,True
+signal_blend,U . S . stock futures sink after oil surges above $100 a barrel as Iran conflict rages,1773018900,0.7477249078690656,0.7846029566495534,1.0,0.04639588628411418,True
+signal_blend,Oil rises above US$100 a barrel as Middle East war and Hormuz disruption hit supply,1773021600,0.74,0.7768780487804878,1.0,0.04978340511600237,True
+signal_blend,Oil prices surge 20 % as expanding US - Israeli war with Iran cuts supplies from Mideast,1773026100,0.7799999133332467,0.8168779621137345,1.0,0.03353368075961884,True
+signal_blend,"US - Iran war : Crude oil price hits 52 - week high , logging 20 % intraday gain , gold - silver rates crash up to 3 . 5 %",1773029700,0.77,0.8068780487804879,1.0,0.037296088042831625,True
+signal_blend,"Iran names Khamenei hardline son Mojtaba as new supreme leader , oil surges",1773033300,0.7600000144000005,0.7968780631804884,1.0,0.04125852121730968,True
+signal_blend,"Oil surges over 25 %, on track for record daily jump due to escalating Iran war",1773038700,0.76,0.7968780487804878,1.0,0.04125852706722188,True
+signal_blend,The Latest : Oil prices soar after Iran names new supreme leader and launches more attacks,1773039600,0.76,0.7968780487804878,1.0,0.04125852706722188,True
+signal_blend,Petrol cost likely to rise as oil price surges over Iran war,1773044100,0.7300000064513276,0.7668780552318154,1.0,0.05434584113250051,True
+signal_blend,Crude oil prices spike near $120 a barrel as the Iran war impedes production and shipping,1773046800,0.7439885711428798,0.7808666199233676,1.0,0.04801943826380984,True
+signal_blend,"Stock Market Today : Dow Jones , S & P 500 Futures Plunge As Oil Prices Jump , Trump Dismisses  Short Term  Spike Hims & Hers , Ovintiv , Uniqure In Focus - State Street SPDR S & P 500 ETF Trust ( ARCA : SPY )",1773050400,0.7300000630000063,0.7668781117804941,1.0,0.05434581476702778,True
+signal_blend,"Iran : EU leaders set for meeting , oil prices soar amid war",1773054000,0.75,0.7868780487804878,1.0,0.04542096609161212,True
+signal_blend,"Oil prices spike near $120 a barrel as the Iran war impedes production , shipping",1773060300,0.729999999416,0.7668780481964879,1.0,0.054345844412679034,True
+signal_blend,Oil Hits $119 as Trump Energy Promise Faces Reality - State Street Energy Select Sector SPDR ETF ( ARCA : XLE ),1773065700,0.7299998101998596,0.7668778589803474,1.0,0.05434593263358677,True
+signal_blend,Oil prices soar as Iran names new supreme leader and digs in,1773068400,0.7,0.7368780487804878,1.0,0.06923316121356336,True
+signal_blend,Oil Prices Surge Amid U . S . and Israel War Against Iran,1773073800,0.65,0.6868780487804877,1.0,0.09804535633551462,True
+signal_blend,Oil prices surge as Iran lashes out,1773076500,0.6599999889119997,0.6968780376924875,1.0,0.09188292403315705,True
+signal_blend,Chuck Schumer calls on Trump to release oil reserves amid price spike,1773079200,0.66,0.6968780487804878,1.0,0.09188291731112436,True
+signal_blend,Crude oil prices spike as a broadening Iran war threatens production,1773082800,0.67,0.7068780487804878,1.0,0.0859204782867341,True
+signal_blend,Trump limited options to curb Iran war oil price surge,1773087300,0.38,0.4168780487804878,1.0,0.34003120999405123,True
+signal_blend,"Oil prices jump and markets slide as Iran names new supreme leader and digs in - WSVN 7News | Miami News , Weather , Sports",1773090000,0.40473919657972707,0.44161724536021485,1.0,0.3117913006791145,True
+signal_blend,Gas prices surge as oil spikes amid Iran war . Here how much Americans are paying .,1773097200,0.38,0.4168780487804878,1.0,0.34003120999405123,True
+signal_blend,"Oil soars then retreats , gold drops as Iran war jolts global commodity markets",1773100800,0.4717667235787183,0.4348886747982305,1.0,0.3193508098713,True
+signal_blend,Trump says some oil sanctions will be lifted as crude surges during Iran war,1773107100,0.48,0.5168780487804878,1.0,0.2334068197501487,True
+signal_blend,Oil dives $20 to below $90 / bbl in record intraday reversal as Trump signals possible end to war,1773116100,0.49,0.4510731707317073,1.0,0.3013206638905414,True
+signal_blend,Oil falls over 6 % as Trump predicts war will end soon – Ya Libnan,1773120600,0.49,0.45312195121951215,1.0,0.29907560023795365,True
+signal_blend,Oil Price Tumbles to $90 As Trump Insists Choice of New Iran Leader  Big Mistake  – THISDAYLIVE,1773122400,0.51,0.5489268292682927,1.0,0.20346700535395593,True
+signal_blend,"Oil prices fall after Trump says Iran war will be short lived , US will remove oil - related sanctions",1773126000,0.4856287215411559,0.44875067276066805,1.0,0.3038758207818161,True
+signal_blend,Oil prices LIVE : Iran war latest as Crude drops to $92 and Trump vows  fire and fury  | World | News,1773129600,0.47,0.43312195121951214,1.0,0.32135072218917315,True
+signal_blend,Trump vows to reopen Strait of Hormuz as oil soars to eye - watering prices,1773134100,0.47,0.5068780487804878,1.0,0.24316925877453896,True
+signal_blend,"Crude oil prices drop for first time since Iran , US - Israel war",1773136800,0.46,0.42312195121951224,1.0,0.3327882831647828,True
+signal_blend,Oil prices drop amid US - Israel Iran war but markets remain volatile,1773141300,0.41624,0.37936195121951216,1.0,0.38519158759405125,True
+signal_blend,Oil Drops 7 % After Trump Predicts War Could End,1773144000,0.4,0.3631219512195122,1.0,0.40561364901844144,True
+signal_blend,Oil and gas prices fall after Trump says war is  very complete,1773162900,0.37,0.3331219512195122,1.0,0.44472633194527056,True
+signal_blend,Crude Sinks To $79 As US Navy Escorts Oil Tanker Through Strait Of Hormuz - United States Oil Fund ( ARCA : USO ),1773168300,0.38,0.34312195121951217,1.0,0.43148877096966093,True
+signal_blend,Oil prices sink 13 % as Trump predicts Middle East de - escalation,1773169200,0.4014285692493877,0.36659930095670473,1.0,0.40119644554853506,True
+signal_blend,"Oil plunges , stocks mostly rise as Trump says Iran war over  very soon",1773179100,0.39,0.4268780487804878,1.0,0.328468770969661,True
+signal_blend,Oil prices plunge to $87 . 8 per barrel as IEA eyes emergency release with Strait of Hormuz in focus,1773180900,0.47,0.43312195121951214,1.0,0.32135072218917315,True
+signal_blend,Oil price drops to $87 / barrel amid reports US escorts tanker through Hormuz,1773184500,0.42,0.3831219512195122,1.0,0.3805385270672219,True
+signal_blend,Oil prices tumble by 15 % after Trump Middle East prediction,1773189900,0.42,0.3831219512195122,1.0,0.3805385270672219,True
+signal_blend,"Brent Falls to $87 , WTI to $83 After U . S . Denies Tanker Escort Through Hormuz - Oil & Gas",1773195300,0.46,0.42312195121951224,1.0,0.3327882831647828,True
+signal_blend,Oil could hit $150 as Hormuz disruptions raise stagflation fears,1773202500,0.46,0.49687804878048786,1.0,0.2531316977989292,True
+signal_blend,"Strait of Hormuz minelaying boats struck by US as Iran war intensifies , oil prices surge",1773211500,0.45,0.48687804878048785,1.0,0.2632941368233195,True
+signal_blend,Oil drops 12 % as uncertainty surrounds Strait of Hormuz tanker traffic,1773213300,0.44,0.4031219512195122,1.0,0.35626340511600235,True
+signal_blend,Pakistan begins importing oil via Red Sea route after Strait of Hormuz closure : sources,1773217800,0.45,0.48687804878048785,1.0,0.2632941368233195,True
+signal_blend,"Oil rises despite reserve release talks , Trump suggesting Iran war nearing end",1773234000,0.489999997482955,0.5268780462634428,1.0,0.22384438310749696,True
+signal_blend,Oil price rises above $90 after ship attack in Strait of Hormuz as Iran conflict disrupts global energy markets,1773248400,0.43,0.46892682926829266,1.0,0.2820387126710292,True
+signal_blend,IEA tackles Iran war oil price spikes with record stocks release plan,1773254700,0.45999995951999545,0.49687800830048323,1.0,0.25313173853168863,True
+signal_blend,"Iran warns of  continuous strike , says crude oil could hit $200 per barrel",1773262800,0.45,0.48687804878048785,1.0,0.2632941368233195,True
+signal_blend,"Shares skid , oil surges again as Iran attacks Gulf shipping",1773278100,0.44,0.47687804878048784,1.0,0.2736565758477097,True
+signal_blend,"Dow Futures Sink 475 Points , Oil Spikes Over 7 % As Iran Warns Of $200 Price Tag And Trump Declares  We Won",1773281700,0.55,0.5868780487804879,1.0,0.17066974657941694,True
+signal_blend,"US - Israel - Iran war LIVE Updates : Brent crude hits $100 per barrel , US to release 172 mn barrels from strategic reserve",1773289800,0.65,0.6889268292682926,1.0,0.09676651754907796,True
+signal_blend,Well fill it up : US turns to emergency oil stockpile as crude prices surge amid Iran war,1773291600,0.65,0.6868780487804877,1.0,0.09804535633551462,True
+signal_blend,Oil returns to $100 as Iran intensifies attacks on shipping,1773296100,0.65,0.6889268292682926,1.0,0.09676651754907796,True
+signal_blend,Oil Surges Past $100 Again After Two Days Of Relief On Iran Tanker Attacks,1773300600,0.5999999759999961,0.6368780247804839,1.0,0.13185756888732283,True
+signal_blend,Oil near $100 : Brent jumps 7 % as Hormuz attacks rattle markets despite IEA reserve plan,1773304200,0.6,0.6389268292682927,1.0,0.13037383462224866,True
+signal_blend,Brent back at $100 as Iran steps up Gulf shipping attacks,1773308700,0.6,0.6389268292682927,1.0,0.13037383462224866,True
+signal_blend,Traders put 72 % odds on oil returning to $100 as Iran conflict hits new phase,1773309600,0.6,0.6389268292682927,1.0,0.13037383462224866,True
+signal_blend,Oil Prices Surge Over $100 Amid Gulf Conflict ; IEA Record Release ; India LPG Stabilization Efforts,1773315000,0.57,0.6068780487804878,1.0,0.15454486853063654,True
+signal_blend,"Oil prices surge above $100 per barrel after six ships attacked in Persian Gulf , Strait of Hormuz",1773317700,0.57,0.6068780487804878,1.0,0.15454486853063654,True
+signal_blend,Oil Prices Surge Again After 7 Tankers Attacked By Iran,1773322200,0.5899999704999955,0.6268780192804834,1.0,0.13922001249605534,True
+signal_blend,Oil Prices Surge Again After 7 Tankers Attacked By Iran | News Radio 1410 AM & 100 . 9 FM,1773324000,0.5899999704999955,0.6268780192804834,1.0,0.13922001249605534,True
+signal_blend,"Dow falls nearly 600 points , oil hits $100 as Iran new leader to keep Strait of Hormuz blocked",1773329400,0.6,0.6389268292682927,1.0,0.13037383462224866,True
+signal_blend,US - Iran war : How Strait of Hormuz closure impacts global oil supply - explained in 5 charts,1773331200,0.6,0.6368780487804878,1.0,0.13185755145746578,True
+signal_blend,Energy Secretary wont rule out $200 oil prices as Iran hits ships,1773334800,0.58,0.6168780487804878,1.0,0.1467824295062463,True
+signal_blend,FinancialContent - Global Energy Shock : Wall Street Reeling as Hormuz Closure Drives Brent Past $100,1773342000,0.5683350676378772,0.6052131164183651,1.0,0.1558566834480994,True
+signal_blend,Oil jumps to $100 per barrel and stocks sink worldwide with no clear end in sight for the Iran war - Las Vegas Sun News,1773349200,0.57,0.6089268292682927,1.0,0.1529382248661511,True
+signal_blend,Oil jumps to $100 per barrel and stocks sink worldwide with no clear end in sight for the Iran war,1773355500,0.6099999978037803,0.648926827072073,1.0,0.1232523727496821,True
+signal_blend,Iran says will make US regret war as oil prices soar,1773359100,0.6099999978037803,0.6468780465842682,1.0,0.12469511398414228,True
+signal_blend,"The Latest : Crude oil hits $100 a barrel as Iran vows to keep fighting after 6 , 000 US airstrikes",1773362700,0.56,0.5989268292682928,1.0,0.16085968828078517,True
+signal_blend,"Oil jumps to $100 per barrel and stocks sink worldwide with no clear end in sight for the Iran war - Boston News , Weather , Sports",1773363600,0.56,0.5989268292682928,1.0,0.16085968828078517,True
+signal_blend,"Asian stocks slide as Iran war keeps oil near $100 , dents rate - cut bets",1773369000,0.5899999945282256,0.6289268237965183,1.0,0.13769530209774017,True
+signal_blend,"US Stock Market | Wall Street ends sharply lower as Iran war intensifies , crude price soars",1773370800,0.5899999945282256,0.6268780433087134,1.0,0.13921999456513431,True
+signal_blend,"Asian stocks slide as Iran war keeps oil near $100 , dents rate - cut bets - Markets",1773374400,0.5600000070400001,0.5989268363082927,1.0,0.16085968263367506,True
+signal_blend,Asian stocks slide as Iran war keeps oil near $100,1773378000,0.57,0.6089268292682927,1.0,0.1529382248661511,True
+signal_blend,"Oil prices jump to $100 per barrel , stocks sink worldwide with no clear end in sight for Iran war",1773381600,0.5899998465998865,0.6289266758681791,1.0,0.13769541188223944,True
+signal_blend,Asia shares are mostly lower and oil hovers near $100 a barrel over Iran war worries,1773387000,0.57,0.6089268292682927,1.0,0.1529382248661511,True
+signal_blend,"Asian stocks slide as Iran war keeps oil near $100 , dents rate - cut bets | The Asahi Shimbun : Breaking News , Japan News and Analysis",1773389700,0.625,0.6639268292682927,1.0,0.11294517608566328,True
+signal_blend,World most dangerous oil bottleneck : Are there alternative routes if Iran keeps Strait of Hormuz blocked ?,1773396000,0.58,0.6168780487804878,1.0,0.1467824295062463,True
+signal_blend,India bonds pressured by oil surge ; RBI likely shielding 10 - yr bond as Iran war set to enter third week,1773405900,0.65,0.6868780487804877,1.0,0.09804535633551462,True
+signal_blend,"Oil jumps to $100 per barrel and stocks sink worldwide with no clear end in sight for the Iran war | News , Sports , Jobs",1773416700,0.66,0.6989268292682926,1.0,0.0906450541344438,True
+signal_blend,Crude futures turn positive on continued Hormuz closure,1773426600,0.619999968999986,0.6568780177804738,1.0,0.11773269468225683,True
+signal_blend,Goldman Sachs Warns Oil Prices Could Exceed 2008 Peak as Hormuz Closure Persists  | Peak Oil News and Message Boards,1773435600,0.6599999969503271,0.6968780457308149,1.0,0.09188291915996993,True
+signal_blend,Bitcoin Weakens as Oil Surges Back Above $100 on Iran War,1773446400,0.64,0.6768780487804877,1.0,0.10440779535990485,True
+signal_blend,"US launches fresh strikes on Iran , oil prices rise",1773450000,0.65,0.6868780487804877,1.0,0.09804535633551462,True
+signal_blend,"Global crude oil prices may hit USD 120 / barrel in short term , USD 150 if gulf war extends over a month : Kotak Chainwala",1773461700,0.6700001177193251,0.7068781664998129,1.0,0.08592040927451139,True
+signal_blend,Trump threatens Iran oil hub as strait tensions rise,1773469800,0.670000217800074,0.7068782665805619,1.0,0.08592035060281616,True
+signal_blend,"White House begging world , including India , to buy Russian crude : Iran hits out at US",1773471600,0.670000217800074,0.7068782665805619,1.0,0.08592035060281616,True
+signal_blend,"Begging the world , including India , to buy Russian oil : Iran Araghchi hits out at US",1773489600,0.67,0.7068780487804878,1.0,0.0859204782867341,True
+signal_blend,"MACAU DAILY TIMES 澳門每日時報Crude can jump to $150 per barrel , analysts say as no clear end in sight for the Iran war",1773493200,0.67,0.7068780487804878,1.0,0.0859204782867341,True
+signal_blend,Iran threatens to strike oil facilities after U . S . hits Kharg Island – NBC New York,1773499500,0.7,0.7368780487804878,1.0,0.06923316121356336,True
+signal_blend,Iran threatens to strike oil facilities after U . S . hits Kharg Island – NBC Connecticut,1773500400,0.7,0.7368780487804878,1.0,0.06923316121356336,True
+signal_blend,World Economy Latest : Oil Hits $100 in Second Week of Iran War,1773516600,0.69,0.7289268292682927,1.0,0.07348066389054135,True
+signal_blend,Strait of Hormuz open ? Iran FM says key oil route closed only to  enemies,1773535500,0.7399998963999731,0.7768779451804609,1.0,0.049783451346893395,True
+signal_blend,"Strait Of Hormuz Open To All , But …: Iran Says Key Oil Route Closed For US , Israel And Their Allies | World News",1773549000,0.6799999149999575,0.7168779637804453,1.0,0.08015808739310683,True
+signal_blend,US Israel Iran war : Will oil prices rise on Monday ? Here what we know,1773575100,0.68,0.7168780487804878,1.0,0.08015803926234386,True
+signal_blend,"Individual investors are chasing oil Iran conflict surge , institutions are thinking what comes next",1773603000,0.73,0.7668780487804878,1.0,0.05434584414039262,True
+signal_blend,Energy Secretary Chris Wright Says Trump Admin Has Trick Up Its Sleeve To Ease Oil Price Rise Amid Iran Conflict,1773604800,0.75,0.7868780487804878,1.0,0.04542096609161212,True
+signal_blend,Oil prices climb past $105 a barrel as war in Iran enters third week,1773620100,0.7245555770720372,0.7614336258525249,1.0,0.05691391487387305,True
+signal_blend,Oil prices rise after Trump claims US  totally demolished  Iran Kharg Island export hub | US - Israel war on Iran,1773624600,0.75,0.7868780487804878,1.0,0.04542096609161212,True
+signal_blend,Oil Rises as Traders Assess U . S . Plan to Reopen Strait of Hormuz,1773631800,0.69,0.7268780487804878,1.0,0.07459560023795361,True
+signal_blend,Dow Futures Rise While Oil Hovers Near $100 : Trump Warns NATO Of  Very Bad  Future If Allies Dont Help Reopen Strait Of Hormuz,1773635400,0.68,0.7189268292682927,1.0,0.0790021273051755,True
+signal_blend,"Oil Prices Surge Nearly 4 % As US Strikes On Iran Kharg Island Escalate West Asia Conflict , Strait Of Hormuz Tensions Mount",1773639000,0.6899999917199968,0.7268780405004847,1.0,0.0745956047608549,True
+signal_blend,Iran hits Gulf neighbors and keeps stranglehold on oil shipping as concerns rise of energy crisis,1773641700,0.6899999868899976,0.7268780356704854,1.0,0.07459560739921266,True
+signal_blend,Oil rises as Trump urges nations to help reopen Hormuz,1773648000,0.7166555585018072,0.753533607282295,1.0,0.06074568273927798,True
+signal_blend,Iran hits Gulf neighbours and keeps stranglehold on oil shipping as concerns rise of energy crisis,1773651600,0.7099999431998909,0.7468779919803786,1.0,0.06407075094388527,True
+signal_blend,Oil Will Be Over $300 A Barrel : Did Donald Trump Predict Strait Of Hormuz Closure A Decade Ago ? POTU 2011 Tweet Goes Viral Amid US - Iran War,1773665100,0.65,0.6868780487804877,1.0,0.09804535633551462,True
+signal_blend,Oil eases on hopes for Strait of Hormuz passage,1773668700,0.65,0.6131219512195122,1.0,0.1496746246281975,True
+signal_blend,"Oil eases , equities rise as market focuses on Strait of Hormuz",1773683100,0.63,0.5931219512195122,1.0,0.16554974657941704,True
+signal_blend,Oil Prices Drop Below $100 . Here are the 2 Developments in Iran Affecting Major Oil Stocks .,1773693000,0.63,0.5931219512195122,1.0,0.16554974657941704,True
+signal_blend,"Oil prices drop , stocks see their best day since Iran war began",1773698400,0.64,0.6031219512195122,1.0,0.15751218560380728,True
+signal_blend,"US stocks climb to their best day since the Iran war began after oil prices ease | News , Sports , Jobs",1773711000,0.6660075074626212,0.6291294586821333,1.0,0.13754495841740746,True
+signal_blend,"Dow Futures Fall 100 Points , Oil Jumps Above $95 As US Allies Reject Trump Call To Escort Tankers In Hormuz",1773715500,0.65,0.6868780487804877,1.0,0.09804535633551462,True
+signal_blend,Oil prices jump over 2 % as Hormuz disruption deepens supply crisis,1773718200,0.65,0.6868780487804877,1.0,0.09804535633551462,True
+signal_blend,"Oil price today ( March 17 , 2026 ): Crude continues to climb amid Hormuz supply crisis ; Brent , WTI jump 2 %",1773721800,0.65,0.6868780487804877,1.0,0.09804535633551462,True
+signal_blend,Oil Jumps Over 2 % To $102 . 69 As Iran War Fuels Supply Fears,1773723600,0.65,0.6868780487804877,1.0,0.09804535633551462,True
+signal_blend,Oil surges as supply dwindles amid Iran war,1773731700,0.6699999966499998,0.7068780454304876,1.0,0.08592048025065128,True
+signal_blend,Oil Prices Rise as Trump Presses Allies on Strait of Hormuz Security,1773734400,0.6699999966499998,0.7068780454304876,1.0,0.08592048025065128,True
+signal_blend,Dow Jones Top Energy Headlines at 4 AM ET : Oil prices drop more than 5 % as U . S . calls for international effort to secure Strait of Hormuz | Sable ...,1773738900,0.6699999921833308,0.633121943402843,1.0,0.13459950841250673,True
+signal_blend,Stocks mixed as oil prices rise again after Iran strikes,1773741600,0.65,0.6868780487804877,1.0,0.09804535633551462,True
+signal_blend,Oil prices jump as Iran warns Strait of Hormuz  cannot be the same,1773748800,0.64,0.6768780487804877,1.0,0.10440779535990485,True
+signal_blend,Trump threatens Iran oil infrastructure as gas prices surge nationwide,1773755100,0.62,0.6568780487804878,1.0,0.11773267340868529,True
+signal_blend,Iran  Starts New Phase Of Oil War  After Energy Production Hit,1773759600,0.5993941018766756,0.6362721506571634,1.0,0.13229794838756526,True
+signal_blend,Oil surges 3 % as Iranian strikes on UAE renew supply fears,1773765000,0.6099999786499901,0.646878027430478,1.0,0.12469512751139028,True
+signal_blend,Oil prices jump as Iran warns Strait of Hormuz  cannot be the same  | News,1773767700,0.5816666666666667,0.6185447154471544,1.0,0.14550813411329241,True
+signal_blend,Oil and gas prices resume rise after Iran attacks production facilities,1773794700,0.64,0.6768780487804877,1.0,0.10440779535990485,True
+signal_blend,Both sides in Iran war ratchet up attacks as oil prices surge,1773884700,0.75,0.7868780487804878,1.0,0.04542096609161212,True
+signal_blend,Oil rises 3 % after Iran strikes Middle East energy facilities,1773887400,0.75,0.7868780487804878,1.0,0.04542096609161212,True
+signal_blend,"Iran War Day 20 Live News : Energy site targets widen on both sides , US weighs boots on ground , oil surges over $108",1773892800,0.75,0.7868780487804878,1.0,0.04542096609161212,True
+signal_blend,Oil rises after Iran strikes Middle East energy facilities,1773900900,0.75,0.7868780487804878,1.0,0.04542096609161212,True
+signal_blend,Iran - US war live : Oil prices surge after Trump threatens to  massively blow up  Iranian gas field,1773922500,0.7599993311992509,0.7968773799797386,1.0,0.04125879876389549,True
+signal_blend,Oil Prices Spike Again After Iran War Attacks,1773927000,0.7599999927039999,0.7968780414844877,1.0,0.04125853003117749,True
+signal_blend,Oil Prices Spike Again After Iran War Attacks | NewsRadio 1450 / 1370 WKIP,1773928800,0.7599993311992509,0.7968773799797386,1.0,0.04125879876389549,True
+signal_blend,Oil Prices Spike Again After Iran War Attacks | News Radio 830 KHVH,1773932400,0.82,0.8568780487804878,1.0,0.020483892920880434,True
+signal_blend,Oil Prices Spike Again After Iran War Attacks | NewsRadio 800 WVHU,1773936000,0.82,0.8568780487804878,1.0,0.020483892920880434,True
+signal_blend,"Oil Prices Spike Again After Iran War Attacks | Newstalk 1400 , 104 . 5 , and 105 . 9 WJMX",1773939600,0.76,0.7968780487804878,1.0,0.04125852706722188,True
+signal_blend,Oil and gas prices soar after Iran attacks Qatar facility | News,1773947700,0.72,0.7568780487804878,1.0,0.059108283164782865,True
+signal_blend,Oil and natural gas prices soar as Iran attacks Gulf energy facilities,1773953100,0.68,0.7168780487804878,1.0,0.08015803926234386,True
+signal_blend,"Stocks tumble , oil jumps on Trump Iran ultimatum",1774269900,0.68,0.7168780487804878,1.0,0.08015803926234386,True
+signal_blend,Oil falls over 13 % on Trump postponing military strikes on Iran energy infrastructure,1774272600,0.6,0.5631219512195123,1.0,0.19086242950624624,True
+signal_blend,Oil prices tumble as global markets rebound after Trump halts Iran strikes,1774281600,0.64,0.6031219512195122,1.0,0.15751218560380728,True
+signal_blend,Oil rises as markets assess supply risks after Iran denies US talks,1774314900,0.73,0.7668780487804878,1.0,0.05434584414039262,True
+signal_blend,Oil falls below $ 100 as Trump postpones military strikes on Iranian power plants for five days,1774317600,0.73,0.6931219512195123,1.0,0.09417413682331942,True
+signal_blend,"Oil prices rise as Iran denies US talks , supply fears return",1774328400,0.76,0.7968780487804878,1.0,0.04125852706722188,True
+signal_blend,"Oil price rises , Australian dollar falls as Strait of Hormuz remains effectively shut",1774332000,0.76,0.7231219512195122,1.0,0.07666145389649019,True
+signal_blend,Oil rises as markets assess supply risk after Iran denies US talks,1774339200,0.73,0.7668780487804878,1.0,0.05434584414039262,True
+signal_blend,"Oil Rises as Iran Denies US Talks , Supply Risks",1774356300,0.62,0.6568780487804878,1.0,0.11773267340868529,True
+signal_blend,"Oil Prices Surge Again , US Stocks Waver as Iran Rejects US Negotiations",1774359000,0.64,0.6768780487804877,1.0,0.10440779535990485,True
+signal_blend,Crude Oil Soars Amid Conflicting Reports On U . S .- Iran Peace Talks,1774381500,0.69,0.7268780487804878,1.0,0.07459560023795361,True
+signal_blend,Stocks Rebound as Crude Oil Sinks After President Trump Eases Iran Threats,1774390500,0.51,0.47312195121951217,1.0,0.2776004782867341,True
+zi,"Asian shares swoon and Kospi sinks nearly 12 %, as the war with Iran widens and oil surges higher",1772605800,0.13999988239998118,0.1399998257839718,1.0,0.7396002996515988,False
+zi,Stock Market Drops … Gas / Oil Price Rise … Trump War,1772607600,0.13999988239998118,0.1399998257839718,1.0,0.7396002996515988,False
+zi,Oil jumps 3 % as Iran crisis disrupts Middle East supply,1772616600,0.30835032442285804,0.47670072870172864,1.0,0.2738421273413018,True
+zi,Markets in Europe gain while Asian shares swoon as the war with Iran widens and oil surges higher,1772618400,0.30835032442285804,0.47670072870172864,1.0,0.2738421273413018,True
+zi,Oil prices jump as Hormuz tensions escalate amid Iran threat,1772622000,0.21,0.12016499199451797,1.0,0.7741096413120065,True
+zi,Oil price rise slows after Trump signals tanker escorts in Hormuz,1772625600,0.25,0.2083318109041073,1.0,0.6267385216263702,True
+zi,Oil falls for first time since U . S . launched war against Iran,1772632800,0.28,0.3679345051720031,1.0,0.3995067897521606,True
+zi,"Dow Jones Today | US stock market LIVE Updates : Stocks open higher as oil surge eases , traders cautious amid Iran conflict",1772639100,0.21,0.20120731056927568,1.0,0.6380697606879696,False
+zi,"Gas prices rise again , crude oil prices ease amid conflict with Iran",1772644500,0.18999999402857135,0.16454063195975174,1.0,0.697992355646211,True
+zi,Oil Jumps 3 % as Gulf Conflict Shakes Markets,1772651700,0.18999999402857135,0.16454063195975174,1.0,0.697992355646211,True
+zi,Oil prices climb as Iran conflict disrupts shipping and fuels supply fears,1772662500,0.16,0.12076234052187348,1.0,0.773058861844574,True
+zi,Middle East oil and LNG shipping costs hit record highs amid Strait of Hormuz closure,1772667900,0.14,0.07334043807053417,1.0,0.8586979437153096,True
+zi,"Oil Surges , Stocks Dive : Trump Fails to Calm Strait of Hormuz Panic",1772676000,0.1787239046442508,0.15995491402570247,1.0,0.7056757464695649,True
+zi,"U . S . Stocks Fall , Oil Prices Surge Following U . S .- Israel Strikes on Iran – NaturalNews . com",1772680500,0.1787239046442508,0.15995491402570247,1.0,0.7056757464695649,True
+zi,Crude oil futures rise after US - Iran naval clash - The HinduBusinessLine,1772687700,0.22,0.2663252717260002,1.0,0.5382786069079275,True
+zi,"Iran - Israel War : Hormuz tensions threaten India energy lifeline as oil risk premium spikes , says Goldman Sachs",1772700300,0.23606551984949717,0.26490078323001043,1.0,0.5403708584958521,True
+zi,World shares are mixed as oil prices climb higher and Iran launches new attacks,1772706600,0.19,0.17195678396992908,1.0,0.6856555676134227,True
+zi,Oil Surges 3 % On Supply Concerns As Iran Conflict,1772708400,0.2,0.18779011730326242,1.0,0.6596848935502482,True
+zi,Dow drops 600 points as oil jumps after Iran tanker strike ; investors watch Strait of Hormuz,1772728200,0.23,0.2027409463586452,1.0,0.6356219986131088,True
+zi,US stocks fall as crude oil prices climb again because of the war with Iran,1772738100,0.31265073608980615,0.3627296463824908,1.0,0.4061135035997853,True
+zi,India scrambles for crude as Gulf war hits supplies,1772740800,0.4299999870999978,0.5111980552344392,1.0,0.23892734120659437,True
+zi,Strait of Hormuz closed : Iran leverage over global oil and gas,1772746200,0.36,0.3350000019550002,1.0,0.44222499739984983,True
+zi,FinancialContent - Global Oil Prices Surge as Conflict Erupts in the Strait of Hormuz,1772749800,0.36,0.3350000019550002,1.0,0.44222499739984983,True
+zi,Trump promises further action to tackle oil price rises due to war,1772753400,0.39,0.41666666666666674,1.0,0.3402777777777777,True
+zi,Dow tumbles nearly 800 points and oil surges as Iran conflict spills beyond the Middle East,1772758800,0.42999992207573245,0.4857012012907899,1.0,0.2645032543537365,True
+zi,Oil Prices Surge as Strait of Hormuz Disruption and Middle East Conflict Threaten Global Supply,1772762400,0.38,0.3832013636330139,1.0,0.38044055782417363,False
+zi,Iran war briefing : US lets India buy Russian oil after energy prices jump,1772777700,0.38,0.35443979109742973,1.0,0.4167479833183302,True
+zi,Wall Street Stocks Tumble As Oil Prices Spike Amid Iran War Escalation,1772780400,0.4,0.3944397910974297,1.0,0.3667031666061245,False
+zi,Crude eases as China negotiates safe passage through Hormuz ; US jobs awaits - Newsquawk EU Market Open,1772789400,0.45,0.489118933778297,1.0,0.260999463823824,True
+zi,Iran : Oil price could hit $150 / barrel soon - Qatar warns,1772798400,0.48,0.5166218466401817,1.0,0.23365443914554798,True
+zi,FinancialContent - Global Energy Markets Shaken as U . S . and Israeli Strikes on Iran Trigger 8 % Oil Price Surge,1772810100,0.52,0.528699266194994,1.0,0.22212438168513715,False
+zi,"US Oil Prices : Could oil prices reach $100 : US oil prices finally explode , now up 10 % as Trump demands Iran surrender could $100 crude ignite a new inflation shock across the U . S . economy ?",1772813700,0.47,0.4270325995283272,1.0,0.3282916420032663,True
+zi,Oil posts its biggest weekly jump since 2020 as the Iran war disrupts Hormuz,1772817300,0.5,0.4870325995283272,1.0,0.2631355539466655,True
+zi,Oil prices spike after Qatari minister warns Gulf output will be shut down  within days,1772822700,0.54,0.5661226848235535,1.0,0.18824952462472144,True
+zi,"Strait of Hormuz closure likely temporary , oil price impact limited : Fitch",1772831700,0.569999972247182,0.6119033213656392,1.0,0.15061903196702234,True
+zi,Oil surges past $90 as Strait of Hormuz shipping collapses,1772838000,0.5899999928357141,0.6390580672309528,1.0,0.13027907883105538,True
+zi,Oman oil hits $100 as global prices soars after Trump demand on Iran,1772844300,0.5899999933547866,0.6290580598677805,1.0,0.1375979229490551,True
+zi,Oil prices could climb to $90 / bbl should Iran conflict persist – UBS | Hellenic Shipping News Worldwide,1772848800,0.6,0.6115580941522867,1.0,0.1508871142186038,True
+zi,"Oil jumps to highest price since 2023 amid Iran war , weak US jobs data rattles Wall Street stocks",1772854200,0.61,0.600890528405758,1.0,0.15928837031623508,False
+zi,"US Stocks Fall on Jobs Report , Oil Prices Spike on Iran Conflict",1772858700,0.65,0.6594033542706891,1.0,0.11600607508205774,False
+zi,Oil and gas prices rapidly rise as Iran war shows no signs of letting up,1772864100,0.65,0.6594033542706891,1.0,0.11600607508205774,False
+zi,Oil Prices Surge Above $90 on Iran Conflict Fears,1772871300,0.67,0.7000000000000001,1.0,0.08999999999999996,True
+zi,Iran : Oil prices surge to two - year high of above $90 as Qatar issues fresh warning,1772875800,0.62,0.6005028096834546,1.0,0.1595980050708141,True
+zi,Oil and gas prices surge as Iran war expands,1772898300,0.580000002767365,0.5466666717688197,1.0,0.20551110648515908,True
+zi,Oil and gas prices rise rapidly amid Iran war,1772902800,0.6099999786499901,0.6158332917492902,1.0,0.14758405972818595,False
+zi,Oil and gas prices rapidly rise amid Iran war – NBC10 Philadelphia,1772906400,0.5899998465998865,0.5916664101977215,1.0,0.16673632056081544,False
+zi,Crude oil jumps over 30 % amid Iran – Israel war concerns,1772910900,0.58,0.5683333844667044,1.0,0.18633606696597,True
+zi,Oil and gas prices rapidly rise amid Iran war – NBC 6 South Florida,1772924400,0.6099999786499901,0.6164768836022776,1.0,0.14708998081142094,False
+zi,Oil and gas prices rapidly rise amid Iran war – NBC 7 San Diego,1772929800,0.59,0.5770151216499574,1.0,0.17891620731280036,True
+zi,"Crude surges past $90 as tankers avoid the Strait of Hormuz , and Trump moves havent calmed the markets",1772931600,0.6,0.5978484532041232,1.0,0.16172586659031632,False
+zi,Kuwait cuts oil production as Strait of Hormuz closure disrupts global energy markets – What does this mean ? Explained,1772937900,0.66,0.6766666666666666,1.0,0.10454444444444447,True
+zi,Oil and gas prices rapidly rise as Iran war shows no signs of letting up  | Peak Oil News and Message Boards,1772938800,0.66,0.6766666666666666,1.0,0.10454444444444447,True
+zi,"Oil and gas prices rapidly rise , Iran war shows no signs of letting up",1772942400,0.66,0.6741666666666666,1.0,0.10616736111111116,True
+zi,US oil prices notch biggest weekly surge since at least 1985 as Iran war disrupts Strait of Hormuz,1772951400,0.65,0.6443287796587359,1.0,0.12650201697904404,False
+zi,Israel claims Iran F - 14 jets destroyed in attack on Isfahan airport ; oil depots hit in Tehran,1772959500,0.68,0.6908333337866667,1.0,0.09558402749746667,True
+zi,Oil prices rapidly rise amid Iran war,1772963100,0.6899999585999611,0.7041665799810569,1.0,0.0875174124001044,True
+zi,Trump Says US Gave India Temporary Waiver to Buy Russian Oil  To Ease Global Pressure  Amid Iran Conflict - Pragativadi I Latest Odisha News in English I Breaking News,1772965800,0.67,0.6409837886113328,1.0,0.1288926400398722,True
+zi,Oil Prices Surge Above $90 Amid US - Israel Strikes on Iran,1772970300,0.68,0.660833349296009,1.0,0.11503401694976303,True
+zi,Fuel oil shortage hits Asia as Hormuz shipments collapse,1772987400,0.68,0.6875000000000001,1.0,0.09765624999999993,False
+zi,Trump White House says oil price spike from Iran conflict short - term,1772990100,0.68,0.6866666666666668,1.0,0.09817777777777772,False
+zi,Russia a  big winner  in oil crisis sparked by Middle East war and Strait of Hormuz closure,1772997300,0.68,0.6816666678333335,1.0,0.10133611036833322,False
+zi,Chris Wright Dismisses Strait Of Hormuz Fears As Oil Prices Surge,1773001800,0.68,0.6726359033607505,1.0,0.10716725176843188,False
+zi,"Iraq oil production collapses , Strait of Hormuz blocked",1773008100,0.72,0.6950343927013737,1.0,0.09300402163501996,True
+zi,Oil prices soar past $100 a barrel as war escalates in Iran,1773010800,0.77,0.7766005530555554,1.0,0.04990731289508371,False
+zi,Oil surges above $100 a barrel ; Trump says  small price to pay  for defeating Iran,1773014400,0.6600000790041638,0.568586868816905,1.0,0.18611728975720232,True
+zi,U . S . stock futures sink after oil surges above $100 a barrel as Iran conflict rages,1773018900,0.7477249078690656,0.7591208347193937,1.0,0.05802277226628163,True
+zi,Oil rises above US$100 a barrel as Middle East war and Hormuz disruption hit supply,1773021600,0.74,0.7253319613228575,1.0,0.07544253147074825,True
+zi,Oil prices surge 20 % as expanding US - Israeli war with Iran cuts supplies from Mideast,1773026100,0.7799999133332467,0.7796515587084626,1.0,0.04855343557961011,False
+zi,"US - Iran war : Crude oil price hits 52 - week high , logging 20 % intraday gain , gold - silver rates crash up to 3 . 5 %",1773029700,0.77,0.7691666742299715,1.0,0.053284024286052084,False
+zi,"Iran names Khamenei hardline son Mojtaba as new supreme leader , oil surges",1773033300,0.7600000144000005,0.7526724069460141,1.0,0.061170938285878045,False
+zi,"Oil surges over 25 %, on track for record daily jump due to escalating Iran war",1773038700,0.76,0.7658333334600002,1.0,0.05483402771845548,False
+zi,The Latest : Oil prices soar after Iran names new supreme leader and launches more attacks,1773039600,0.76,0.7658333334600002,1.0,0.05483402771845548,False
+zi,Petrol cost likely to rise as oil price surges over Iran war,1773044100,0.7300000064513276,0.7208333431410525,1.0,0.07793402230180133,False
+zi,Crude oil prices spike near $120 a barrel as the Iran war impedes production and shipping,1773046800,0.7439885711428798,0.7529771380687974,1.0,0.06102029431668198,False
+zi,"Stock Market Today : Dow Jones , S & P 500 Futures Plunge As Oil Prices Jump , Trump Dismisses  Short Term  Spike Hims & Hers , Ovintiv , Uniqure In Focus - State Street SPDR S & P 500 ETF Trust ( ARCA : SPY )",1773050400,0.7300000630000063,0.7213344106160796,1.0,0.07765451070668772,False
+zi,"Iran : EU leaders set for meeting , oil prices soar amid war",1773054000,0.75,0.7583333280833328,1.0,0.05840278031527808,False
+zi,"Oil prices spike near $120 a barrel as the Iran war impedes production , shipping",1773060300,0.729999999416,0.7508333181994941,1.0,0.06208403531947458,True
+zi,Oil Hits $119 as Trump Energy Promise Faces Reality - State Street Energy Select Sector SPDR ETF ( ARCA : XLE ),1773065700,0.7299998101998596,0.7461228088055163,1.0,0.06445362820880043,True
+zi,Oil prices soar as Iran names new supreme leader and digs in,1773068400,0.7,0.6830563107984391,1.0,0.10045330212469564,True
+zi,Oil Prices Surge Amid U . S . and Israel War Against Iran,1773073800,0.65,0.6283333390598311,1.0,0.13813610685441444,True
+zi,Oil prices surge as Iran lashes out,1773076500,0.6599999889119997,0.665000013941088,1.0,0.11222499065947124,False
+zi,Chuck Schumer calls on Trump to release oil reserves amid price spike,1773079200,0.66,0.6641667034617175,1.0,0.11278400306377001,False
+zi,Crude oil prices spike as a broadening Iran war threatens production,1773082800,0.67,0.6831604588087247,1.0,0.10038729486229786,True
+zi,Trump limited options to curb Iran war oil price surge,1773087300,0.38,0.26134445255456346,1.0,0.5456120177719176,True
+zi,"Oil prices jump and markets slide as Iran names new supreme leader and digs in - WSVN 7News | Miami News , Weather , Sports",1773090000,0.40473919657972707,0.32332284571401754,1.0,0.45789197113257524,True
+zi,Gas prices surge as oil spikes amid Iran war . Here how much Americans are paying .,1773097200,0.38,0.3551913272406386,1.0,0.4157782244656892,True
+zi,"Oil soars then retreats , gold drops as Iran war jolts global commodity markets",1773100800,0.4717667235787183,0.5333329499446058,1.0,0.2177781356074038,True
+zi,Trump says some oil sanctions will be lifted as crude surges during Iran war,1773107100,0.48,0.5327942891761537,1.0,0.21828117622641552,True
+zi,Oil dives $20 to below $90 / bbl in record intraday reversal as Trump signals possible end to war,1773116100,0.49,0.4965194412534402,1.0,0.2534926730357481,False
+zi,Oil falls over 6 % as Trump predicts war will end soon – Ya Libnan,1773120600,0.49,0.4958333348850001,1.0,0.2541840262131804,False
+zi,Oil Price Tumbles to $90 As Trump Insists Choice of New Iran Leader  Big Mistake  – THISDAYLIVE,1773122400,0.51,0.5266666666666666,1.0,0.2240444444444445,True
+zi,"Oil prices fall after Trump says Iran war will be short lived , US will remove oil - related sanctions",1773126000,0.4856287215411559,0.468533637593889,1.0,0.28245649436918374,True
+zi,Oil prices LIVE : Iran war latest as Crude drops to $92 and Trump vows  fire and fury  | World | News,1773129600,0.47,0.43844845523550424,1.0,0.3153401374273915,True
+zi,Trump vows to reopen Strait of Hormuz as oil soars to eye - watering prices,1773134100,0.47,0.449281787350639,1.0,0.30329054974370684,True
+zi,"Crude oil prices drop for first time since Iran , US - Israel war",1773136800,0.46,0.43261512068397245,1.0,0.32192560127646314,True
+zi,Oil prices drop amid US - Israel Iran war but markets remain volatile,1773141300,0.41624,0.3851055672737926,1.0,0.37809516339768434,True
+zi,Oil Drops 7 % After Trump Predicts War Could End,1773144000,0.4,0.372698968581942,1.0,0.39350658401815947,True
+zi,Oil and gas prices fall after Trump says war is  very complete,1773162900,0.37,0.3558333333333333,1.0,0.4149506944444446,True
+zi,Crude Sinks To $79 As US Navy Escorts Oil Tanker Through Strait Of Hormuz - United States Oil Fund ( ARCA : USO ),1773168300,0.38,0.40416665854166384,1.0,0.3550173707934062,True
+zi,Oil prices sink 13 % as Trump predicts Middle East de - escalation,1773169200,0.4014285692493877,0.4345238142588556,1.0,0.3197633166403532,True
+zi,"Oil plunges , stocks mostly rise as Trump says Iran war over  very soon",1773179100,0.39,0.37749999852271565,1.0,0.387506251839219,True
+zi,Oil prices plunge to $87 . 8 per barrel as IEA eyes emergency release with Strait of Hormuz in focus,1773180900,0.47,0.5249999999999999,1.0,0.22562500000000008,True
+zi,Oil price drops to $87 / barrel amid reports US escorts tanker through Hormuz,1773184500,0.42,0.41833333333333333,1.0,0.3383361111111111,False
+zi,Oil prices tumble by 15 % after Trump Middle East prediction,1773189900,0.42,0.41833333333333333,1.0,0.3383361111111111,False
+zi,"Brent Falls to $87 , WTI to $83 After U . S . Denies Tanker Escort Through Hormuz - Oil & Gas",1773195300,0.46,0.4733333732000192,1.0,0.27737773578487024,True
+zi,Oil could hit $150 as Hormuz disruptions raise stagflation fears,1773202500,0.46,0.4733333732000192,1.0,0.27737773578487024,True
+zi,"Strait of Hormuz minelaying boats struck by US as Iran war intensifies , oil prices surge",1773211500,0.45,0.44755332912656126,1.0,0.30519732415914563,False
+zi,Oil drops 12 % as uncertainty surrounds Strait of Hormuz tanker traffic,1773213300,0.44,0.4250533291265612,1.0,0.3305636743484503,True
+zi,Pakistan begins importing oil via Red Sea route after Strait of Hormuz closure : sources,1773217800,0.45,0.44671999579322785,1.0,0.3061187630550458,False
+zi,"Oil rises despite reserve release talks , Trump suggesting Iran war nearing end",1773234000,0.489999997482955,0.5374232194938267,1.0,0.21397727786345647,True
+zi,Oil price rises above $90 after ship attack in Strait of Hormuz as Iran conflict disrupts global energy markets,1773248400,0.43,0.4016666666666667,1.0,0.3580027777777777,True
+zi,IEA tackles Iran war oil price spikes with record stocks release plan,1773254700,0.45999995951999545,0.4658332523733243,1.0,0.28533411427006067,False
+zi,"Iran warns of  continuous strike , says crude oil could hit $200 per barrel",1773262800,0.45,0.4525000046766671,1.0,0.29975624487904945,False
+zi,"Shares skid , oil surges again as Iran attacks Gulf shipping",1773278100,0.44,0.40015841187737605,1.0,0.35980993084147167,True
+zi,"Dow Futures Sink 475 Points , Oil Spikes Over 7 % As Iran Warns Of $200 Price Tag And Trump Declares  We Won",1773281700,0.55,0.5700000000000002,1.0,0.18489999999999984,True
+zi,"US - Israel - Iran war LIVE Updates : Brent crude hits $100 per barrel , US to release 172 mn barrels from strategic reserve",1773289800,0.65,0.7483333333333334,1.0,0.06333611111111108,True
+zi,Well fill it up : US turns to emergency oil stockpile as crude prices surge amid Iran war,1773291600,0.65,0.7483333333333334,1.0,0.06333611111111108,True
+zi,Oil returns to $100 as Iran intensifies attacks on shipping,1773296100,0.65,0.7483333333333334,1.0,0.06333611111111108,True
+zi,Oil Surges Past $100 Again After Two Days Of Relief On Iran Tanker Attacks,1773300600,0.5999999759999961,0.6081422142669853,1.0,0.15355252423958124,False
+zi,Oil near $100 : Brent jumps 7 % as Hormuz attacks rattle markets despite IEA reserve plan,1773304200,0.6,0.5956422642669933,1.0,0.1635051784471241,False
+zi,Brent back at $100 as Iran steps up Gulf shipping attacks,1773308700,0.6,0.6091598948818836,1.0,0.15275598776874028,False
+zi,Traders put 72 % odds on oil returning to $100 as Iran conflict hits new phase,1773309600,0.6,0.6091598948818836,1.0,0.15275598776874028,False
+zi,Oil Prices Surge Over $100 Amid Gulf Conflict ; IEA Record Release ; India LPG Stabilization Efforts,1773315000,0.57,0.5566598908818828,1.0,0.19655045235286403,True
+zi,"Oil prices surge above $100 per barrel after six ships attacked in Persian Gulf , Strait of Hormuz",1773317700,0.57,0.5566598908818828,1.0,0.19655045235286403,True
+zi,Oil Prices Surge Again After 7 Tankers Attacked By Iran,1773322200,0.5899999704999955,0.5974119152152074,1.0,0.16207716601068733,False
+zi,Oil Prices Surge Again After 7 Tankers Attacked By Iran | News Radio 1410 AM & 100 . 9 FM,1773324000,0.5899999704999955,0.5974119152152074,1.0,0.16207716601068733,False
+zi,"Dow falls nearly 600 points , oil hits $100 as Iran new leader to keep Strait of Hormuz blocked",1773329400,0.6,0.6175000024583337,1.0,0.14630624811937473,True
+zi,US - Iran war : How Strait of Hormuz closure impacts global oil supply - explained in 5 charts,1773331200,0.6,0.6175000024583337,1.0,0.14630624811937473,True
+zi,Energy Secretary wont rule out $200 oil prices as Iran hits ships,1773334800,0.58,0.5741666691250004,1.0,0.18133402568409693,False
+zi,FinancialContent - Global Energy Shock : Wall Street Reeling as Hormuz Closure Drives Brent Past $100,1773342000,0.5683350676378772,0.5500034710674216,1.0,0.20249687605136882,True
+zi,Oil jumps to $100 per barrel and stocks sink worldwide with no clear end in sight for the Iran war - Las Vegas Sun News,1773349200,0.57,0.5446422236361423,1.0,0.207350704495037,True
+zi,Oil jumps to $100 per barrel and stocks sink worldwide with no clear end in sight for the Iran war,1773355500,0.6099999978037803,0.6341365394587768,1.0,0.1338560717591992,True
+zi,Iran says will make US regret war as oil prices soar,1773359100,0.6099999978037803,0.6341365394587768,1.0,0.1338560717591992,True
+zi,"The Latest : Crude oil hits $100 a barrel as Iran vows to keep fighting after 6 , 000 US airstrikes",1773362700,0.56,0.5379663987651523,1.0,0.21347504867004227,True
+zi,"Oil jumps to $100 per barrel and stocks sink worldwide with no clear end in sight for the Iran war - Boston News , Weather , Sports",1773363600,0.56,0.5379663987651523,1.0,0.21347504867004227,True
+zi,"Asian stocks slide as Iran war keeps oil near $100 , dents rate - cut bets",1773369000,0.5899999945282256,0.602966387607368,1.0,0.15763568936954275,True
+zi,"US Stock Market | Wall Street ends sharply lower as Iran war intensifies , crude price soars",1773370800,0.5899999945282256,0.602966387607368,1.0,0.15763568936954275,True
+zi,"Asian stocks slide as Iran war keeps oil near $100 , dents rate - cut bets - Markets",1773374400,0.5600000070400001,0.5387997488785652,1.0,0.21270567163447454,True
+zi,Asian stocks slide as Iran war keeps oil near $100,1773378000,0.57,0.5596330675452316,1.0,0.1939230351996226,True
+zi,"Oil prices jump to $100 per barrel , stocks sink worldwide with no clear end in sight for Iran war",1773381600,0.5899998465998865,0.5996327607450046,1.0,0.16029392626866673,False
+zi,Asia shares are mostly lower and oil hovers near $100 a barrel over Iran war worries,1773387000,0.57,0.5242181763007986,1.0,0.22636834376253798,True
+zi,"Asian stocks slide as Iran war keeps oil near $100 , dents rate - cut bets | The Asahi Shimbun : Breaking News , Japan News and Analysis",1773389700,0.625,0.6533333111818049,1.0,0.12017779313617129,True
+zi,World most dangerous oil bottleneck : Are there alternative routes if Iran keeps Strait of Hormuz blocked ?,1773396000,0.58,0.5545833187155573,1.0,0.1983960199664468,True
+zi,India bonds pressured by oil surge ; RBI likely shielding 10 - yr bond as Iran war set to enter third week,1773405900,0.65,0.6486098052131276,1.0,0.12347506899235612,False
+zi,"Oil jumps to $100 per barrel and stocks sink worldwide with no clear end in sight for the Iran war | News , Sports , Jobs",1773416700,0.66,0.6666666666666666,1.0,0.11111111111111113,False
+zi,Crude futures turn positive on continued Hormuz closure,1773426600,0.619999968999986,0.6124999445176657,1.0,0.1501562929988122,False
+zi,Goldman Sachs Warns Oil Prices Could Exceed 2008 Peak as Hormuz Closure Persists  | Peak Oil News and Message Boards,1773435600,0.6599999969503271,0.6716666389673069,1.0,0.10780279596702477,True
+zi,Bitcoin Weakens as Oil Surges Back Above $100 on Iran War,1773446400,0.64,0.6266666695608063,1.0,0.1393777756168202,True
+zi,"US launches fresh strikes on Iran , oil prices rise",1773450000,0.65,0.6475000028941397,1.0,0.12425624795963154,False
+zi,"Global crude oil prices may hit USD 120 / barrel in short term , USD 150 if gulf war extends over a month : Kotak Chainwala",1773461700,0.6700001177193251,0.6833335716661232,1.0,0.10027762683373434,True
+zi,Trump threatens Iran oil hub as strait tensions rise,1773469800,0.670000217800074,0.6791670941393444,1.0,0.1029337534829923,False
+zi,"White House begging world , including India , to buy Russian crude : Iran hits out at US",1773471600,0.670000217800074,0.6791670941393444,1.0,0.1029337534829923,False
+zi,"Begging the world , including India , to buy Russian oil : Iran Araghchi hits out at US",1773489600,0.67,0.665523409763072,1.0,0.11187458941652184,False
+zi,"MACAU DAILY TIMES 澳門每日時報Crude can jump to $150 per barrel , analysts say as no clear end in sight for the Iran war",1773493200,0.67,0.665523409763072,1.0,0.11187458941652184,False
+zi,Iran threatens to strike oil facilities after U . S . hits Kharg Island – NBC New York,1773499500,0.7,0.7230234195730157,1.0,0.07671602610502568,True
+zi,Iran threatens to strike oil facilities after U . S . hits Kharg Island – NBC Connecticut,1773500400,0.7,0.7180234219063494,1.0,0.07951079059340464,True
+zi,World Economy Latest : Oil Hits $100 in Second Week of Iran War,1773516600,0.69,0.671890047503449,1.0,0.10765614092728892,True
+zi,Strait of Hormuz open ? Iran FM says key oil route closed only to  enemies,1773535500,0.7399998963999731,0.7791664680999484,1.0,0.04876744881145111,True
+zi,"Strait Of Hormuz Open To All , But …: Iran Says Key Oil Route Closed For US , Israel And Their Allies | World News",1773549000,0.6799999149999575,0.6728971852335864,1.0,0.10699625142811066,False
+zi,US Israel Iran war : Will oil prices rise on Monday ? Here what we know,1773575100,0.68,0.6950670013445425,1.0,0.09298413366900926,True
+zi,"Individual investors are chasing oil Iran conflict surge , institutions are thinking what comes next",1773603000,0.73,0.7616666532049942,1.0,0.05680278419450852,True
+zi,Energy Secretary Chris Wright Says Trump Admin Has Trick Up Its Sleeve To Ease Oil Price Rise Amid Iran Conflict,1773604800,0.75,0.7941666532049941,1.0,0.04236736665283315,True
+zi,Oil prices climb past $105 a barrel as war in Iran enters third week,1773620100,0.7245555770720372,0.7045455609466037,1.0,0.08729332555635706,True
+zi,Oil prices rise after Trump claims US  totally demolished  Iran Kharg Island export hub | US - Israel war on Iran,1773624600,0.75,0.7558881087131929,1.0,0.05959061546762193,False
+zi,Oil Rises as Traders Assess U . S . Plan to Reopen Strait of Hormuz,1773631800,0.69,0.6550547677798454,1.0,0.1189872132314164,True
+zi,Dow Futures Rise While Oil Hovers Near $100 : Trump Warns NATO Of  Very Bad  Future If Allies Dont Help Reopen Strait Of Hormuz,1773635400,0.68,0.6562870352439971,1.0,0.11813860214136128,True
+zi,"Oil Prices Surge Nearly 4 % As US Strikes On Iran Kharg Island Escalate West Asia Conflict , Strait Of Hormuz Tensions Mount",1773639000,0.6899999917199968,0.6949999831649936,1.0,0.09302501026935421,False
+zi,Iran hits Gulf neighbors and keeps stranglehold on oil shipping as concerns rise of energy crisis,1773641700,0.6899999868899976,0.6966666408616622,1.0,0.09201112676614782,False
+zi,Oil rises as Trump urges nations to help reopen Hormuz,1773648000,0.7166555585018072,0.7498686306161806,1.0,0.0625657019498247,True
+zi,Iran hits Gulf neighbours and keeps stranglehold on oil shipping as concerns rise of energy crisis,1773651600,0.7099999431998909,0.7301694462705489,1.0,0.0728085277259422,True
+zi,Oil Will Be Over $300 A Barrel : Did Donald Trump Predict Strait Of Hormuz Closure A Decade Ago ? POTU 2011 Tweet Goes Viral Amid US - Iran War,1773665100,0.65,0.6439345172208619,1.0,0.12678262802674067,False
+zi,Oil eases on hopes for Strait of Hormuz passage,1773668700,0.65,0.6439345172208619,1.0,0.12678262802674067,False
+zi,"Oil eases , equities rise as market focuses on Strait of Hormuz",1773683100,0.63,0.6225000015750005,1.0,0.14250624881087462,False
+zi,Oil Prices Drop Below $100 . Here are the 2 Developments in Iran Affecting Major Oil Stocks .,1773693000,0.63,0.635,1.0,0.13322499999999998,False
+zi,"Oil prices drop , stocks see their best day since Iran war began",1773698400,0.64,0.6508333333333335,1.0,0.12191736111111101,True
+zi,"US stocks climb to their best day since the Iran war began after oil prices ease | News , Sports , Jobs",1773711000,0.6660075074626212,0.693681681591909,1.0,0.09383091219236062,True
+zi,"Dow Futures Fall 100 Points , Oil Jumps Above $95 As US Allies Reject Trump Call To Escort Tankers In Hormuz",1773715500,0.65,0.6586660410447817,1.0,0.11650887153604268,False
+zi,Oil prices jump over 2 % as Hormuz disruption deepens supply crisis,1773718200,0.65,0.656999374378115,1.0,0.11764942917700455,False
+zi,"Oil price today ( March 17 , 2026 ): Crude continues to climb amid Hormuz supply crisis ; Brent , WTI jump 2 %",1773721800,0.65,0.656999374378115,1.0,0.11764942917700455,False
+zi,Oil Jumps Over 2 % To $102 . 69 As Iran War Fuels Supply Fears,1773723600,0.65,0.656999374378115,1.0,0.11764942917700455,False
+zi,Oil surges as supply dwindles amid Iran war,1773731700,0.6699999966499998,0.6961660343447811,1.0,0.09231507868577675,True
+zi,Oil Prices Rise as Trump Presses Allies on Strait of Hormuz Security,1773734400,0.6699999966499998,0.6961660343447811,1.0,0.09231507868577675,True
+zi,Dow Jones Top Energy Headlines at 4 AM ET : Oil prices drop more than 5 % as U . S . calls for international effort to secure Strait of Hormuz | Sable ...,1773738900,0.6699999921833308,0.6853326923572766,1.0,0.09901551449912036,True
+zi,Stocks mixed as oil prices rise again after Iran strikes,1773741600,0.65,0.642832708642004,1.0,0.12756847401600757,False
+zi,Oil prices jump as Iran warns Strait of Hormuz  cannot be the same,1773748800,0.64,0.6244993753086707,1.0,0.14100071914357853,True
+zi,Trump threatens Iran oil infrastructure as gas prices surge nationwide,1773755100,0.62,0.5891666675972225,1.0,0.1687840270131711,True
+zi,Iran  Starts New Phase Of Oil War  After Energy Production Hit,1773759600,0.5993941018766756,0.5787882037533513,1.0,0.17741937729732832,True
+zi,Oil surges 3 % as Iranian strikes on UAE renew supply fears,1773765000,0.6099999786499901,0.604217115476924,1.0,0.1566440916814065,False
+zi,Oil prices jump as Iran warns Strait of Hormuz  cannot be the same  | News,1773767700,0.5816666666666667,0.5725504932894446,1.0,0.1827130807870971,False
+zi,Oil and gas prices resume rise after Iran attacks production facilities,1773794700,0.64,0.6783621981551565,1.0,0.1034508755755828,True
+zi,Both sides in Iran war ratchet up attacks as oil prices surge,1773884700,0.75,0.7508333333333335,1.0,0.06208402777777771,False
+zi,Oil rises 3 % after Iran strikes Middle East energy facilities,1773887400,0.75,0.7508333333333335,1.0,0.06208402777777771,False
+zi,"Iran War Day 20 Live News : Energy site targets widen on both sides , US weighs boots on ground , oil surges over $108",1773892800,0.75,0.7508333333333335,1.0,0.06208402777777771,False
+zi,Oil rises after Iran strikes Middle East energy facilities,1773900900,0.75,0.7558333333333332,1.0,0.059617361111111156,False
+zi,Iran - US war live : Oil prices surge after Trump threatens to  massively blow up  Iranian gas field,1773922500,0.7599993311992509,0.7710048848015026,1.0,0.05243876278477307,True
+zi,Oil Prices Spike Again After Iran War Attacks,1773927000,0.7599999927039999,0.7685062641523965,1.0,0.05358934973668001,False
+zi,Oil Prices Spike Again After Iran War Attacks | NewsRadio 1450 / 1370 WKIP,1773928800,0.7599993311992509,0.7735049892131818,1.0,0.0512999899113209,True
+zi,Oil Prices Spike Again After Iran War Attacks | News Radio 830 KHVH,1773932400,0.82,0.8333333333333331,1.0,0.02777777777777784,True
+zi,Oil Prices Spike Again After Iran War Attacks | NewsRadio 800 WVHU,1773936000,0.82,0.8090866124877716,1.0,0.03644792153139429,True
+zi,"Oil Prices Spike Again After Iran War Attacks | Newstalk 1400 , 104 . 5 , and 105 . 9 WJMX",1773939600,0.76,0.7210966221958334,1.0,0.07778709415057371,True
+zi,Oil and gas prices soar after Iran attacks Qatar facility | News,1773947700,0.72,0.6653433476394849,1.0,0.11199507496914667,True
+zi,Oil and natural gas prices soar as Iran attacks Gulf energy facilities,1773953100,0.68,0.682151348404666,1.0,0.10102776532097205,False
+zi,"Stocks tumble , oil jumps on Trump Iran ultimatum",1774269900,0.68,0.6696142903096315,1.0,0.10915471716760847,True
+zi,Oil falls over 13 % on Trump postponing military strikes on Iran energy infrastructure,1774272600,0.6,0.583142456466541,1.0,0.1737702116007497,True
+zi,Oil prices tumble as global markets rebound after Trump halts Iran strikes,1774281600,0.64,0.6922979205002445,1.0,0.09468056972847384,True
+zi,Oil rises as markets assess supply risks after Iran denies US talks,1774314900,0.73,0.7757153310549135,1.0,0.05030361272380704,True
+zi,Oil falls below $ 100 as Trump postpones military strikes on Iranian power plants for five days,1774317600,0.73,0.7757153310549135,1.0,0.05030361272380704,True
+zi,"Oil prices rise as Iran denies US talks , supply fears return",1774328400,0.76,0.8132153299328896,1.0,0.034888512972079296,True
+zi,"Oil price rises , Australian dollar falls as Strait of Hormuz remains effectively shut",1774332000,0.76,0.8132153299328896,1.0,0.034888512972079296,True
+zi,Oil rises as markets assess supply risk after Iran denies US talks,1774339200,0.73,0.7225,1.0,0.07700624999999998,False
+zi,"Oil Rises as Iran Denies US Talks , Supply Risks",1774356300,0.62,0.6051655556288914,1.0,0.15589423846184206,True
+zi,"Oil Prices Surge Again , US Stocks Waver as Iran Rejects US Negotiations",1774359000,0.64,0.6399861293695351,1.0,0.1296099870463291,False
+zi,Crude Oil Soars Amid Conflicting Reports On U . S .- Iran Peace Talks,1774381500,0.69,0.6741666769831062,1.0,0.10616735438823147,True
+zi,Stocks Rebound as Crude Oil Sinks After President Trump Eases Iran Threats,1774390500,0.51,0.4449999852999915,1.0,0.3080250163170096,True

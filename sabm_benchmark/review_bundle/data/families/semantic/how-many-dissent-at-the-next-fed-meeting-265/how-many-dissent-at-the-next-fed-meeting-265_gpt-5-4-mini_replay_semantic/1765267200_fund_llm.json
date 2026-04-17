@@ -1,0 +1,31 @@
+{
+  "agent_id": "fund_llm",
+  "artifact_schema_version": "2.0",
+  "best_ask": 0.4749058174001865,
+  "best_bid": 0.4549058174001865,
+  "error": null,
+  "headline": "CAC 40 Remains Stationary Ahead of Fed Decisions",
+  "model": "gpt-5.4-mini",
+  "parsed_adjustment": {
+    "adjustment_direction": "NONE",
+    "adjustment_size": 0.0,
+    "confidence": 0.54,
+    "posterior_probability": 0.4342,
+    "propagated_effects": [],
+    "reasoning": "The headline is about the CAC 40 trading flat ahead of Fed decisions, which is a broad, low-signal market-setup headline rather than direct evidence about the underlying event. It does not materially change the probability of the binary outcome relative to the shared joint prior of 0.4342. Any implications are indirect and mostly reflect generic risk sentiment or European equities waiting on U.S. monetary policy, which is too weak and too diffuse to warrant a meaningful update."
+  },
+  "parsed_orders": [],
+  "parsed_reasoning": "The headline is about the CAC 40 trading flat ahead of Fed decisions, which is a broad, low-signal market-setup headline rather than direct evidence about the underlying event. It does not materially change the probability of the binary outcome relative to the shared joint prior of 0.4342. Any implications are indirect and mostly reflect generic risk sentiment or European equities waiting on U.S. monetary policy, which is too weak and too diffuse to warrant a meaningful update.",
+  "persona_prompt": "You are a fundamentalist value investor. You deeply analyze the underlying mechanics of the real-world events described in the news, estimating the true probability of the outcome. You trade against the market consensus when you believe the market's price misrepresents the intrinsic value of the event. You hold contrarian views and bet on long-term realities rather than short-term hype.",
+  "prompt": "\nYou are a prediction market trader. Your agent identity is fund_llm.\nYou are a fundamentalist value investor. You deeply analyze the underlying mechanics of the real-world events described in the news, estimating the true probability of the outcome. You trade against the market consensus when you believe the market's price misrepresents the intrinsic value of the event. You hold contrarian views and bet on long-term realities rather than short-term hype.\nYou trade binary options on world events paying out $1 for YES and $0 for NO.\nThe current replay best bid is $0.45 and replay best ask is $0.47.\n\nYou also have access to the same non-semantic prediction scaffold used by the signal-combination baseline.\nShared predictor scaffold:\n- Public market estimate: 0.4649\n- Structured local estimate: 0.3599\n- Inverse-precision public weight: 0.7073\n- Shared joint estimate: 0.4342\n- Common order threshold: 0.0100\n- Common max order size: 250.00\n\nStart from that shared joint estimate as your prior. Only update it if the bounded headline changes the probability.\n\n\nReview the latest news headline strictly sequentially without forward looking bias.\nDo not emit orders. Produce only a posterior probability update relative to the shared prior.\nIf the headline does not materially change the shared prior, keep the posterior close to the prior and use adjustment_direction NONE.\nPropagated effects are optional and should be limited to clear macro channels implied by the headline.\n\nLatest News Headline: \"CAC 40 Remains Stationary Ahead of Fed Decisions\"\n\nFormat your response strictly as JSON matching this schema:\n{\n    \"reasoning\": \"your structured narrative summary\",\n    \"posterior_probability\": 0.50,\n    \"confidence\": 0.50,\n    \"adjustment_direction\": \"NONE\",\n    \"adjustment_size\": 0.00,\n    \"propagated_effects\": [\n        {\n            \"market_channel\": \"crude_oil\",\n            \"direction\": \"UP\",\n            \"magnitude\": 0.40,\n            \"rationale\": \"short explanation\"\n        }\n    ]\n}\n",
+  "provider": "openai",
+  "raw_response": "{\n  \"reasoning\": \"The headline is about the CAC 40 trading flat ahead of Fed decisions, which is a broad, low-signal market-setup headline rather than direct evidence about the underlying event. It does not materially change the probability of the binary outcome relative to the shared joint prior of 0.4342. Any implications are indirect and mostly reflect generic risk sentiment or European equities waiting on U.S. monetary policy, which is too weak and too diffuse to warrant a meaningful update.\",\n  \"posterior_probability\": 0.4342,\n  \"confidence\": 0.54,\n  \"adjustment_direction\": \"NONE\",\n  \"adjustment_size\": 0.00,\n  \"propagated_effects\": []\n}",
+  "reduced_target_price": 0.4342,
+  "run_label": "how-many-dissent-at-the-next-fed-meeting-265_gpt-5-4-mini_replay_semantic",
+  "shared_local_signal": 0.35990581740018646,
+  "shared_market_signal": 0.4649058174001865,
+  "shared_prior_probability": 0.4341741100831133,
+  "shared_public_weight": 0.7073170731707317,
+  "signal_price": 0.4649058174001865,
+  "signal_time": 1765267200
+}

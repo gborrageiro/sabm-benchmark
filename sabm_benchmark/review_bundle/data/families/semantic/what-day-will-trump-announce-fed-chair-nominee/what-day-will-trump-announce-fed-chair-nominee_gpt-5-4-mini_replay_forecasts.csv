@@ -1,0 +1,4 @@
+baseline,headline,signal_time,signal_price,forecast_probability,observed_outcome,brier_component,clears_order_threshold
+semantic,The Dollar falls to 4 - year lows ahead of the FOMC – North American session Market wrap for January 27,1769552100,0.003,0.01,1.0,0.9801,False
+signal_blend,The Dollar falls to 4 - year lows ahead of the FOMC – North American session Market wrap for January 27,1769552100,0.003,0.01,1.0,0.9801,False
+zi,The Dollar falls to 4 - year lows ahead of the FOMC – North American session Market wrap for January 27,1769552100,0.003,0.01,1.0,0.9801,False

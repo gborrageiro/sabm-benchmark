@@ -1,0 +1,193 @@
+{
+  "outputs": [
+    {
+      "description": "Scored 13-family panel specification",
+      "expected_sha256": "5cf8d5cf6f89d36be195e37ed73a6c85536715e8656578a1f1cd531bd0fcb696",
+      "kind": "copy",
+      "name": "scored_panel_spec",
+      "output_path": "outputs/supporting/scored_panel_spec.csv",
+      "source_artifact": "scored_panel_spec"
+    },
+    {
+      "description": "External admissibility and exclusion status rows",
+      "expected_sha256": "2944e98f5c0e68d788fb110413d0a41874d90499f95f4cfd2b7fc80745afdf15",
+      "kind": "copy",
+      "name": "semantic_external_panel_status",
+      "output_path": "outputs/supporting/semantic_external_panel_status.csv",
+      "source_artifact": "semantic_external_panel_status"
+    },
+    {
+      "builder": "semantic_scored_panel_benchmark_summary",
+      "description": "Unified semantic scored-panel benchmark summary",
+      "expected_sha256": "0fd0d8d0e69c26b1136e3c99364bd26d1d48ce010f95d4ac0bbc79947a7d730a",
+      "kind": "table",
+      "name": "semantic_scored_panel_benchmark_summary",
+      "output_path": "outputs/tables/semantic_scored_panel_benchmark_summary.csv",
+      "source_artifact": "scored_panel_spec",
+      "source_artifacts": [
+        "scored_panel_spec",
+        "hormuz_summary",
+        "iran_duration_summary",
+        "march_crude_summary",
+        "vietnam_summary",
+        "portugal_presidential_summary",
+        "texas_summary",
+        "fed_december_summary",
+        "fed_january_summary",
+        "fed_chair_summary",
+        "portugal_round1_winner_summary",
+        "argentina_summary",
+        "portugal_round1_second_summary",
+        "fed_dissent_summary"
+      ]
+    },
+    {
+      "builder": "semantic_scored_panel_manuscript_matrix",
+      "description": "Unified semantic scored-panel manuscript matrix",
+      "expected_sha256": "20cd9a2c37b57af2dd8c14096af1481f6bb9a019245d2fb7735db88ff9d74fcd",
+      "kind": "table",
+      "name": "semantic_scored_panel_manuscript_matrix",
+      "output_path": "outputs/tables/semantic_scored_panel_manuscript_matrix.csv",
+      "source_artifact": "scored_panel_spec",
+      "source_artifacts": [
+        "scored_panel_spec",
+        "hormuz_summary",
+        "iran_duration_summary",
+        "march_crude_summary",
+        "vietnam_summary",
+        "portugal_presidential_summary",
+        "texas_summary",
+        "fed_december_summary",
+        "fed_january_summary",
+        "fed_chair_summary",
+        "portugal_round1_winner_summary",
+        "argentina_summary",
+        "portugal_round1_second_summary",
+        "fed_dissent_summary"
+      ]
+    },
+    {
+      "builder": "extended_data_family_inventory",
+      "description": "Extended Data Table 1 family inventory",
+      "expected_sha256": "96d16e371adbb8b078bd79c240a0b6002010609f0c8b602ae43b277682dcb450",
+      "kind": "table",
+      "name": "extended_data_family_inventory",
+      "output_path": "outputs/tables/extended_data_table_1_family_inventory.csv",
+      "source_artifact": "hormuz_summary",
+      "source_artifacts": [
+        "hormuz_summary",
+        "iran_duration_summary",
+        "march_crude_summary",
+        "vietnam_summary",
+        "texas_summary",
+        "fed_december_summary",
+        "fed_january_summary",
+        "portugal_presidential_summary"
+      ]
+    },
+    {
+      "builder": "role_evidence_summary",
+      "description": "Role-based evidence summary table",
+      "expected_sha256": "8e35859a6d02e471aa3198ede3ec6a8a101520445546aed9611f11a53e571483",
+      "kind": "table",
+      "name": "role_evidence_summary",
+      "output_path": "outputs/tables/role_evidence_summary.csv",
+      "source_artifact": "hormuz_summary",
+      "source_artifacts": [
+        "hormuz_summary",
+        "iran_duration_summary",
+        "march_crude_summary",
+        "vietnam_summary",
+        "fed_december_summary",
+        "portugal_presidential_summary"
+      ]
+    },
+    {
+      "builder": "tier2_condition_table",
+      "description": "Tier 2 condition summary table",
+      "expected_sha256": "d975d01f0ec156825f40c9de1d2a890284183d76030f01fcd620d3b097132494",
+      "kind": "table",
+      "name": "tier2_condition_summary_table",
+      "output_path": "outputs/tables/tier2_condition_summary.csv",
+      "source_artifact": "tier2_family_condition_matrix"
+    },
+    {
+      "builder": "tier2_condition_figure",
+      "description": "Tier 2 condition summary figure",
+      "expected_sha256": "d868f8e3e09e1cce9412dc4c1efa0be5618f151651b58b120fc70a2409dc039d",
+      "kind": "figure",
+      "name": "tier2_condition_summary_figure",
+      "output_path": "outputs/figures/tier2_condition_summary.png",
+      "source_artifact": "tier2_family_condition_matrix"
+    },
+    {
+      "builder": "hormuz_market_vwap",
+      "description": "Hormuz daily VWAP figure",
+      "expected_sha256": "a9909dc132850d21877e17236c99e6f7c438e9da5471b49919511bf22883c05a",
+      "kind": "figure",
+      "name": "hormuz_market_vwap_figure",
+      "output_path": "outputs/figures/hormuz_market_vwap.png",
+      "source_artifact": "hormuz_replay_fills",
+      "source_artifacts": [
+        "hormuz_replay_fills",
+        "hormuz_replay_timeline",
+        "hormuz_replay_decisions"
+      ]
+    },
+    {
+      "builder": "hormuz_cumulative_pnl",
+      "description": "Hormuz cumulative PnL figure",
+      "expected_sha256": "cc8ac56cd6d8ab9e0a80327d5bfb097c8283e1443c9cb630265688521985cab9",
+      "kind": "figure",
+      "name": "hormuz_cumulative_pnl_figure",
+      "output_path": "outputs/figures/hormuz_cumulative_pnl.png",
+      "source_artifact": "hormuz_replay_fills",
+      "source_artifacts": [
+        "hormuz_replay_fills",
+        "hormuz_replay_timeline",
+        "hormuz_replay_decisions"
+      ]
+    },
+    {
+      "description": "Unified Tier 3C heuristic selected panel",
+      "expected_sha256": "1fe01f4d5290e44c38ca4e821e63de8c0e6dae66deef0c788775249612af0490",
+      "kind": "copy",
+      "name": "heuristic_panel_selected_panel",
+      "output_path": "outputs/supporting/heuristic_panel_selected_panel.csv",
+      "source_artifact": "heuristic_panel_selected_panel"
+    },
+    {
+      "description": "Unified Tier 3C heuristic panel status",
+      "expected_sha256": "c8fc3e4433aca4a8937e2c7d19a649d5b5607d7810cdd0f8575082f3b3f275cb",
+      "kind": "copy",
+      "name": "heuristic_panel_panel_status",
+      "output_path": "outputs/supporting/heuristic_panel_panel_status.csv",
+      "source_artifact": "heuristic_panel_panel_status"
+    },
+    {
+      "description": "Unified Tier 3C heuristic manuscript matrix",
+      "expected_sha256": "ef4dde50b70bc0a4d2cacec2873c9fad507b66eaf8e1467913b31eae71826d91",
+      "kind": "copy",
+      "name": "heuristic_panel_manuscript_matrix",
+      "output_path": "outputs/tables/heuristic_panel_manuscript_matrix.csv",
+      "source_artifact": "heuristic_panel_manuscript_matrix"
+    },
+    {
+      "description": "Unified Tier 3C heuristic benchmark summary",
+      "expected_sha256": "09ea2fc1a990afa2ee2203e09e992c9938e1f855dc35ea5f4496402cb23f889e",
+      "kind": "copy",
+      "name": "heuristic_panel_benchmark_summary",
+      "output_path": "outputs/tables/heuristic_panel_benchmark_summary.csv",
+      "source_artifact": "heuristic_panel_benchmark_summary"
+    },
+    {
+      "description": "Per-file provenance manifest for the public review bundle",
+      "expected_sha256": "17118eafcdbf8da467a8bc5c4c0a300ddcefabe620d08211e9084f7017e2e361",
+      "kind": "copy",
+      "name": "bundle_provenance_manifest",
+      "output_path": "outputs/manifests/bundle_provenance.csv",
+      "source_artifact": "bundle_provenance_manifest"
+    }
+  ],
+  "version": 2
+}

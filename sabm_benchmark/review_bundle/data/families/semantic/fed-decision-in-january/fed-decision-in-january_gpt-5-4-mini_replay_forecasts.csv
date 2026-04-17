@@ -1,0 +1,55 @@
+baseline,headline,signal_time,signal_price,forecast_probability,observed_outcome,brier_component,clears_order_threshold
+semantic,U . S . Fed set to keep rates steady as officials defend independence,1769394600,0.99,0.99,1.0,0.00010000000000000018,False
+semantic,"FOMC Meeting Preview : Fed To Keep Rates on Hold , Implications for the DXY and Gold",1769447700,0.99,0.99,1.0,0.00010000000000000018,False
+semantic,BoC and Fed expected to hold interest rates steady as trade uncertainty continues,1769456700,0.99,0.99,1.0,0.00010000000000000018,False
+semantic,Fed preview : Senior economist tells brokers when to expect the next rate cut,1769476500,0.988,0.95,1.0,0.0025000000000000044,True
+semantic,Fed set to keep rates steady as Trump threatens bank independence,1769513400,0.989,0.9895,1.0,0.00011024999999999903,False
+semantic,Fed expected to keep rates unchanged as Chair Powell pivots back to economics,1769522400,0.991,0.99,1.0,0.00010000000000000018,False
+semantic,FinancialContent - Soft Landing in Sight : January PCE Data Confirms Cooling Inflation as Markets Eye Fed Rate Cuts,1769527800,0.993,0.96,1.0,0.001600000000000003,True
+semantic,Fed expected to keep rates unchanged,1769541300,0.994,0.99,1.0,0.00010000000000000018,False
+semantic,Mortgage rates steady ahead of Fed January meeting,1769556600,0.9930000069090001,0.99,1.0,0.00010000000000000018,False
+semantic,Federal Reserve likely to pause interest rate cuts at January meeting,1769561100,0.99400000594,0.9531,1.0,0.002199610000000005,True
+semantic,US Fed set to pause rate cuts as it defies Trump pressure,1769567400,0.996,0.95,1.0,0.0025000000000000044,True
+semantic,US Fed Meeting 2026 LIVE : Jerome Powell - led FOMC set to announce key interest rates ; will there be a rate cut ?,1769607900,0.996,0.9531,1.0,0.002199610000000005,True
+semantic,"With the Fed expected to hold rates today , the question is when to expect the next cut",1769610600,0.9949991243990193,0.99,1.0,0.00010000000000000018,False
+semantic,Fed Reserve expected to hold interest rates steady,1769614200,0.994,0.99,1.0,0.00010000000000000018,False
+semantic,"Federal Reserve expected to hold interest rates steady , defying Trump",1769620500,0.997,0.99,1.0,0.00010000000000000018,False
+semantic,Baystreet . ca - U . S . Federal Reserve Expected To Leave Interest Rates Unchanged,1769623200,0.997,0.99,1.0,0.00010000000000000018,False
+semantic,Federal Reserve keeps rate unchanged in 1st meeting of 2026,1769630400,0.999,0.99,1.0,0.00010000000000000018,False
+semantic,"US Fed Meeting 2026 : Jerome Powell - Led FOMC Keeps Interest Rates Unchanged , Cites Solid Economic Growth",1769648400,0.999,0.99,1.0,0.00010000000000000018,False
+signal_blend,U . S . Fed set to keep rates steady as officials defend independence,1769394600,0.99,0.99,1.0,0.00010000000000000018,False
+signal_blend,"FOMC Meeting Preview : Fed To Keep Rates on Hold , Implications for the DXY and Gold",1769447700,0.99,0.99,1.0,0.00010000000000000018,False
+signal_blend,BoC and Fed expected to hold interest rates steady as trade uncertainty continues,1769456700,0.99,0.99,1.0,0.00010000000000000018,False
+signal_blend,Fed preview : Senior economist tells brokers when to expect the next rate cut,1769476500,0.988,0.9511219512195122,1.0,0.0023890636525877498,True
+signal_blend,Fed set to keep rates steady as Trump threatens bank independence,1769513400,0.989,0.9892926829268293,1.0,0.00011464663890541365,False
+signal_blend,Fed expected to keep rates unchanged as Chair Powell pivots back to economics,1769522400,0.991,0.99,1.0,0.00010000000000000018,False
+signal_blend,FinancialContent - Soft Landing in Sight : January PCE Data Confirms Cooling Inflation as Markets Eye Fed Rate Cuts,1769527800,0.993,0.9531219512195122,1.0,0.002197551457465798,True
+signal_blend,Fed expected to keep rates unchanged,1769541300,0.994,0.99,1.0,0.00010000000000000018,False
+signal_blend,Mortgage rates steady ahead of Fed January meeting,1769556600,0.9930000069090001,0.99,1.0,0.00010000000000000018,False
+signal_blend,Federal Reserve likely to pause interest rate cuts at January meeting,1769561100,0.99400000594,0.9531219512195122,1.0,0.002197551457465798,True
+signal_blend,US Fed set to pause rate cuts as it defies Trump pressure,1769567400,0.996,0.9531219512195122,1.0,0.002197551457465798,True
+signal_blend,US Fed Meeting 2026 LIVE : Jerome Powell - led FOMC set to announce key interest rates ; will there be a rate cut ?,1769607900,0.996,0.9531219512195122,1.0,0.002197551457465798,True
+signal_blend,"With the Fed expected to hold rates today , the question is when to expect the next cut",1769610600,0.9949991243990193,0.99,1.0,0.00010000000000000018,False
+signal_blend,Fed Reserve expected to hold interest rates steady,1769614200,0.994,0.99,1.0,0.00010000000000000018,False
+signal_blend,"Federal Reserve expected to hold interest rates steady , defying Trump",1769620500,0.997,0.99,1.0,0.00010000000000000018,False
+signal_blend,Baystreet . ca - U . S . Federal Reserve Expected To Leave Interest Rates Unchanged,1769623200,0.997,0.99,1.0,0.00010000000000000018,False
+signal_blend,Federal Reserve keeps rate unchanged in 1st meeting of 2026,1769630400,0.999,0.99,1.0,0.00010000000000000018,False
+signal_blend,"US Fed Meeting 2026 : Jerome Powell - Led FOMC Keeps Interest Rates Unchanged , Cites Solid Economic Growth",1769648400,0.999,0.99,1.0,0.00010000000000000018,False
+zi,U . S . Fed set to keep rates steady as officials defend independence,1769394600,0.99,0.9890000049039153,1.0,0.00012099989211388824,False
+zi,"FOMC Meeting Preview : Fed To Keep Rates on Hold , Implications for the DXY and Gold",1769447700,0.99,0.989833333334845,1.0,0.00010336111108037343,False
+zi,BoC and Fed expected to hold interest rates steady as trade uncertainty continues,1769456700,0.99,0.99,1.0,0.00010000000000000018,False
+zi,Fed preview : Senior economist tells brokers when to expect the next rate cut,1769476500,0.988,0.9875000306942335,1.0,0.00015624923264510383,False
+zi,Fed set to keep rates steady as Trump threatens bank independence,1769513400,0.989,0.988666663689535,1.0,0.00012844451192610347,False
+zi,Fed expected to keep rates unchanged as Chair Powell pivots back to economics,1769522400,0.991,0.99,1.0,0.00010000000000000018,False
+zi,FinancialContent - Soft Landing in Sight : January PCE Data Confirms Cooling Inflation as Markets Eye Fed Rate Cuts,1769527800,0.993,0.99,1.0,0.00010000000000000018,False
+zi,Fed expected to keep rates unchanged,1769541300,0.994,0.99,1.0,0.00010000000000000018,False
+zi,Mortgage rates steady ahead of Fed January meeting,1769556600,0.9930000069090001,0.99,1.0,0.00010000000000000018,False
+zi,Federal Reserve likely to pause interest rate cuts at January meeting,1769561100,0.99400000594,0.99,1.0,0.00010000000000000018,False
+zi,US Fed set to pause rate cuts as it defies Trump pressure,1769567400,0.996,0.99,1.0,0.00010000000000000018,False
+zi,US Fed Meeting 2026 LIVE : Jerome Powell - led FOMC set to announce key interest rates ; will there be a rate cut ?,1769607900,0.996,0.99,1.0,0.00010000000000000018,False
+zi,"With the Fed expected to hold rates today , the question is when to expect the next cut",1769610600,0.9949991243990193,0.99,1.0,0.00010000000000000018,False
+zi,Fed Reserve expected to hold interest rates steady,1769614200,0.994,0.99,1.0,0.00010000000000000018,False
+zi,"Federal Reserve expected to hold interest rates steady , defying Trump",1769620500,0.997,0.99,1.0,0.00010000000000000018,False
+zi,Baystreet . ca - U . S . Federal Reserve Expected To Leave Interest Rates Unchanged,1769623200,0.997,0.99,1.0,0.00010000000000000018,False
+zi,Federal Reserve keeps rate unchanged in 1st meeting of 2026,1769630400,0.999,0.99,1.0,0.00010000000000000018,False
+zi,"US Fed Meeting 2026 : Jerome Powell - Led FOMC Keeps Interest Rates Unchanged , Cites Solid Economic Growth",1769648400,0.999,0.99,1.0,0.00010000000000000018,False

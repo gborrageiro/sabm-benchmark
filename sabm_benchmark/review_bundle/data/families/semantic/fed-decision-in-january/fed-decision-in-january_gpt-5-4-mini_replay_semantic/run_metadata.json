@@ -1,0 +1,55 @@
+{
+  "artifact_paths": {
+    "audit": "/Users/gabriel/data/polymarket/semantic_abm/fed-decision-in-january_gpt-5-4-mini_replay_audit.csv",
+    "decisions": "/Users/gabriel/data/polymarket/semantic_abm/fed-decision-in-january_gpt-5-4-mini_replay_decisions.csv",
+    "forecast": "/Users/gabriel/data/polymarket/semantic_abm/fed-decision-in-january_gpt-5-4-mini_replay_forecasts.csv",
+    "summary": "/Users/gabriel/data/polymarket/semantic_abm/fed-decision-in-january_gpt-5-4-mini_replay_summary.csv",
+    "timeline": "/Users/gabriel/data/polymarket/semantic_abm/fed-decision-in-january_gpt-5-4-mini_replay_timeline.csv"
+  },
+  "event_id": "45883",
+  "event_slug": "fed-decision-in-january",
+  "event_title": "Fed decision in January?",
+  "matched_cached_articles": 1660,
+  "replay_config": {
+    "execution_window_seconds": 3600,
+    "latency_seconds": 0.2,
+    "resolved_value": 1.0,
+    "semantic": {
+      "fallback_sensitivity": 0.2,
+      "max_order_size": 250.0,
+      "model_config": {
+        "model": "gpt-5.4-mini",
+        "provider": "openai",
+        "temperature": 0.0
+      },
+      "order_threshold": 0.01,
+      "persona_prompt": "You are a fundamentalist value investor. You deeply analyze the underlying mechanics of the real-world events described in the news, estimating the true probability of the outcome. You trade against the market consensus when you believe the market's price misrepresents the intrinsic value of the event. You hold contrarian views and bet on long-term realities rather than short-term hype.",
+      "semantic_agent_id": "fund_llm",
+      "surrogate_half_spread": 0.01
+    },
+    "signal_blend": {
+      "coordination_weight": 0.6,
+      "local_precision": 4.0,
+      "max_order_size": 250.0,
+      "order_threshold": 0.01,
+      "participant_count": 12,
+      "public_precision": 6.0,
+      "signal_sensitivity": 0.14
+    },
+    "starting_balance": 10000.0,
+    "token_id": "112838095111461683880944516726938163688341306245473734071798778736646352193304",
+    "zi": {
+      "lookback_trades": 12,
+      "max_order_size": 250.0,
+      "order_threshold": 0.01,
+      "reaction_scale": 1.0
+    }
+  },
+  "retained_directional_disclosures": 18,
+  "semantic_model": {
+    "label": "gpt-5.4-mini",
+    "model": "gpt-5.4-mini",
+    "provider": "openai",
+    "temperature": 0.0
+  }
+}

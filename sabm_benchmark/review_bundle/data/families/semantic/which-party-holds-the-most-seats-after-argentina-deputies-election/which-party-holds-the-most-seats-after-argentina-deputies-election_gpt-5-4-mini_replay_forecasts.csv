@@ -1,0 +1,7 @@
+baseline,headline,signal_time,signal_price,forecast_probability,observed_outcome,brier_component,clears_order_threshold
+semantic,Foreign leaders extend congratulations to Party General Secretary To Lam,1769318100,0.999,0.9593,1.0,0.0016564899999999966,True
+semantic,World leaders congratulate Vietnam re - elected Party chief To Lam,1769422500,0.999,0.9511,1.0,0.002391210000000005,True
+signal_blend,Foreign leaders extend congratulations to Party General Secretary To Lam,1769318100,0.999,0.9592682926829268,1.0,0.001659071980963715,True
+signal_blend,World leaders congratulate Vietnam re - elected Party chief To Lam,1769422500,0.999,0.9510731707317073,1.0,0.002393834622248666,True
+zi,Foreign leaders extend congratulations to Party General Secretary To Lam,1769318100,0.999,0.99,1.0,0.00010000000000000018,False
+zi,World leaders congratulate Vietnam re - elected Party chief To Lam,1769422500,0.999,0.99,1.0,0.00010000000000000018,False

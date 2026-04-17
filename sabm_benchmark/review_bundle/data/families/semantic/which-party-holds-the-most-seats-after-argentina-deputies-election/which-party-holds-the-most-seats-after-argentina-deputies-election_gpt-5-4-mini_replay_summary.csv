@@ -1,0 +1,4 @@
+baseline,n_forecasts,brier_score,n_trades,gross_pnl,latency_adjusted_pnl,mean_execution_latency_seconds,max_drawdown
+zi,2,0.00010000000000000018,0,0.0,0.0,0.0,0.0
+signal_blend,2,0.0020264533016061907,0,0.0,0.0,0.0,0.0
+semantic,2,0.0020238500000000006,0,0.0,0.0,0.0,0.0
