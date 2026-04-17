@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sabm-benchmark"
+version = "0.1.0"
+description = "Public reference implementation of the Semantic Agent-Based Modelling benchmark"
+readme = "README.md"
+requires-python = ">=3.13"
+authors = [
+    { name = "Gabriel Borrageiro", email = "gabrielborrageiro@gmail.com" },
+]
+maintainers = [
+    { name = "Gabriel Borrageiro", email = "gabrielborrageiro@gmail.com" },
+]
+keywords = ["benchmark", "prediction markets", "semantic agents", "NMI"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = ["matplotlib>=3.9"]
+
+[project.scripts]
+sabm-benchmark = "sabm_benchmark.cli:main"
+
+[dependency-groups]
+dev = ["pylint[spelling]", "ruff", "ty"]
+
+[tool.setuptools]
+packages = ["sabm_benchmark"]
+include-package-data = true
+
+[tool.setuptools.package-data]
+sabm_benchmark = ["sample_bundle/**/*"]
+
+[tool.ruff]
+exclude = [".git", ".ruff_cache", ".venv", "build", "dist"]
+line-length = 88
+indent-width = 4
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B", "SIM", "C90", "N", "RUF"]
+fixable = ["ALL"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
+[tool.ty.rules]
+all = "error"
+
+[tool.pylint.main]
+ignore-paths = [".venv"]
+
+[tool.pylint.design]
+max-attributes = 25
+max-locals = 20
+max-args = 8
+max-positional-arguments = 8
+min-public-methods = 1
+max-module-lines = 1200
+
+[tool.pylint.similarities]
+min-similarity-lines = 8

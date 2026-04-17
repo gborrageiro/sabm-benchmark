@@ -1,0 +1,24 @@
+{
+    "version": 1,
+    "outputs": [
+        {
+            "name": "role_summary_table",
+            "source_artifact": "role_summary_input",
+            "output_path": "outputs/tables/role_summary.csv",
+            "kind": "copy",
+            "description": "Manuscript-facing role summary table"
+        },
+        {
+            "name": "hormuz_quickcheck_figure",
+            "source_artifact": "hormuz_series",
+            "output_path": "outputs/figures/hormuz_quickcheck.png",
+            "kind": "figure",
+            "builder": "line_bar",
+            "x_column": "date",
+            "line_column": "vwap",
+            "bar_column": "fill_count",
+            "title": "Hormuz quickcheck figure",
+            "description": "Compact line-plus-bar diagnostic used to exercise the public figure builder"
+        }
+    ]
+}

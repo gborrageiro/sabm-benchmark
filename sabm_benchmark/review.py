@@ -1,0 +1,225 @@
+"""Review-ready build and validation workflow for the public SABM benchmark."""
+
+from __future__ import annotations
+
+import json
+from dataclasses import dataclass
+from pathlib import Path
+
+from sabm_benchmark.artifacts import copy_file, sha256_file
+from sabm_benchmark.contracts import (
+    ArtifactSpec,
+    OutputSpec,
+    ReviewContract,
+    ValidationCheck,
+)
+from sabm_benchmark.figures import build_line_bar_figure
+from sabm_benchmark.manifest import load_artifact_inventory, load_output_map
+
+
+@dataclass(frozen=True)
+class BuildSummary:
+    """A compact summary of one review-bundle build."""
+
+    contract: ReviewContract
+    checks: tuple[ValidationCheck, ...]
+
+
+def default_sample_bundle_root() -> Path:
+    """Return the bundled sample review bundle root."""
+
+    return Path(__file__).resolve().parent / "sample_bundle"
+
+
+def build_contract(
+    *,
+    bundle_root: Path,
+    output_root: Path,
+    prompt_path: Path,
+) -> ReviewContract:
+    """Resolve the canonical file locations for one review build."""
+
+    return ReviewContract(
+        bundle_root=bundle_root,
+        output_root=output_root,
+        prompt_path=prompt_path,
+        inventory_path=bundle_root / "manifests" / "artifact_inventory.json",
+        output_map_path=bundle_root / "manifests" / "paper_output_map.json",
+    )
+
+
+def _artifact_index(artifacts: list[ArtifactSpec]) -> dict[str, ArtifactSpec]:
+    return {artifact.name: artifact for artifact in artifacts}
+
+
+def _validate_checksum(path: Path, expected_sha256: str | None) -> ValidationCheck:
+    if expected_sha256 is None:
+        return ValidationCheck(path.name, "ok", "No expected checksum declared.")
+    actual = sha256_file(path)
+    if actual != expected_sha256:
+        return ValidationCheck(
+            path.name,
+            "mismatch",
+            f"Expected {expected_sha256}, found {actual}.",
+        )
+    return ValidationCheck(path.name, "ok", f"Checksum {actual} matches.")
+
+
+def validate_bundle(contract: ReviewContract) -> list[ValidationCheck]:
+    """Validate the review-bundle inputs and any already-built outputs."""
+
+    checks: list[ValidationCheck] = []
+
+    if contract.prompt_path.exists():
+        checks.append(
+            ValidationCheck(
+                "prompt",
+                "ok",
+                f"Prompt contract found at {contract.prompt_path}.",
+            )
+        )
+    else:
+        checks.append(
+            ValidationCheck(
+                "prompt",
+                "missing",
+                f"Prompt contract missing at {contract.prompt_path}.",
+            )
+        )
+
+    if not contract.inventory_path.exists():
+        checks.append(
+            ValidationCheck(
+                "artifact_inventory",
+                "missing",
+                f"Inventory missing at {contract.inventory_path}.",
+            )
+        )
+        return checks
+
+    if not contract.output_map_path.exists():
+        checks.append(
+            ValidationCheck(
+                "paper_output_map",
+                "missing",
+                f"Output map missing at {contract.output_map_path}.",
+            )
+        )
+        return checks
+
+    inventory = _artifact_index(load_artifact_inventory(contract.inventory_path))
+    for artifact in inventory.values():
+        source_path = contract.bundle_root / artifact.relative_path
+        if not source_path.exists():
+            checks.append(
+                ValidationCheck(
+                    artifact.name,
+                    "missing",
+                    f"Artifact missing at {source_path}.",
+                )
+            )
+            continue
+        checksum_check = _validate_checksum(source_path, artifact.expected_sha256)
+        checks.append(
+            ValidationCheck(
+                artifact.name,
+                checksum_check.status,
+                f"{artifact.classification}: {checksum_check.message}",
+            )
+        )
+
+    for output in load_output_map(contract.output_map_path):
+        destination = contract.output_root / output.output_path
+        if not destination.exists():
+            checks.append(
+                ValidationCheck(
+                    output.name,
+                    "missing",
+                    f"Output not yet built at {destination}.",
+                )
+            )
+            continue
+        checks.append(
+            ValidationCheck(
+                output.name,
+                _validate_checksum(destination, output.expected_sha256).status,
+                f"Built output present at {destination}.",
+            )
+        )
+
+    return checks
+
+
+def _build_output(
+    contract: ReviewContract,
+    output: OutputSpec,
+    inventory: dict[str, ArtifactSpec],
+) -> ValidationCheck:
+    source_spec = inventory[output.source_artifact]
+    source_path = contract.bundle_root / source_spec.relative_path
+    destination = contract.output_root / output.output_path
+
+    if output.kind == "copy":
+        copy_file(source_path, destination)
+    elif output.kind == "figure":
+        if output.builder != "line_bar":
+            raise ValueError(
+                f"Unsupported figure builder '{output.builder}' for {output.name}."
+            )
+        build_line_bar_figure(source_path, destination, output)
+    else:
+        raise ValueError(f"Unsupported output kind '{output.kind}' for {output.name}.")
+
+    checksum = sha256_file(destination)
+    return ValidationCheck(output.name, "ok", f"Built {destination} ({checksum}).")
+
+
+def rebuild_outputs(contract: ReviewContract) -> list[ValidationCheck]:
+    """Rebuild all manuscript-facing outputs declared by the bundle."""
+
+    if not contract.inventory_path.exists():
+        raise FileNotFoundError(
+            f"Missing artifact inventory: {contract.inventory_path}"
+        )
+    if not contract.output_map_path.exists():
+        raise FileNotFoundError(f"Missing output map: {contract.output_map_path}")
+
+    inventory = _artifact_index(load_artifact_inventory(contract.inventory_path))
+    outputs = load_output_map(contract.output_map_path)
+    contract.output_root.mkdir(parents=True, exist_ok=True)
+
+    checks: list[ValidationCheck] = []
+    for output in outputs:
+        if output.source_artifact not in inventory:
+            raise KeyError(
+                f"Output {output.name} refers to unknown artifact {output.source_artifact}."
+            )
+        checks.append(_build_output(contract, output, inventory))
+
+    build_report = {
+        "bundle_root": str(contract.bundle_root),
+        "output_root": str(contract.output_root),
+        "outputs": [
+            {
+                "name": output.name,
+                "source_artifact": output.source_artifact,
+                "output_path": output.output_path,
+                "kind": output.kind,
+                "builder": output.builder,
+            }
+            for output in outputs
+        ],
+    }
+    (contract.output_root / "review_build_report.json").write_text(
+        json.dumps(build_report, indent=2, sort_keys=True),
+        encoding="utf-8",
+    )
+    return checks
+
+
+def quickcheck_contract(contract: ReviewContract) -> list[ValidationCheck]:
+    """Run a compact build-and-validate pass for the bundled sample bundle."""
+
+    rebuild_checks = rebuild_outputs(contract)
+    validate_checks = validate_bundle(contract)
+    return [*rebuild_checks, *validate_checks]

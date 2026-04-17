@@ -1,0 +1,17 @@
+{
+    "version": 1,
+    "artifacts": [
+        {
+            "name": "role_summary_input",
+            "relative_path": "data/role_summary.csv",
+            "classification": "git",
+            "description": "Minimal role-summary table input for the quickcheck bundle"
+        },
+        {
+            "name": "hormuz_series",
+            "relative_path": "data/hormuz_price_series.csv",
+            "classification": "zenodo",
+            "description": "Minimal Hormuz price-series input for the quickcheck figure"
+        }
+    ]
+}

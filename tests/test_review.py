@@ -1,0 +1,72 @@
+"""Review workflow tests for the public SABM benchmark package."""
+
+from __future__ import annotations
+
+import tempfile
+import unittest
+from pathlib import Path
+
+from sabm_benchmark.review import build_contract, rebuild_outputs, validate_bundle
+
+
+class ReviewWorkflowTests(unittest.TestCase):
+    """Exercise the review-bundle build and validation workflow."""
+
+    def test_review_ready_builds_outputs_from_sample_bundle(self) -> None:
+        """Rebuilding from the bundled sample bundle should create outputs."""
+
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            output_root = Path(tmp_dir) / "review"
+            contract = build_contract(
+                bundle_root=(
+                    Path(__file__).resolve().parents[1]
+                    / "sabm_benchmark"
+                    / "sample_bundle"
+                ),
+                output_root=output_root,
+                prompt_path=(
+                    Path(__file__).resolve().parents[1]
+                    / "prompts"
+                    / "semantic_macro_trader_prompt.md"
+                ),
+            )
+
+            build_checks = rebuild_outputs(contract)
+            self.assertEqual(len(build_checks), 2)
+            self.assertTrue(
+                (output_root / "outputs" / "tables" / "role_summary.csv").exists()
+            )
+            self.assertTrue(
+                (output_root / "outputs" / "figures" / "hormuz_quickcheck.png").exists()
+            )
+
+    def test_validate_bundle_reports_inventory_and_prompt(self) -> None:
+        """Validation should report the prompt and sample artifacts as present."""
+
+        contract = build_contract(
+            bundle_root=(
+                Path(__file__).resolve().parents[1] / "sabm_benchmark" / "sample_bundle"
+            ),
+            output_root=Path(tempfile.gettempdir()) / "sabm-benchmark-test-output",
+            prompt_path=(
+                Path(__file__).resolve().parents[1]
+                / "prompts"
+                / "semantic_macro_trader_prompt.md"
+            ),
+        )
+
+        checks = validate_bundle(contract)
+        self.assertGreaterEqual(len(checks), 4)
+        self.assertTrue(
+            any(check.name == "prompt" and check.status == "ok" for check in checks)
+        )
+        self.assertTrue(
+            any(
+                check.name == "role_summary_input" and check.status == "ok"
+                for check in checks
+            )
+        )
+
+
+if __name__ == "__main__":
+    unittest.main()
