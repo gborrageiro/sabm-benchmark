@@ -139,11 +139,12 @@ def validate_bundle(contract: ReviewContract) -> list[ValidationCheck]:
                 )
             )
             continue
+        checksum_check = _validate_checksum(destination, output.expected_sha256)
         checks.append(
             ValidationCheck(
                 output.name,
-                _validate_checksum(destination, output.expected_sha256).status,
-                f"Built output present at {destination}.",
+                checksum_check.status,
+                f"Built output present at {destination}. {checksum_check.message}",
             )
         )
 

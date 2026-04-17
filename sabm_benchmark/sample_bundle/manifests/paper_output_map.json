@@ -6,7 +6,8 @@
             "source_artifact": "role_summary_input",
             "output_path": "outputs/tables/role_summary.csv",
             "kind": "copy",
-            "description": "Manuscript-facing role summary table"
+            "description": "Manuscript-facing role summary table",
+            "expected_sha256": "9d720257f69bcab70e9b1d53c3c387331fe9b5ba9f87ea8f5fd69ad5d4608819"
         },
         {
             "name": "hormuz_quickcheck_figure",
@@ -18,7 +19,8 @@
             "line_column": "vwap",
             "bar_column": "fill_count",
             "title": "Hormuz quickcheck figure",
-            "description": "Compact line-plus-bar diagnostic used to exercise the public figure builder"
+            "description": "Compact line-plus-bar diagnostic used to exercise the public figure builder",
+            "expected_sha256": "cb0b7ccdc21854d616b89dbcbe5ad7badf716524dd91c34f835f96c9823c9bb6"
         }
     ]
 }

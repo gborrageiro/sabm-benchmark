@@ -26,6 +26,7 @@ uv run sabm-benchmark review-ready --bundle-root /path/to/review-bundle --output
 - Replay and validation code for the public SABM contract.
 - A prompt transparency surface at [prompts/semantic_macro_trader_prompt.md](prompts/semantic_macro_trader_prompt.md).
 - A bundled minimal review bundle that powers `quickcheck`.
+- Explicit checksums and visible validation for the bundled table and figure outputs.
 - A MIT license in the repository root.
 
 ## What does not ship here

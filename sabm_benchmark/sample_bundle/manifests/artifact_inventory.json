@@ -5,13 +5,15 @@
             "name": "role_summary_input",
             "relative_path": "data/role_summary.csv",
             "classification": "git",
-            "description": "Minimal role-summary table input for the quickcheck bundle"
+            "description": "Minimal role-summary table input for the quickcheck bundle",
+            "expected_sha256": "9d720257f69bcab70e9b1d53c3c387331fe9b5ba9f87ea8f5fd69ad5d4608819"
         },
         {
             "name": "hormuz_series",
             "relative_path": "data/hormuz_price_series.csv",
             "classification": "zenodo",
-            "description": "Minimal Hormuz price-series input for the quickcheck figure"
+            "description": "Minimal Hormuz price-series input for the quickcheck figure",
+            "expected_sha256": "d7c0d6f3da4efd6c49b75c3e203093784b651dfdb32f1a85523fedf072337794"
         }
     ]
 }

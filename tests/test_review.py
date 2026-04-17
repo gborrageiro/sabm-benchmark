@@ -43,29 +43,42 @@ class ReviewWorkflowTests(unittest.TestCase):
     def test_validate_bundle_reports_inventory_and_prompt(self) -> None:
         """Validation should report the prompt and sample artifacts as present."""
 
-        contract = build_contract(
-            bundle_root=(
-                Path(__file__).resolve().parents[1] / "sabm_benchmark" / "sample_bundle"
-            ),
-            output_root=Path(tempfile.gettempdir()) / "sabm-benchmark-test-output",
-            prompt_path=(
-                Path(__file__).resolve().parents[1]
-                / "prompts"
-                / "semantic_macro_trader_prompt.md"
-            ),
-        )
-
-        checks = validate_bundle(contract)
-        self.assertGreaterEqual(len(checks), 4)
-        self.assertTrue(
-            any(check.name == "prompt" and check.status == "ok" for check in checks)
-        )
-        self.assertTrue(
-            any(
-                check.name == "role_summary_input" and check.status == "ok"
-                for check in checks
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            contract = build_contract(
+                bundle_root=(
+                    Path(__file__).resolve().parents[1]
+                    / "sabm_benchmark"
+                    / "sample_bundle"
+                ),
+                output_root=Path(tmp_dir) / "review",
+                prompt_path=(
+                    Path(__file__).resolve().parents[1]
+                    / "prompts"
+                    / "semantic_macro_trader_prompt.md"
+                ),
             )
-        )
+
+            rebuild_outputs(contract)
+            checks = validate_bundle(contract)
+
+            self.assertGreaterEqual(len(checks), 4)
+            self.assertTrue(
+                any(check.name == "prompt" and check.status == "ok" for check in checks)
+            )
+            self.assertTrue(
+                any(
+                    check.name == "role_summary_input" and check.status == "ok"
+                    for check in checks
+                )
+            )
+            self.assertTrue(
+                any(
+                    check.name == "hormuz_quickcheck_figure"
+                    and check.status == "ok"
+                    and "Checksum" in check.message
+                    for check in checks
+                )
+            )
 
 
 if __name__ == "__main__":
