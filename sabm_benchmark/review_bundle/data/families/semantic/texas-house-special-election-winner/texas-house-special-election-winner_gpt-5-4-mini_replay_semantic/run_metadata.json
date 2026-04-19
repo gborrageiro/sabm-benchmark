@@ -1,10 +1,10 @@
 {
   "artifact_paths": {
-    "audit": "/Users/gabriel/data/polymarket/semantic_abm/texas-house-special-election-winner_gpt-5-4-mini_replay_audit.csv",
-    "decisions": "/Users/gabriel/data/polymarket/semantic_abm/texas-house-special-election-winner_gpt-5-4-mini_replay_decisions.csv",
-    "forecast": "/Users/gabriel/data/polymarket/semantic_abm/texas-house-special-election-winner_gpt-5-4-mini_replay_forecasts.csv",
-    "summary": "/Users/gabriel/data/polymarket/semantic_abm/texas-house-special-election-winner_gpt-5-4-mini_replay_summary.csv",
-    "timeline": "/Users/gabriel/data/polymarket/semantic_abm/texas-house-special-election-winner_gpt-5-4-mini_replay_timeline.csv"
+    "audit": "../texas-house-special-election-winner_gpt-5-4-mini_replay_audit.csv",
+    "decisions": "../texas-house-special-election-winner_gpt-5-4-mini_replay_decisions.csv",
+    "forecast": "../texas-house-special-election-winner_gpt-5-4-mini_replay_forecasts.csv",
+    "summary": "../texas-house-special-election-winner_gpt-5-4-mini_replay_summary.csv",
+    "timeline": "../texas-house-special-election-winner_gpt-5-4-mini_replay_timeline.csv"
   },
   "event_id": "41298",
   "event_slug": "texas-house-special-election-winner",

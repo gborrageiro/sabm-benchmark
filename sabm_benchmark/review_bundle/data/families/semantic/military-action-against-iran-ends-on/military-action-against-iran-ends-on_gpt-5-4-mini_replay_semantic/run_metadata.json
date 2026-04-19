@@ -1,8 +1,8 @@
 {
   "artifact_paths": {
-    "decisions": "/Users/gabriel/data/polymarket/semantic_abm/iran_window_replay_gpt5_4_mini_core3/military-action-against-iran-ends-on_gpt-5-4-mini_replay_decisions.csv",
-    "summary": "/Users/gabriel/data/polymarket/semantic_abm/iran_window_replay_gpt5_4_mini_core3/military-action-against-iran-ends-on_gpt-5-4-mini_replay_summary.csv",
-    "timeline": "/Users/gabriel/data/polymarket/semantic_abm/iran_window_replay_gpt5_4_mini_core3/military-action-against-iran-ends-on_gpt-5-4-mini_replay_timeline.csv"
+    "decisions": "../military-action-against-iran-ends-on_gpt-5-4-mini_replay_decisions.csv",
+    "summary": "../military-action-against-iran-ends-on_gpt-5-4-mini_replay_summary.csv",
+    "timeline": "../military-action-against-iran-ends-on_gpt-5-4-mini_replay_timeline.csv"
   },
   "event_id": "258891",
   "event_slug": "military-action-against-iran-ends-on",

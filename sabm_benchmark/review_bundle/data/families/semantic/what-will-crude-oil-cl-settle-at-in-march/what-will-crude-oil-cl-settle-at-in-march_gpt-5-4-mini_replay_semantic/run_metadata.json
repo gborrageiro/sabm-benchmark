@@ -1,10 +1,10 @@
 {
   "artifact_paths": {
-    "audit": "/Users/gabriel/data/polymarket/semantic_abm/iran_window_replay_gpt5_4_mini_core3/what-will-crude-oil-cl-settle-at-in-march_gpt-5-4-mini_replay_audit.csv",
-    "decisions": "/Users/gabriel/data/polymarket/semantic_abm/iran_window_replay_gpt5_4_mini_core3/what-will-crude-oil-cl-settle-at-in-march_gpt-5-4-mini_replay_decisions.csv",
-    "forecast": "/Users/gabriel/data/polymarket/semantic_abm/iran_window_replay_gpt5_4_mini_core3/what-will-crude-oil-cl-settle-at-in-march_gpt-5-4-mini_replay_forecasts.csv",
-    "summary": "/Users/gabriel/data/polymarket/semantic_abm/iran_window_replay_gpt5_4_mini_core3/what-will-crude-oil-cl-settle-at-in-march_gpt-5-4-mini_replay_summary.csv",
-    "timeline": "/Users/gabriel/data/polymarket/semantic_abm/iran_window_replay_gpt5_4_mini_core3/what-will-crude-oil-cl-settle-at-in-march_gpt-5-4-mini_replay_timeline.csv"
+    "audit": "../what-will-crude-oil-cl-settle-at-in-march_gpt-5-4-mini_replay_audit.csv",
+    "decisions": "../what-will-crude-oil-cl-settle-at-in-march_gpt-5-4-mini_replay_decisions.csv",
+    "forecast": "../what-will-crude-oil-cl-settle-at-in-march_gpt-5-4-mini_replay_forecasts.csv",
+    "summary": "../what-will-crude-oil-cl-settle-at-in-march_gpt-5-4-mini_replay_summary.csv",
+    "timeline": "../what-will-crude-oil-cl-settle-at-in-march_gpt-5-4-mini_replay_timeline.csv"
   },
   "event_id": "242350",
   "event_slug": "what-will-crude-oil-cl-settle-at-in-march",

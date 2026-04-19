@@ -1,10 +1,10 @@
 {
   "artifact_paths": {
-    "audit": "/Users/gabriel/data/polymarket/semantic_abm/which-party-holds-the-most-seats-after-argentina-deputies-election_gpt-5-4-mini_replay_audit.csv",
-    "decisions": "/Users/gabriel/data/polymarket/semantic_abm/which-party-holds-the-most-seats-after-argentina-deputies-election_gpt-5-4-mini_replay_decisions.csv",
-    "forecast": "/Users/gabriel/data/polymarket/semantic_abm/which-party-holds-the-most-seats-after-argentina-deputies-election_gpt-5-4-mini_replay_forecasts.csv",
-    "summary": "/Users/gabriel/data/polymarket/semantic_abm/which-party-holds-the-most-seats-after-argentina-deputies-election_gpt-5-4-mini_replay_summary.csv",
-    "timeline": "/Users/gabriel/data/polymarket/semantic_abm/which-party-holds-the-most-seats-after-argentina-deputies-election_gpt-5-4-mini_replay_timeline.csv"
+    "audit": "../which-party-holds-the-most-seats-after-argentina-deputies-election_gpt-5-4-mini_replay_audit.csv",
+    "decisions": "../which-party-holds-the-most-seats-after-argentina-deputies-election_gpt-5-4-mini_replay_decisions.csv",
+    "forecast": "../which-party-holds-the-most-seats-after-argentina-deputies-election_gpt-5-4-mini_replay_forecasts.csv",
+    "summary": "../which-party-holds-the-most-seats-after-argentina-deputies-election_gpt-5-4-mini_replay_summary.csv",
+    "timeline": "../which-party-holds-the-most-seats-after-argentina-deputies-election_gpt-5-4-mini_replay_timeline.csv"
   },
   "event_id": "17819",
   "event_slug": "which-party-holds-the-most-seats-after-argentina-deputies-election",

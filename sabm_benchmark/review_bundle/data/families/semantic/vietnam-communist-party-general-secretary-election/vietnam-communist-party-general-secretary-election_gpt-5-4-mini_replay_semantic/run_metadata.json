@@ -1,10 +1,10 @@
 {
   "artifact_paths": {
-    "audit": "/Users/gabriel/data/polymarket/semantic_abm/vietnam-communist-party-general-secretary-election_gpt-5-4-mini_replay_audit.csv",
-    "decisions": "/Users/gabriel/data/polymarket/semantic_abm/vietnam-communist-party-general-secretary-election_gpt-5-4-mini_replay_decisions.csv",
-    "forecast": "/Users/gabriel/data/polymarket/semantic_abm/vietnam-communist-party-general-secretary-election_gpt-5-4-mini_replay_forecasts.csv",
-    "summary": "/Users/gabriel/data/polymarket/semantic_abm/vietnam-communist-party-general-secretary-election_gpt-5-4-mini_replay_summary.csv",
-    "timeline": "/Users/gabriel/data/polymarket/semantic_abm/vietnam-communist-party-general-secretary-election_gpt-5-4-mini_replay_timeline.csv"
+    "audit": "../vietnam-communist-party-general-secretary-election_gpt-5-4-mini_replay_audit.csv",
+    "decisions": "../vietnam-communist-party-general-secretary-election_gpt-5-4-mini_replay_decisions.csv",
+    "forecast": "../vietnam-communist-party-general-secretary-election_gpt-5-4-mini_replay_forecasts.csv",
+    "summary": "../vietnam-communist-party-general-secretary-election_gpt-5-4-mini_replay_summary.csv",
+    "timeline": "../vietnam-communist-party-general-secretary-election_gpt-5-4-mini_replay_timeline.csv"
   },
   "event_id": "160345",
   "event_slug": "vietnam-communist-party-general-secretary-election",

@@ -1,10 +1,10 @@
 {
   "artifact_paths": {
-    "audit": "/Users/gabriel/data/polymarket/semantic_abm/how-many-dissent-at-the-next-fed-meeting-265_gpt-5-4-mini_replay_audit.csv",
-    "decisions": "/Users/gabriel/data/polymarket/semantic_abm/how-many-dissent-at-the-next-fed-meeting-265_gpt-5-4-mini_replay_decisions.csv",
-    "forecast": "/Users/gabriel/data/polymarket/semantic_abm/how-many-dissent-at-the-next-fed-meeting-265_gpt-5-4-mini_replay_forecasts.csv",
-    "summary": "/Users/gabriel/data/polymarket/semantic_abm/how-many-dissent-at-the-next-fed-meeting-265_gpt-5-4-mini_replay_summary.csv",
-    "timeline": "/Users/gabriel/data/polymarket/semantic_abm/how-many-dissent-at-the-next-fed-meeting-265_gpt-5-4-mini_replay_timeline.csv"
+    "audit": "../how-many-dissent-at-the-next-fed-meeting-265_gpt-5-4-mini_replay_audit.csv",
+    "decisions": "../how-many-dissent-at-the-next-fed-meeting-265_gpt-5-4-mini_replay_decisions.csv",
+    "forecast": "../how-many-dissent-at-the-next-fed-meeting-265_gpt-5-4-mini_replay_forecasts.csv",
+    "summary": "../how-many-dissent-at-the-next-fed-meeting-265_gpt-5-4-mini_replay_summary.csv",
+    "timeline": "../how-many-dissent-at-the-next-fed-meeting-265_gpt-5-4-mini_replay_timeline.csv"
   },
   "event_id": "67950",
   "event_slug": "how-many-dissent-at-the-next-fed-meeting-265",
