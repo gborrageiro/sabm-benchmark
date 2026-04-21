@@ -1,8 +1,8 @@
 {
   "outputs": [
     {
-      "description": "Scored 13-family panel specification",
-      "expected_sha256": "5cf8d5cf6f89d36be195e37ed73a6c85536715e8656578a1f1cd531bd0fcb696",
+      "description": "Scored 15-family panel specification",
+      "expected_sha256": "80ffa45796557eac5b77f0ce080a7792134bc786949527de2f67f39b47dd6984",
       "kind": "copy",
       "name": "scored_panel_spec",
       "output_path": "outputs/supporting/scored_panel_spec.csv",
@@ -19,7 +19,7 @@
     {
       "builder": "semantic_scored_panel_benchmark_summary",
       "description": "Unified semantic scored-panel benchmark summary",
-      "expected_sha256": "0fd0d8d0e69c26b1136e3c99364bd26d1d48ce010f95d4ac0bbc79947a7d730a",
+      "expected_sha256": "99f2a87079cbb83a4734d961031c7f1cd6ae6a5b5eb54a2ff06f8a243912ede3",
       "kind": "table",
       "name": "semantic_scored_panel_benchmark_summary",
       "output_path": "outputs/tables/semantic_scored_panel_benchmark_summary.csv",
@@ -27,6 +27,8 @@
       "source_artifacts": [
         "scored_panel_spec",
         "hormuz_summary",
+        "hormuz_end_march_summary",
+        "hormuz_mar_17_23_summary",
         "iran_duration_summary",
         "march_crude_summary",
         "vietnam_summary",
@@ -44,7 +46,7 @@
     {
       "builder": "semantic_scored_panel_manuscript_matrix",
       "description": "Unified semantic scored-panel manuscript matrix",
-      "expected_sha256": "20cd9a2c37b57af2dd8c14096af1481f6bb9a019245d2fb7735db88ff9d74fcd",
+      "expected_sha256": "daffeb9aef5a3ab93d540f000b7bea582b90b66b9a4a447aa0ca1b4c1c00aada",
       "kind": "table",
       "name": "semantic_scored_panel_manuscript_matrix",
       "output_path": "outputs/tables/semantic_scored_panel_manuscript_matrix.csv",
@@ -52,6 +54,8 @@
       "source_artifacts": [
         "scored_panel_spec",
         "hormuz_summary",
+        "hormuz_end_march_summary",
+        "hormuz_mar_17_23_summary",
         "iran_duration_summary",
         "march_crude_summary",
         "vietnam_summary",
@@ -69,13 +73,15 @@
     {
       "builder": "extended_data_family_inventory",
       "description": "Extended Data Table 1 family inventory",
-      "expected_sha256": "96d16e371adbb8b078bd79c240a0b6002010609f0c8b602ae43b277682dcb450",
+      "expected_sha256": "3634b476f4070f0b7b9ef72a47102a2d342f510ffefe05d7ec00eeaa6a4b2858",
       "kind": "table",
       "name": "extended_data_family_inventory",
       "output_path": "outputs/tables/extended_data_table_1_family_inventory.csv",
       "source_artifact": "hormuz_summary",
       "source_artifacts": [
         "hormuz_summary",
+        "hormuz_mar_17_23_summary",
+        "hormuz_end_march_summary",
         "iran_duration_summary",
         "march_crude_summary",
         "vietnam_summary",
@@ -88,13 +94,15 @@
     {
       "builder": "role_evidence_summary",
       "description": "Role-based evidence summary table",
-      "expected_sha256": "8e35859a6d02e471aa3198ede3ec6a8a101520445546aed9611f11a53e571483",
+      "expected_sha256": "0321f38972b0d43c2b55ec86b858ff30170f210035cb8d1067fe1675c96bcbc5",
       "kind": "table",
       "name": "role_evidence_summary",
       "output_path": "outputs/tables/role_evidence_summary.csv",
       "source_artifact": "hormuz_summary",
       "source_artifacts": [
         "hormuz_summary",
+        "hormuz_mar_17_23_summary",
+        "hormuz_end_march_summary",
         "iran_duration_summary",
         "march_crude_summary",
         "vietnam_summary",
@@ -105,7 +113,7 @@
     {
       "builder": "tier2_condition_table",
       "description": "Tier 2 condition summary table",
-      "expected_sha256": "d975d01f0ec156825f40c9de1d2a890284183d76030f01fcd620d3b097132494",
+      "expected_sha256": "9ccd79a9f796d6c9116dcf6a03aa686f2bbbc827b9bcb7dd7bd89885c95d5721",
       "kind": "table",
       "name": "tier2_condition_summary_table",
       "output_path": "outputs/tables/tier2_condition_summary.csv",
@@ -114,7 +122,7 @@
     {
       "builder": "tier2_condition_figure",
       "description": "Tier 2 condition summary figure",
-      "expected_sha256": "d868f8e3e09e1cce9412dc4c1efa0be5618f151651b58b120fc70a2409dc039d",
+      "expected_sha256": "32186252dd896242d66fcc869fd29ef2a541a272fe523c0c3a3ae4856491f610",
       "kind": "figure",
       "name": "tier2_condition_summary_figure",
       "output_path": "outputs/figures/tier2_condition_summary.png",
@@ -150,7 +158,7 @@
     },
     {
       "description": "Unified Tier 3C heuristic selected panel",
-      "expected_sha256": "1fe01f4d5290e44c38ca4e821e63de8c0e6dae66deef0c788775249612af0490",
+      "expected_sha256": "7cd64dabe4be237a2a8eb37c14862143985f9ecbf70066b29204f0baeb643ce7",
       "kind": "copy",
       "name": "heuristic_panel_selected_panel",
       "output_path": "outputs/supporting/heuristic_panel_selected_panel.csv",
@@ -158,7 +166,7 @@
     },
     {
       "description": "Unified Tier 3C heuristic panel status",
-      "expected_sha256": "c8fc3e4433aca4a8937e2c7d19a649d5b5607d7810cdd0f8575082f3b3f275cb",
+      "expected_sha256": "cf2b0a1b053498c825dc2a2ba03244935d22f18670676a5683c90bb9dd0f3a3d",
       "kind": "copy",
       "name": "heuristic_panel_panel_status",
       "output_path": "outputs/supporting/heuristic_panel_panel_status.csv",
@@ -166,7 +174,7 @@
     },
     {
       "description": "Unified Tier 3C heuristic manuscript matrix",
-      "expected_sha256": "ef4dde50b70bc0a4d2cacec2873c9fad507b66eaf8e1467913b31eae71826d91",
+      "expected_sha256": "00de4b1e26bfcf2882695ddd3e2d0f81859edd37340403dd6ec1d704ac6d269e",
       "kind": "copy",
       "name": "heuristic_panel_manuscript_matrix",
       "output_path": "outputs/tables/heuristic_panel_manuscript_matrix.csv",
@@ -174,7 +182,7 @@
     },
     {
       "description": "Unified Tier 3C heuristic benchmark summary",
-      "expected_sha256": "09ea2fc1a990afa2ee2203e09e992c9938e1f855dc35ea5f4496402cb23f889e",
+      "expected_sha256": "99c0de094bfa983e0434a0aa2a54d0df7f1cbd01c3252857f29fe823470a0e3c",
       "kind": "copy",
       "name": "heuristic_panel_benchmark_summary",
       "output_path": "outputs/tables/heuristic_panel_benchmark_summary.csv",
@@ -182,7 +190,7 @@
     },
     {
       "description": "Per-file provenance manifest for the public review bundle",
-      "expected_sha256": "17118eafcdbf8da467a8bc5c4c0a300ddcefabe620d08211e9084f7017e2e361",
+      "expected_sha256": "b18ee25efa428059e5233e7b44faea2220b49c462b4c4d3354e21e6d7d405010",
       "kind": "copy",
       "name": "bundle_provenance_manifest",
       "output_path": "outputs/manifests/bundle_provenance.csv",

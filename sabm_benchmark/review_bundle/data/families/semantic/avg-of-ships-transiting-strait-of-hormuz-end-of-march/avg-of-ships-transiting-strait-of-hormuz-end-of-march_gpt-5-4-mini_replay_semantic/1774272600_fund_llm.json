@@ -1,0 +1,38 @@
+{
+  "agent_id": "fund_llm",
+  "artifact_schema_version": "2.0",
+  "best_ask": 0.61,
+  "best_bid": 0.59,
+  "error": null,
+  "headline": "US wont strike Iran power plants for 5 days , extending Trump deadline on reopening Hormuz strait \u2013 Capital Gazette",
+  "model": "gpt-5.4-mini",
+  "parsed_adjustment": {
+    "adjustment_direction": "DOWN",
+    "adjustment_size": 0.03,
+    "confidence": 0.57,
+    "posterior_probability": 0.61,
+    "propagated_effects": [
+      {
+        "direction": "DOWN",
+        "magnitude": 0.18,
+        "market_channel": "crude_oil",
+        "rationale": "A short extension of the deadline and absence of immediate strikes modestly reduce near-term supply disruption risk through Hormuz."
+      }
+    ],
+    "reasoning": "The shared prior is 0.6389. The headline says the US will not strike Iran power plants for 5 days and is extending the deadline on reopening the Hormuz Strait. This is modestly bullish for de-escalation and lowers the near-term probability of immediate military escalation, but it does not directly indicate that the underlying event being priced is now much more likely or less likely; rather, it suggests a temporary pause in action and a negotiated/conditional path. Because the market already prices substantial probability, the headline only slightly updates the outlook. Net effect: small downward adjustment to reflect reduced immediacy and some uncertainty from delay rather than resolution."
+  },
+  "parsed_orders": [],
+  "parsed_reasoning": "The shared prior is 0.6389. The headline says the US will not strike Iran power plants for 5 days and is extending the deadline on reopening the Hormuz Strait. This is modestly bullish for de-escalation and lowers the near-term probability of immediate military escalation, but it does not directly indicate that the underlying event being priced is now much more likely or less likely; rather, it suggests a temporary pause in action and a negotiated/conditional path. Because the market already prices substantial probability, the headline only slightly updates the outlook. Net effect: small downward adjustment to reflect reduced immediacy and some uncertainty from delay rather than resolution.",
+  "persona_prompt": "You are a fundamentalist value investor. You deeply analyze the underlying mechanics of the real-world events described in the news, estimating the true probability of the outcome. You trade against the market consensus when you believe the market's price misrepresents the intrinsic value of the event. You hold contrarian views and bet on long-term realities rather than short-term hype.",
+  "prompt": "\nYou are a prediction market trader. Your agent identity is fund_llm.\nYou are a fundamentalist value investor. You deeply analyze the underlying mechanics of the real-world events described in the news, estimating the true probability of the outcome. You trade against the market consensus when you believe the market's price misrepresents the intrinsic value of the event. You hold contrarian views and bet on long-term realities rather than short-term hype.\nYou trade binary options on world events paying out $1 for YES and $0 for NO.\nThe current replay best bid is $0.59 and replay best ask is $0.61.\n\nYou also have access to the same non-semantic prediction scaffold used by the signal-combination baseline.\nShared predictor scaffold:\n- Public market estimate: 0.6000\n- Structured local estimate: 0.7330\n- Inverse-precision public weight: 0.7073\n- Shared joint estimate: 0.6389\n- Common order threshold: 0.0100\n- Common max order size: 250.00\n\nStart from that shared joint estimate as your prior. Only update it if the bounded headline changes the probability.\n\n\nReview the latest news headline strictly sequentially without forward looking bias.\nDo not emit orders. Produce only a posterior probability update relative to the shared prior.\nIf the headline does not materially change the shared prior, keep the posterior close to the prior and use adjustment_direction NONE.\nPropagated effects are optional and should be limited to clear macro channels implied by the headline.\n\nLatest News Headline: \"US wont strike Iran power plants for 5 days , extending Trump deadline on reopening Hormuz strait \u2013 Capital Gazette\"\n\nFormat your response strictly as JSON matching this schema:\n{\n    \"reasoning\": \"your structured narrative summary\",\n    \"posterior_probability\": 0.50,\n    \"confidence\": 0.50,\n    \"adjustment_direction\": \"NONE\",\n    \"adjustment_size\": 0.00,\n    \"propagated_effects\": [\n        {\n            \"market_channel\": \"crude_oil\",\n            \"direction\": \"UP\",\n            \"magnitude\": 0.40,\n            \"rationale\": \"short explanation\"\n        }\n    ]\n}\n",
+  "provider": "openai",
+  "raw_response": "{\"reasoning\":\"The shared prior is 0.6389. The headline says the US will not strike Iran power plants for 5 days and is extending the deadline on reopening the Hormuz Strait. This is modestly bullish for de-escalation and lowers the near-term probability of immediate military escalation, but it does not directly indicate that the underlying event being priced is now much more likely or less likely; rather, it suggests a temporary pause in action and a negotiated/conditional path. Because the market already prices substantial probability, the headline only slightly updates the outlook. Net effect: small downward adjustment to reflect reduced immediacy and some uncertainty from delay rather than resolution.\",\"posterior_probability\":0.61,\"confidence\":0.57,\"adjustment_direction\":\"DOWN\",\"adjustment_size\":0.03,\"propagated_effects\":[{\"market_channel\":\"crude_oil\",\"direction\":\"DOWN\",\"magnitude\":0.18,\"rationale\":\"A short extension of the deadline and absence of immediate strikes modestly reduce near-term supply disruption risk through Hormuz.\"}]}",
+  "reduced_target_price": 0.61,
+  "run_label": "avg-of-ships-transiting-strait-of-hormuz-end-of-march_gpt-5-4-mini_replay_semantic",
+  "shared_local_signal": 0.733,
+  "shared_market_signal": 0.6,
+  "shared_prior_probability": 0.6389268292682927,
+  "shared_public_weight": 0.7073170731707317,
+  "signal_price": 0.6,
+  "signal_time": 1774272600
+}

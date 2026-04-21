@@ -1,0 +1,58 @@
+baseline,headline,signal_time,signal_price,forecast_probability,observed_outcome,brier_component,clears_order_threshold
+semantic,"Dow Futures Fall 100 Points , Oil Jumps Above $95 As US Allies Reject Trump Call To Escort Tankers In Hormuz",1773715500,0.1,0.1369,1.0,0.7449416099999999,True
+semantic,"Trump is publicly pushing allies to reopen the Strait of Hormuz , but the backup plan on his desk requires US boots on Iranian soil",1773716400,0.1,0.17,1.0,0.6889,True
+semantic,Iran - Israel war : Trump seeks help to reopen Strait of Hormuz amid Iran stranglehold on shipping,1773720000,0.12,0.18,1.0,0.6724000000000001,True
+semantic,Trump upset as key allies shun call for Hormuz warship escorts,1773729900,0.11,0.133,1.0,0.7516889999999999,True
+semantic,US partners reject call for Hormuz warship escorts,1773730800,0.11,0.1469,1.0,0.7277796099999999,True
+semantic,European Union rejects Trump calls for military deployments to reopen Strait of Hormuz,1773765000,0.08,0.11,1.0,0.7921,True
+semantic,"France will not take part in operation to open Hormuz Strait , says Macron",1773770400,0.03,0.062,1.0,0.8798439999999998,True
+semantic,"France ready to join Strait of Hormuz ship escorts once situation  calmer , Macron says",1773775800,0.03,0.067,1.0,0.8704890000000001,True
+semantic,Trump blasts NATO after allies rebuff his call to help reopen Strait of Hormuz,1773785700,0.036,0.073,1.0,0.8593290000000001,True
+semantic,"Iran closed the Strait of Hormuz three weeks after Trump launched the war , so Sen . Jon Husted went on Fox Business and blamed Biden for it",1773802800,0.022,0.019,1.0,0.962361,False
+semantic,Hormuz Reopening Looks Unlikely Without a Ceasefire in Iran War,1773813600,0.022,0.085,1.0,0.8372250000000001,True
+semantic,Trump  must stop bombing Iran  before united kingdom helps reopen crucial Strait of Hormuz … as Starmer calls in lawyers to decide foreign policy again,1773825300,0.031875,0.08,1.0,0.8464,True
+semantic,US extends deadline ordering Iran to reopen Strait of Hormuz or risk strikes on power plants,1774269900,0.032999992996666595,0.13,1.0,0.7569,True
+semantic,"US wont strike Iran power plants for 5 days , extending Trump deadline on reopening Hormuz strait – Capital Gazette",1774272600,0.032999992996666595,0.06,1.0,0.8835999999999999,True
+semantic,"US wont strike Iran power plants for 5 days , extending Trump deadline on reopening Hormuz strait – Trentonian",1774276200,0.032999992996666595,0.0719,1.0,0.8613696100000001,True
+semantic,"US wont strike Iran power plants for 5 days , extending deadline on reopening Hormuz strait",1774280700,0.03299996841899864,0.065,1.0,0.8742250000000001,True
+semantic,"US wont strike Iran power plants for 5 days , extending Trump deadline on reopening Hormuz strait",1774282500,0.03299998437449959,0.06,1.0,0.8835999999999999,True
+semantic,Donald Trump touts  very big present  from Iran as report suggests Strait of Hormuz to reopen for  non - hostile ships,1774385100,0.5831125652816427,0.598,1.0,0.16160400000000003,True
+semantic,"Thirteen Americans are dead and the Strait of Hormuz is closed , but Trump just made sure Hegseth owns the decision that started it all",1774389600,0.598,0.62,1.0,0.1444,True
+signal_blend,"Dow Futures Fall 100 Points , Oil Jumps Above $95 As US Allies Reject Trump Call To Escort Tankers In Hormuz",1773715500,0.1,0.13687804878048782,1.0,0.744979502676978,True
+signal_blend,"Trump is publicly pushing allies to reopen the Strait of Hormuz , but the backup plan on his desk requires US boots on Iranian soil",1773716400,0.1,0.1389268292682927,1.0,0.7414470053539559,True
+signal_blend,Iran - Israel war : Trump seeks help to reopen Strait of Hormuz amid Iran stranglehold on shipping,1773720000,0.12,0.15892682926829269,1.0,0.7074040785246877,True
+signal_blend,Trump upset as key allies shun call for Hormuz warship escorts,1773729900,0.11,0.14687804878048782,1.0,0.7278170636525877,True
+signal_blend,US partners reject call for Hormuz warship escorts,1773730800,0.11,0.14687804878048782,1.0,0.7278170636525877,True
+signal_blend,European Union rejects Trump calls for military deployments to reopen Strait of Hormuz,1773765000,0.08,0.11892682926829269,1.0,0.7762899321832243,True
+signal_blend,"France will not take part in operation to open Hormuz Strait , says Macron",1773770400,0.03,0.06687804878048781,1.0,0.8707165758477096,True
+signal_blend,"France ready to join Strait of Hormuz ship escorts once situation  calmer , Macron says",1773775800,0.03,0.06687804878048781,1.0,0.8707165758477096,True
+signal_blend,Trump blasts NATO after allies rebuff his call to help reopen Strait of Hormuz,1773785700,0.036,0.0749268292682927,1.0,0.8557603712076144,True
+signal_blend,"Iran closed the Strait of Hormuz three weeks after Trump launched the war , so Sen . Jon Husted went on Fox Business and blamed Biden for it",1773802800,0.022,0.01848780487804878,1.0,0.9633661891731112,False
+signal_blend,Hormuz Reopening Looks Unlikely Without a Ceasefire in Iran War,1773813600,0.022,0.06092682926829269,1.0,0.8818584199881022,True
+signal_blend,Trump  must stop bombing Iran  before united kingdom helps reopen crucial Strait of Hormuz … as Starmer calls in lawyers to decide foreign policy again,1773825300,0.031875,0.07080182926829268,1.0,0.8634092404911511,True
+signal_blend,US extends deadline ordering Iran to reopen Strait of Hormuz or risk strikes on power plants,1774269900,0.032999992996666595,0.07192682226495928,1.0,0.8613198232312165,True
+signal_blend,"US wont strike Iran power plants for 5 days , extending Trump deadline on reopening Hormuz strait – Capital Gazette",1774272600,0.032999992996666595,0.07192682226495928,1.0,0.8613198232312165,True
+signal_blend,"US wont strike Iran power plants for 5 days , extending Trump deadline on reopening Hormuz strait – Trentonian",1774276200,0.032999992996666595,0.07192682226495928,1.0,0.8613198232312165,True
+signal_blend,"US wont strike Iran power plants for 5 days , extending deadline on reopening Hormuz strait",1774280700,0.03299996841899864,0.07192679768729132,1.0,0.861319868850966,True
+signal_blend,"US wont strike Iran power plants for 5 days , extending Trump deadline on reopening Hormuz strait",1774282500,0.03299998437449959,0.07192681364279227,1.0,0.8613198392352204,True
+signal_blend,Donald Trump touts  very big present  from Iran as report suggests Strait of Hormuz to reopen for  non - hostile ships,1774385100,0.5831125652816427,0.6220393945499354,1.0,0.1428542192721794,True
+signal_blend,"Thirteen Americans are dead and the Strait of Hormuz is closed , but Trump just made sure Hegseth owns the decision that started it all",1774389600,0.598,0.5590731707317074,1.0,0.1944164687685901,True
+zi,"Dow Futures Fall 100 Points , Oil Jumps Above $95 As US Allies Reject Trump Call To Escort Tankers In Hormuz",1773715500,0.1,0.01,1.0,0.9801,True
+zi,"Trump is publicly pushing allies to reopen the Strait of Hormuz , but the backup plan on his desk requires US boots on Iranian soil",1773716400,0.1,0.01,1.0,0.9801,True
+zi,Iran - Israel war : Trump seeks help to reopen Strait of Hormuz amid Iran stranglehold on shipping,1773720000,0.12,0.06749999999999998,1.0,0.86955625,True
+zi,Trump upset as key allies shun call for Hormuz warship escorts,1773729900,0.11,0.10916666666666666,1.0,0.7935840277777778,False
+zi,US partners reject call for Hormuz warship escorts,1773730800,0.11,0.10999999999999997,1.0,0.7921,False
+zi,European Union rejects Trump calls for military deployments to reopen Strait of Hormuz,1773765000,0.08,0.07333334008333402,1.0,0.8587110986011098,False
+zi,"France will not take part in operation to open Hormuz Strait , says Macron",1773770400,0.03,0.01,1.0,0.9801,True
+zi,"France ready to join Strait of Hormuz ship escorts once situation  calmer , Macron says",1773775800,0.03,0.029249999999999988,1.0,0.9423555625,False
+zi,Trump blasts NATO after allies rebuff his call to help reopen Strait of Hormuz,1773785700,0.036,0.03736166666666667,1.0,0.9266725608027778,False
+zi,"Iran closed the Strait of Hormuz three weeks after Trump launched the war , so Sen . Jon Husted went on Fox Business and blamed Biden for it",1773802800,0.022,0.01714534147591944,1.0,0.9660032797824871,False
+zi,Hormuz Reopening Looks Unlikely Without a Ceasefire in Iran War,1773813600,0.022,0.01714534147591944,1.0,0.9660032797824871,False
+zi,Trump  must stop bombing Iran  before united kingdom helps reopen crucial Strait of Hormuz … as Starmer calls in lawyers to decide foreign policy again,1773825300,0.031875,0.03693352353403642,1.0,0.9274970380925663,False
+zi,US extends deadline ordering Iran to reopen Strait of Hormuz or risk strikes on power plants,1774269900,0.032999992996666595,0.0471666524329922,1.0,0.9078913882357502,True
+zi,"US wont strike Iran power plants for 5 days , extending Trump deadline on reopening Hormuz strait – Capital Gazette",1774272600,0.032999992996666595,0.0471666524329922,1.0,0.9078913882357502,True
+zi,"US wont strike Iran power plants for 5 days , extending Trump deadline on reopening Hormuz strait – Trentonian",1774276200,0.032999992996666595,0.0471666524329922,1.0,0.9078913882357502,True
+zi,"US wont strike Iran power plants for 5 days , extending deadline on reopening Hormuz strait",1774280700,0.03299996841899864,0.0464166038612674,1.0,0.9093212933914789,True
+zi,"US wont strike Iran power plants for 5 days , extending Trump deadline on reopening Hormuz strait",1774282500,0.03299998437449959,0.04508330507068607,1.0,0.9118658942547245,True
+zi,Donald Trump touts  very big present  from Iran as report suggests Strait of Hormuz to reopen for  non - hostile ships,1774385100,0.5831125652816427,0.5787223917862638,1.0,0.1774748231822862,False
+zi,"Thirteen Americans are dead and the Strait of Hormuz is closed , but Trump just made sure Hegseth owns the decision that started it all",1774389600,0.598,0.604,1.0,0.156816,False

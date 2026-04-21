@@ -107,6 +107,17 @@ def _validate_checksum(path: Path, expected_sha256: str | None) -> ValidationChe
     return ValidationCheck(path.name, "ok", f"Checksum {actual} matches.")
 
 
+def _validate_relative_bundle_path(name: str, path_text: str) -> ValidationCheck:
+    candidate = Path(path_text)
+    if candidate.is_absolute():
+        return ValidationCheck(
+            name,
+            "mismatch",
+            f"Bundle path must be relative, found absolute path {path_text}.",
+        )
+    return ValidationCheck(name, "ok", f"Bundle path {path_text} is relative.")
+
+
 def validate_bundle(contract: ReviewContract) -> list[ValidationCheck]:
     """Validate the review-bundle inputs and any already-built outputs."""
 
@@ -151,6 +162,11 @@ def validate_bundle(contract: ReviewContract) -> list[ValidationCheck]:
 
     inventory = _artifact_index(load_artifact_inventory(contract.inventory_path))
     for artifact in inventory.values():
+        path_check = _validate_relative_bundle_path(
+            f"{artifact.name}_path",
+            artifact.relative_path,
+        )
+        checks.append(path_check)
         source_path = contract.bundle_root / artifact.relative_path
         if not source_path.exists():
             checks.append(
@@ -171,6 +187,11 @@ def validate_bundle(contract: ReviewContract) -> list[ValidationCheck]:
         )
 
     for output in load_output_map(contract.output_map_path):
+        path_check = _validate_relative_bundle_path(
+            f"{output.name}_path",
+            output.output_path,
+        )
+        checks.append(path_check)
         destination = contract.output_root / output.output_path
         if not destination.exists():
             checks.append(

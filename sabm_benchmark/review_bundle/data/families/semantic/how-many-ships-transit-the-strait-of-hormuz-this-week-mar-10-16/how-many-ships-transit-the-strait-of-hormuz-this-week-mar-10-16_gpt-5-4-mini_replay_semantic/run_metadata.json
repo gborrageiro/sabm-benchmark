@@ -1,10 +1,10 @@
 {
   "artifact_paths": {
-    "audit": "../how-many-ships-transit-the-strait-of-hormuz-this-week-mar-10-16_gpt-5-4-mini_replay_audit.csv",
-    "decisions": "../how-many-ships-transit-the-strait-of-hormuz-this-week-mar-10-16_gpt-5-4-mini_replay_decisions.csv",
-    "forecast": "../how-many-ships-transit-the-strait-of-hormuz-this-week-mar-10-16_gpt-5-4-mini_replay_forecasts.csv",
-    "summary": "../how-many-ships-transit-the-strait-of-hormuz-this-week-mar-10-16_gpt-5-4-mini_replay_summary.csv",
-    "timeline": "../how-many-ships-transit-the-strait-of-hormuz-this-week-mar-10-16_gpt-5-4-mini_replay_timeline.csv"
+    "audit": "/Users/gabriel/data/polymarket/semantic_abm/iran_window_replay_gpt5_4_mini_core3/how-many-ships-transit-the-strait-of-hormuz-this-week-mar-10-16_gpt-5-4-mini_replay_audit.csv",
+    "decisions": "/Users/gabriel/data/polymarket/semantic_abm/iran_window_replay_gpt5_4_mini_core3/how-many-ships-transit-the-strait-of-hormuz-this-week-mar-10-16_gpt-5-4-mini_replay_decisions.csv",
+    "forecast": "/Users/gabriel/data/polymarket/semantic_abm/iran_window_replay_gpt5_4_mini_core3/how-many-ships-transit-the-strait-of-hormuz-this-week-mar-10-16_gpt-5-4-mini_replay_forecasts.csv",
+    "summary": "/Users/gabriel/data/polymarket/semantic_abm/iran_window_replay_gpt5_4_mini_core3/how-many-ships-transit-the-strait-of-hormuz-this-week-mar-10-16_gpt-5-4-mini_replay_summary.csv",
+    "timeline": "/Users/gabriel/data/polymarket/semantic_abm/iran_window_replay_gpt5_4_mini_core3/how-many-ships-transit-the-strait-of-hormuz-this-week-mar-10-16_gpt-5-4-mini_replay_timeline.csv"
   },
   "event_id": "256927",
   "event_slug": "how-many-ships-transit-the-strait-of-hormuz-this-week-mar-10-16",

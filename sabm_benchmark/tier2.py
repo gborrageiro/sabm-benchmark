@@ -17,6 +17,12 @@ DISPLAY_LABELS = {
     "how-many-ships-transit-the-strait-of-hormuz-this-week-mar-10-16": (
         "Hormuz weekly transit"
     ),
+    "how-many-ships-transit-the-strait-of-hormuz-this-week-mar-17-23": (
+        "Hormuz weekly transit (Mar. 17-23)"
+    ),
+    "avg-of-ships-transiting-strait-of-hormuz-end-of-march": (
+        "Hormuz end-March average transit"
+    ),
     "military-action-against-iran-ends-on": "Iran military duration",
     "what-will-crude-oil-cl-settle-at-in-march": "March crude settlement",
     "vietnam-communist-party-general-secretary-election": "Vietnam party secretary",

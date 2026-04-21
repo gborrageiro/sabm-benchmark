@@ -1,0 +1,250 @@
+baseline,headline,signal_time,signal_price,forecast_probability,observed_outcome,brier_component,clears_order_threshold
+semantic,Trump vows to reopen Strait of Hormuz as oil soars to eye - watering prices,1773134100,0.14,0.21,1.0,0.6241000000000001,True
+semantic,Aramco sees  catastrophic consequence for oil markets if Hormuz strait remains blocked,1773146700,0.16,0.1211,1.0,0.77246521,True
+semantic,"38 Indian ships with over 1 , 100 sailors are stranded near Hormuz : Will New Delhi send warships to escort them like Pakistan ?",1773158400,0.16,0.205,1.0,0.6320250000000001,True
+semantic,Crude Sinks To $79 As US Navy Escorts Oil Tanker Through Strait Of Hormuz - United States Oil Fund ( ARCA : USO ),1773168300,0.13999998351948045,0.165,1.0,0.697225,True
+semantic,White House denies US military escorted tanker in Hormuz after deleted post,1773169200,0.13999998351948045,0.18,1.0,0.6724000000000001,True
+semantic,Hormuz escort claim pushes oil futures lower : Update,1773175500,0.12999989859997768,0.17,1.0,0.6889,True
+semantic,US navy tells ships Hormuz escorts not possible for now,1773177300,0.12999989859997768,0.18,1.0,0.6724000000000001,True
+semantic,White House denies Navy has escorted oil tanker through Strait of Hormuz,1773181800,0.12999999794599998,0.15,1.0,0.7224999999999999,True
+semantic,Did The US Navy Escort An Oil Tanker Through The Strait Of Hormuz ? White House Responds After Energy Secretary Deletes Post,1773183600,0.12999999794599998,0.16,1.0,0.7055999999999999,True
+semantic,Fact check : Is US Navy  escorting  oil tankers in Strait of Hormuz ? White House debunks Chris Wright,1773188100,0.12999999794599998,0.158,1.0,0.7089639999999999,True
+semantic,"Brent Falls to $87 , WTI to $83 After U . S . Denies Tanker Escort Through Hormuz - Oil & Gas",1773195300,0.16999999647149935,0.13,1.0,0.7569,True
+semantic,White House denies Hormuz escort while keeping options open,1773203400,0.19,0.148,1.0,0.725904,True
+semantic,"Iran top updates : US denies escorting oil tanks through Hormuz Strait , 16 Iranian ships sunk",1773207000,0.2079207595529836,0.25,1.0,0.5625,True
+semantic,CNBC Daily Open : Oil jitters persist as U . S . targets Iranian ships near Strait of Hormuz,1773218700,0.22,0.29,1.0,0.5041,True
+semantic,Strait of Hormuz : US Navy resists Trump calls for tanker escorts amid Iranian mine threat,1773224100,0.25,0.31,1.0,0.4760999999999999,True
+semantic,Global Oil Supply at Risk As US Navy Refuses to Escort Commercial Tankers Through Hormuz in Fear of Iranian Attacks,1773231300,0.31,0.41,1.0,0.3481000000000001,True
+semantic,Iran War or Energy War ? What It Will Take to Reopen the Strait of Hormuz ?,1773281700,0.5157144128010644,0.5546,1.0,0.19838116000000003,True
+semantic,India gets safe passage amid attack on tankers : Iran allows ships through Strait of Hormuz after Jaishankar speaks to counterpart,1773300600,0.51,0.45,1.0,0.30250000000000005,True
+semantic,"Dow falls nearly 600 points , oil hits $100 as Iran new leader to keep Strait of Hormuz blocked",1773329400,0.58,0.62,1.0,0.1444,True
+semantic,Iran new supreme leader vows to keep Strait of Hormuz closed,1773331200,0.6,0.64,1.0,0.1296,True
+semantic,Iran New Supreme Leader Says Strait of Hormuz Will Stay Closed | NewsTalk WMEQ,1773335700,0.61,0.6,1.0,0.16000000000000003,True
+semantic,Iran New Supreme Leader Says Strait of Hormuz Will Stay Closed | Newsradio WOOD 1300 and 106 . 9 FM,1773340200,0.5899999946899995,0.64,1.0,0.1296,True
+semantic,Iran New Supreme Leader Says Strait of Hormuz Will Stay Closed | News Radio 1410 AM & 100 . 9 FM,1773342000,0.5899999946899995,0.62,1.0,0.1444,True
+semantic,Iran New Supreme Leader Says Strait of Hormuz Will Stay Closed | NewsRadio WKCY,1773345600,0.58,0.61,1.0,0.1521,True
+semantic,Iran Vows to Keep Strait of Hormuz Closed in New Leader First Statement,1773351900,0.58,0.57,1.0,0.18490000000000004,True
+semantic,Oil settles up 9 % as Iran vows to keep Strait of Hormuz closed,1773362700,0.59,0.57,1.0,0.18490000000000004,True
+semantic,Treasury Secretary Bessent says US will escort ships through Strait of Hormuz as Iran war spirals,1773380700,0.59,0.67,1.0,0.10889999999999997,True
+semantic,Iran Supreme Leader vows to keep Straits of Hormuz closed as Middle East war intensifies,1773387000,0.59,0.6,1.0,0.16000000000000003,True
+semantic,World most dangerous oil bottleneck : Are there alternative routes if Iran keeps Strait of Hormuz blocked ?,1773396000,0.61,0.585,1.0,0.17222500000000002,True
+semantic,Trump says US would escort ships in Strait of Hormuz  if needed  - Fox News interview,1773403200,0.61,0.65,1.0,0.12249999999999998,True
+semantic,"US could deploy escort ships in Strait of Hormuz if needed , Trump says",1773411300,0.62,0.67,1.0,0.10889999999999997,True
+semantic,Trump tells Fox News US would escort ships in Strait of Hormuz  if needed,1773416700,0.62,0.64,1.0,0.1296,True
+semantic,Pentagon not close to reopening Hormuz | Latest Market News,1773417600,0.61,0.651,1.0,0.12180099999999998,True
+semantic,"Kharg Island bombed , Trump says US to escort ships through Hormuz soon",1773453600,0.63,0.74,1.0,0.06760000000000001,True
+semantic,Trump says US will soon escort ships through Strait of Hormuz as oil prices roil global economy,1773461700,0.63,0.68,1.0,0.10239999999999996,True
+semantic,"US – Iran – Israel War :  One Way Or The Other ,: Trump Vows To Reopen Hormuz Strait",1773511200,0.6400000079200002,0.69,1.0,0.09610000000000003,True
+semantic,Trump calls for countries to send warships to reopen Hormuz,1773516600,0.6400001296000829,0.69,1.0,0.09610000000000003,True
+semantic,Strait of Hormuz not closed but under Iran control : IRGC commander,1773534600,0.6400000909378448,0.613,1.0,0.149769,True
+semantic,"Strait Of Hormuz Open To All , But …: Iran Says Key Oil Route Closed For US , Israel And Their Allies | World News",1773549000,0.66,0.64,1.0,0.1296,True
+semantic,"Trump Asks China , France , Others to Send Warships to Reopen Strait of Hormuz – THISDAYLIVE",1773561600,0.66,0.675,1.0,0.10562499999999997,True
+semantic,Trump calls for countries to send warships to reopen Hormuz | Jefferson City News Tribune,1773567900,0.65,0.692,1.0,0.09486400000000003,True
+semantic,Trump urges other countries to send warships to reopen Strait of Hormuz,1773578700,0.64,0.69,1.0,0.09610000000000003,True
+semantic,Iran strikes back at UAE oil depots after US attacks on Kharg Island - as Trump wrestles to take control of Strait of Hormuz and reopen critical shipping lane,1773584100,0.64,0.73,1.0,0.0729,True
+semantic,Help I screwed up : President Donald Trump Begs for Allies to Help Open the Strait of Hormuz,1773600300,0.65,0.687,1.0,0.09796899999999996,True
+semantic,"UK discussing options with allies to reopen Strait of Hormuz , says minister",1773606600,0.640000033936074,0.69,1.0,0.09610000000000003,True
+semantic,UAE : Fujairah resumes oil loadings after drone strike tests Hormuz bypass | Hellenic Shipping News Worldwide,1773611100,0.65,0.69,1.0,0.09610000000000003,True
+semantic,US  not ready  to escort tankers through Strait of Hormuz : Wright | Hellenic Shipping News Worldwide,1773614700,0.63,0.69,1.0,0.09610000000000003,True
+semantic,"Trump all set to announce coalition to escort ships through Strait of Hormuz as threats , global appeal fail",1773616500,0.63,0.695,1.0,0.09302500000000002,True
+semantic,Donald Trump Global Appeal Fails ? US To Announce Escort Coalition For Strait of Hormuz Amid Iran War,1773625500,0.63,0.71,1.0,0.08410000000000002,True
+semantic,Trump Signals  Delaying  Beijing Summit With Xi If China Fails To Help Reopen Strait Of Hormuz,1773630000,0.66,0.7,1.0,0.09000000000000002,True
+semantic,Dow Futures Rise While Oil Hovers Near $100 : Trump Warns NATO Of  Very Bad  Future If Allies Dont Help Reopen Strait Of Hormuz,1773635400,0.66,0.73,1.0,0.0729,True
+semantic,Trump says he demands seven countries escort ships through Strait of Hormuz,1773639000,0.66,0.71,1.0,0.08410000000000002,True
+semantic,Trump warns Nato faces  very bad  future if allies fail to help reopen Strait of Hormuz – Firstpost,1773640800,0.7299998430838526,0.79,1.0,0.044099999999999986,True
+semantic,The Latest : Trump calls for help to reopen the Strait of Hormuz,1773644400,0.71,0.77,1.0,0.05289999999999999,True
+semantic,Oil rises as Trump urges nations to help reopen Hormuz,1773648000,0.7399999591723972,0.779,1.0,0.04884099999999999,True
+semantic,"Live updates : Trump pressures NATO , China to reopen Strait of Hormuz ; Israel launches  limited  Lebanon ground operations",1773652500,0.7299998101998596,0.78,1.0,0.04839999999999999,True
+semantic,"Not a simple task : united kingdom Starmer on reopening Strait of Hormuz , refuses warship deployment",1773661500,0.7299996984779484,0.78,1.0,0.04839999999999999,True
+semantic,Trump Calls For Help To Reopen The Strait of Hormuz,1773662400,0.7299996984779484,0.79,1.0,0.044099999999999986,True
+semantic,Live updates : Trump calls for help to reopen Strait of Hormuz,1773670500,0.7,0.76,1.0,0.0576,True
+semantic,Western allies push back on Trump call for NATO help to reopen Hormuz,1773678600,0.73,0.761,1.0,0.057121,True
+semantic,Trump upset as key US partners shun call for Hormuz warship escorts,1773696600,0.66,0.7,1.0,0.09000000000000002,True
+semantic,Trump furious as allies reject call for Hormuz warship escorts,1773701100,0.65,0.68,1.0,0.10239999999999996,True
+semantic,World News : Allies refuse Trump Hormuz escort call,1773705600,0.65,0.7,1.0,0.09000000000000002,True
+semantic,Trump upset as US partners reject call for Hormuz warship escorts,1773709200,0.65,0.69,1.0,0.09610000000000003,True
+semantic,"Dow Futures Fall 100 Points , Oil Jumps Above $95 As US Allies Reject Trump Call To Escort Tankers In Hormuz",1773715500,0.63,0.67,1.0,0.10889999999999997,True
+semantic,"Trump is publicly pushing allies to reopen the Strait of Hormuz , but the backup plan on his desk requires US boots on Iranian soil",1773716400,0.6,0.66,1.0,0.11559999999999998,True
+semantic,Iran - Israel war : Trump seeks help to reopen Strait of Hormuz amid Iran stranglehold on shipping,1773720000,0.57,0.64,1.0,0.1296,True
+semantic,Trump upset as key allies shun call for Hormuz warship escorts,1773729900,0.62,0.62,1.0,0.1444,False
+semantic,US partners reject call for Hormuz warship escorts,1773730800,0.67,0.705,1.0,0.08702500000000002,True
+semantic,European Union rejects Trump calls for military deployments to reopen Strait of Hormuz,1773765000,0.6799999945599995,0.712,1.0,0.08294400000000002,True
+semantic,"France will not take part in operation to open Hormuz Strait , says Macron",1773770400,0.58,0.606,1.0,0.155236,True
+semantic,"France ready to join Strait of Hormuz ship escorts once situation  calmer , Macron says",1773775800,0.5169767380868036,0.53,1.0,0.22089999999999999,True
+semantic,Trump blasts NATO after allies rebuff his call to help reopen Strait of Hormuz,1773785700,0.628936735778841,0.6679,1.0,0.11029040999999996,True
+semantic,"Iran closed the Strait of Hormuz three weeks after Trump launched the war , so Sen . Jon Husted went on Fox Business and blamed Biden for it",1773802800,0.55,0.54,1.0,0.21159999999999995,True
+semantic,Hormuz Reopening Looks Unlikely Without a Ceasefire in Iran War,1773813600,0.63,0.69,1.0,0.09610000000000003,True
+semantic,Trump  must stop bombing Iran  before united kingdom helps reopen crucial Strait of Hormuz … as Starmer calls in lawyers to decide foreign policy again,1773825300,0.62,0.658,1.0,0.11696399999999998,True
+semantic,US extends deadline ordering Iran to reopen Strait of Hormuz or risk strikes on power plants,1774269900,0.56,0.66,1.0,0.11559999999999998,True
+semantic,"US wont strike Iran power plants for 5 days , extending Trump deadline on reopening Hormuz strait – Capital Gazette",1774272600,0.6,0.61,1.0,0.1521,True
+semantic,"US wont strike Iran power plants for 5 days , extending Trump deadline on reopening Hormuz strait – Trentonian",1774276200,0.55,0.58,1.0,0.17640000000000003,True
+semantic,"US wont strike Iran power plants for 5 days , extending deadline on reopening Hormuz strait",1774280700,0.56,0.57,1.0,0.18490000000000004,False
+semantic,"US wont strike Iran power plants for 5 days , extending Trump deadline on reopening Hormuz strait",1774282500,0.56,0.57,1.0,0.18490000000000004,False
+semantic,Donald Trump touts  very big present  from Iran as report suggests Strait of Hormuz to reopen for  non - hostile ships,1774385100,0.69,0.69,1.0,0.09610000000000003,False
+semantic,"Thirteen Americans are dead and the Strait of Hormuz is closed , but Trump just made sure Hegseth owns the decision that started it all",1774389600,0.7,0.69,1.0,0.09610000000000003,True
+signal_blend,Trump vows to reopen Strait of Hormuz as oil soars to eye - watering prices,1773134100,0.14,0.1789268292682927,1.0,0.6741611516954193,True
+signal_blend,Aramco sees  catastrophic consequence for oil markets if Hormuz strait remains blocked,1773146700,0.16,0.12107317073170731,1.0,0.7725123712076145,True
+signal_blend,"38 Indian ships with over 1 , 100 sailors are stranded near Hormuz : Will New Delhi send warships to escort them like Pakistan ?",1773158400,0.16,0.1968780487804878,1.0,0.6450048685306367,True
+signal_blend,Crude Sinks To $79 As US Navy Escorts Oil Tanker Through Strait Of Hormuz - United States Oil Fund ( ARCA : USO ),1773168300,0.13999998351948045,0.1768780322999683,1.0,0.6775297737103719,True
+signal_blend,White House denies US military escorted tanker in Hormuz after deleted post,1773169200,0.13999998351948045,0.1768780322999683,1.0,0.6775297737103719,True
+signal_blend,Hormuz escort claim pushes oil futures lower : Update,1773175500,0.12999989859997768,0.16687794738046552,1.0,0.6940923545609863,True
+signal_blend,US navy tells ships Hormuz escorts not possible for now,1773177300,0.12999989859997768,0.16687794738046552,1.0,0.6940923545609863,True
+signal_blend,White House denies Navy has escorted oil tanker through Strait of Hormuz,1773181800,0.12999999794599998,0.16687804672648782,1.0,0.6940921890262721,True
+signal_blend,Did The US Navy Escort An Oil Tanker Through The Strait Of Hormuz ? White House Responds After Energy Secretary Deletes Post,1773183600,0.12999999794599998,0.16687804672648782,1.0,0.6940921890262721,True
+signal_blend,Fact check : Is US Navy  escorting  oil tankers in Strait of Hormuz ? White House debunks Chris Wright,1773188100,0.12999999794599998,0.16687804672648782,1.0,0.6940921890262721,True
+signal_blend,"Brent Falls to $87 , WTI to $83 After U . S . Denies Tanker Escort Through Hormuz - Oil & Gas",1773195300,0.16999999647149935,0.13312194769101154,1.0,0.7514775575750254,True
+signal_blend,White House denies Hormuz escort while keeping options open,1773203400,0.19,0.15312195121951216,1.0,0.7172024295062465,True
+signal_blend,"Iran top updates : US denies escorting oil tanks through Hormuz Strait , 16 Iranian ships sunk",1773207000,0.2079207595529836,0.2447988083334714,1.0,0.570328839894545,True
+signal_blend,CNBC Daily Open : Oil jitters persist as U . S . targets Iranian ships near Strait of Hormuz,1773218700,0.22,0.2568780487804878,1.0,0.5522302343842951,True
+signal_blend,Strait of Hormuz : US Navy resists Trump calls for tanker escorts amid Iranian mine threat,1773224100,0.25,0.28687804878048784,1.0,0.5085429173111243,True
+signal_blend,Global Oil Supply at Risk As US Navy Refuses to Escort Commercial Tankers Through Hormuz in Fear of Iranian Attacks,1773231300,0.31,0.34687804878048784,1.0,0.42656828316478274,True
+signal_blend,Iran War or Energy War ? What It Will Take to Reopen the Strait of Hormuz ?,1773281700,0.5157144128010644,0.5546412420693572,1.0,0.19834442326552493,True
+signal_blend,India gets safe passage amid attack on tankers : Iran allows ships through Strait of Hormuz after Jaishankar speaks to counterpart,1773300600,0.51,0.47312195121951217,1.0,0.2776004782867341,True
+signal_blend,"Dow falls nearly 600 points , oil hits $100 as Iran new leader to keep Strait of Hormuz blocked",1773329400,0.58,0.5410731707317074,1.0,0.21061383462224864,True
+signal_blend,Iran new supreme leader vows to keep Strait of Hormuz closed,1773331200,0.6,0.5610731707317074,1.0,0.19265676145151692,True
+signal_blend,Iran New Supreme Leader Says Strait of Hormuz Will Stay Closed | NewsTalk WMEQ,1773335700,0.61,0.5710731707317074,1.0,0.18397822486615104,True
+signal_blend,Iran New Supreme Leader Says Strait of Hormuz Will Stay Closed | Newsradio WOOD 1300 and 106 . 9 FM,1773340200,0.5899999946899995,0.5510731654217068,1.0,0.20153530280448623,True
+signal_blend,Iran New Supreme Leader Says Strait of Hormuz Will Stay Closed | News Radio 1410 AM & 100 . 9 FM,1773342000,0.5899999946899995,0.5510731654217068,1.0,0.20153530280448623,True
+signal_blend,Iran New Supreme Leader Says Strait of Hormuz Will Stay Closed | NewsRadio WKCY,1773345600,0.58,0.5410731707317074,1.0,0.21061383462224864,True
+signal_blend,Iran Vows to Keep Strait of Hormuz Closed in New Leader First Statement,1773351900,0.58,0.5410731707317074,1.0,0.21061383462224864,True
+signal_blend,Oil settles up 9 % as Iran vows to keep Strait of Hormuz closed,1773362700,0.59,0.5510731707317074,1.0,0.20153529803688278,True
+signal_blend,Treasury Secretary Bessent says US will escort ships through Strait of Hormuz as Iran war spirals,1773380700,0.59,0.6268780487804878,1.0,0.13921999048185604,True
+signal_blend,Iran Supreme Leader vows to keep Straits of Hormuz closed as Middle East war intensifies,1773387000,0.59,0.5510731707317074,1.0,0.20153529803688278,True
+signal_blend,World most dangerous oil bottleneck : Are there alternative routes if Iran keeps Strait of Hormuz blocked ?,1773396000,0.61,0.5710731707317074,1.0,0.18397822486615104,True
+signal_blend,Trump says US would escort ships in Strait of Hormuz  if needed  - Fox News interview,1773403200,0.61,0.6468780487804878,1.0,0.12469511243307553,True
+signal_blend,"US could deploy escort ships in Strait of Hormuz if needed , Trump says",1773411300,0.62,0.6568780487804878,1.0,0.11773267340868529,True
+signal_blend,Trump tells Fox News US would escort ships in Strait of Hormuz  if needed,1773416700,0.62,0.6568780487804878,1.0,0.11773267340868529,True
+signal_blend,Pentagon not close to reopening Hormuz | Latest Market News,1773417600,0.61,0.6489268292682927,1.0,0.1232523712076145,True
+signal_blend,"Kharg Island bombed , Trump says US to escort ships through Hormuz soon",1773453600,0.63,0.6668780487804877,1.0,0.11097023438429511,True
+signal_blend,Trump says US will soon escort ships through Strait of Hormuz as oil prices roil global economy,1773461700,0.63,0.6668780487804877,1.0,0.11097023438429511,True
+signal_blend,"US – Iran – Israel War :  One Way Or The Other ,: Trump Vows To Reopen Hormuz Strait",1773511200,0.6400000079200002,0.6789268371882929,1.0,0.10308797587791295,True
+signal_blend,Trump calls for countries to send warships to reopen Hormuz,1773516600,0.6400001296000829,0.6789269588683756,1.0,0.10308789774150977,True
+signal_blend,Strait of Hormuz not closed but under Iran control : IRGC commander,1773534600,0.6400000909378448,0.6010732616695521,1.0,0.15914254255496965,True
+signal_blend,"Strait Of Hormuz Open To All , But …: Iran Says Key Oil Route Closed For US , Israel And Their Allies | World News",1773549000,0.66,0.6210731707317073,1.0,0.14358554193932183,True
+signal_blend,"Trump Asks China , France , Others to Send Warships to Reopen Strait of Hormuz – THISDAYLIVE",1773561600,0.66,0.6989268292682926,1.0,0.0906450541344438,True
+signal_blend,Trump calls for countries to send warships to reopen Hormuz | Jefferson City News Tribune,1773567900,0.65,0.6889268292682926,1.0,0.09676651754907796,True
+signal_blend,Trump urges other countries to send warships to reopen Strait of Hormuz,1773578700,0.64,0.6789268292682926,1.0,0.10308798096371212,True
+signal_blend,Iran strikes back at UAE oil depots after US attacks on Kharg Island - as Trump wrestles to take control of Strait of Hormuz and reopen critical shipping lane,1773584100,0.64,0.6789268292682926,1.0,0.10308798096371212,True
+signal_blend,Help I screwed up : President Donald Trump Begs for Allies to Help Open the Strait of Hormuz,1773600300,0.65,0.6868780487804877,1.0,0.09804535633551462,True
+signal_blend,"UK discussing options with allies to reopen Strait of Hormuz , says minister",1773606600,0.640000033936074,0.6789268632043667,1.0,0.10308795917178747,True
+signal_blend,UAE : Fujairah resumes oil loadings after drone strike tests Hormuz bypass | Hellenic Shipping News Worldwide,1773611100,0.65,0.6889268292682926,1.0,0.09676651754907796,True
+signal_blend,US  not ready  to escort tankers through Strait of Hormuz : Wright | Hellenic Shipping News Worldwide,1773614700,0.63,0.6668780487804877,1.0,0.11097023438429511,True
+signal_blend,"Trump all set to announce coalition to escort ships through Strait of Hormuz as threats , global appeal fail",1773616500,0.63,0.6668780487804877,1.0,0.11097023438429511,True
+signal_blend,Donald Trump Global Appeal Fails ? US To Announce Escort Coalition For Strait of Hormuz Amid Iran War,1773625500,0.63,0.6668780487804877,1.0,0.11097023438429511,True
+signal_blend,Trump Signals  Delaying  Beijing Summit With Xi If China Fails To Help Reopen Strait Of Hormuz,1773630000,0.66,0.6989268292682926,1.0,0.0906450541344438,True
+signal_blend,Dow Futures Rise While Oil Hovers Near $100 : Trump Warns NATO Of  Very Bad  Future If Allies Dont Help Reopen Strait Of Hormuz,1773635400,0.66,0.6989268292682926,1.0,0.0906450541344438,True
+signal_blend,Trump says he demands seven countries escort ships through Strait of Hormuz,1773639000,0.66,0.6968780487804878,1.0,0.09188291731112436,True
+signal_blend,Trump warns Nato faces  very bad  future if allies fail to help reopen Strait of Hormuz – Firstpost,1773640800,0.7299998430838526,0.7689266723521453,1.0,0.053394882750252816,True
+signal_blend,The Latest : Trump calls for help to reopen the Strait of Hormuz,1773644400,0.71,0.7489268292682927,1.0,0.06303773706127305,True
+signal_blend,Oil rises as Trump urges nations to help reopen Hormuz,1773648000,0.7399999591723972,0.77892678844069,1.0,0.04887336486914745,True
+signal_blend,"Live updates : Trump pressures NATO , China to reopen Strait of Hormuz ; Israel launches  limited  Lebanon ground operations",1773652500,0.7299998101998596,0.7689266394681523,1.0,0.053394897947481264,True
+signal_blend,"Not a simple task : united kingdom Starmer on reopening Strait of Hormuz , refuses warship deployment",1773661500,0.7299996984779484,0.7689265277462412,1.0,0.053394949579408664,True
+signal_blend,Trump Calls For Help To Reopen The Strait of Hormuz,1773662400,0.7299996984779484,0.7689265277462412,1.0,0.053394949579408664,True
+signal_blend,Live updates : Trump calls for help to reopen Strait of Hormuz,1773670500,0.7,0.7389268292682927,1.0,0.0681592004759072,True
+signal_blend,Western allies push back on Trump call for NATO help to reopen Hormuz,1773678600,0.73,0.7689268292682927,1.0,0.05339481023200475,True
+signal_blend,Trump upset as key US partners shun call for Hormuz warship escorts,1773696600,0.66,0.6968780487804878,1.0,0.09188291731112436,True
+signal_blend,Trump furious as allies reject call for Hormuz warship escorts,1773701100,0.65,0.6868780487804877,1.0,0.09804535633551462,True
+signal_blend,World News : Allies refuse Trump Hormuz escort call,1773705600,0.65,0.6868780487804877,1.0,0.09804535633551462,True
+signal_blend,Trump upset as US partners reject call for Hormuz warship escorts,1773709200,0.65,0.6868780487804877,1.0,0.09804535633551462,True
+signal_blend,"Dow Futures Fall 100 Points , Oil Jumps Above $95 As US Allies Reject Trump Call To Escort Tankers In Hormuz",1773715500,0.63,0.6668780487804877,1.0,0.11097023438429511,True
+signal_blend,"Trump is publicly pushing allies to reopen the Strait of Hormuz , but the backup plan on his desk requires US boots on Iranian soil",1773716400,0.6,0.6389268292682927,1.0,0.13037383462224866,True
+signal_blend,Iran - Israel war : Trump seeks help to reopen Strait of Hormuz amid Iran stranglehold on shipping,1773720000,0.57,0.6089268292682927,1.0,0.1529382248661511,True
+signal_blend,Trump upset as key allies shun call for Hormuz warship escorts,1773729900,0.62,0.6568780487804878,1.0,0.11773267340868529,True
+signal_blend,US partners reject call for Hormuz warship escorts,1773730800,0.67,0.7068780487804878,1.0,0.0859204782867341,True
+signal_blend,European Union rejects Trump calls for military deployments to reopen Strait of Hormuz,1773765000,0.6799999945599995,0.7189268238282922,1.0,0.07900213036325189,True
+signal_blend,"France will not take part in operation to open Hormuz Strait , says Macron",1773770400,0.58,0.6168780487804878,1.0,0.1467824295062463,True
+signal_blend,"France ready to join Strait of Hormuz ship escorts once situation  calmer , Macron says",1773775800,0.5169767380868036,0.5538547868672914,1.0,0.19904555120123,True
+signal_blend,Trump blasts NATO after allies rebuff his call to help reopen Strait of Hormuz,1773785700,0.628936735778841,0.6678635650471337,1.0,0.11031461142319957,True
+signal_blend,"Iran closed the Strait of Hormuz three weeks after Trump launched the war , so Sen . Jon Husted went on Fox Business and blamed Biden for it",1773802800,0.55,0.5110731707317073,1.0,0.23904944437834622,True
+signal_blend,Hormuz Reopening Looks Unlikely Without a Ceasefire in Iran War,1773813600,0.63,0.6689268292682926,1.0,0.10960944437834627,True
+signal_blend,Trump  must stop bombing Iran  before united kingdom helps reopen crucial Strait of Hormuz … as Starmer calls in lawyers to decide foreign policy again,1773825300,0.62,0.6589268292682927,1.0,0.11633090779298035,True
+signal_blend,US extends deadline ordering Iran to reopen Strait of Hormuz or risk strikes on power plants,1774269900,0.56,0.5989268292682928,1.0,0.16085968828078517,True
+signal_blend,"US wont strike Iran power plants for 5 days , extending Trump deadline on reopening Hormuz strait – Capital Gazette",1774272600,0.6,0.6389268292682927,1.0,0.13037383462224866,True
+signal_blend,"US wont strike Iran power plants for 5 days , extending Trump deadline on reopening Hormuz strait – Trentonian",1774276200,0.55,0.5889268292682928,1.0,0.16898115169541933,True
+signal_blend,"US wont strike Iran power plants for 5 days , extending deadline on reopening Hormuz strait",1774280700,0.56,0.5989268292682928,1.0,0.16085968828078517,True
+signal_blend,"US wont strike Iran power plants for 5 days , extending Trump deadline on reopening Hormuz strait",1774282500,0.56,0.5989268292682928,1.0,0.16085968828078517,True
+signal_blend,Donald Trump touts  very big present  from Iran as report suggests Strait of Hormuz to reopen for  non - hostile ships,1774385100,0.69,0.7289268292682927,1.0,0.07348066389054135,True
+signal_blend,"Thirteen Americans are dead and the Strait of Hormuz is closed , but Trump just made sure Hegseth owns the decision that started it all",1774389600,0.7,0.6610731707317072,1.0,0.11487139559785847,True
+zi,Trump vows to reopen Strait of Hormuz as oil soars to eye - watering prices,1773134100,0.14,0.13499999999999998,1.0,0.748225,False
+zi,Aramco sees  catastrophic consequence for oil markets if Hormuz strait remains blocked,1773146700,0.16,0.1712201666666667,1.0,0.6868760121400277,True
+zi,"38 Indian ships with over 1 , 100 sailors are stranded near Hormuz : Will New Delhi send warships to escort them like Pakistan ?",1773158400,0.16,0.16288683333333337,1.0,0.7007584538066944,False
+zi,Crude Sinks To $79 As US Navy Escorts Oil Tanker Through Strait Of Hormuz - United States Oil Fund ( ARCA : USO ),1773168300,0.13999998351948045,0.15973495924222259,1.0,0.7060453387196693,True
+zi,White House denies US military escorted tanker in Hormuz after deleted post,1773169200,0.13999998351948045,0.15973495924222259,1.0,0.7060453387196693,True
+zi,Hormuz escort claim pushes oil futures lower : Update,1773175500,0.12999989859997768,0.1315471983077424,1.0,0.7542102687671317,False
+zi,US navy tells ships Hormuz escorts not possible for now,1773177300,0.12999989859997768,0.1315471983077424,1.0,0.7542102687671317,False
+zi,White House denies Navy has escorted oil tanker through Strait of Hormuz,1773181800,0.12999999794599998,0.13031004421101347,1.0,0.7563606192002494,False
+zi,Did The US Navy Escort An Oil Tanker Through The Strait Of Hormuz ? White House Responds After Energy Secretary Deletes Post,1773183600,0.12999999794599998,0.13031004421101347,1.0,0.7563606192002494,False
+zi,Fact check : Is US Navy  escorting  oil tankers in Strait of Hormuz ? White House debunks Chris Wright,1773188100,0.12999999794599998,0.13031004421101347,1.0,0.7563606192002494,False
+zi,"Brent Falls to $87 , WTI to $83 After U . S . Denies Tanker Escort Through Hormuz - Oil & Gas",1773195300,0.16999999647149935,0.20685826002601226,1.0,0.6290738196889648,True
+zi,White House denies Hormuz escort while keeping options open,1773203400,0.19,0.22516968659012712,1.0,0.6003620145788418,True
+zi,"Iran top updates : US denies escorting oil tanks through Hormuz Strait , 16 Iranian ships sunk",1773207000,0.2079207595529836,0.2501778719510943,1.0,0.5622332237117895,True
+zi,CNBC Daily Open : Oil jitters persist as U . S . targets Iranian ships near Strait of Hormuz,1773218700,0.22,0.23746029061723933,1.0,0.581466808385545,True
+zi,Strait of Hormuz : US Navy resists Trump calls for tanker escorts amid Iranian mine threat,1773224100,0.25,0.2788388319468226,1.0,0.5200734303078232,True
+zi,Global Oil Supply at Risk As US Navy Refuses to Escort Commercial Tankers Through Hormuz in Fear of Iranian Attacks,1773231300,0.31,0.3200000195041746,1.0,0.462399973474323,True
+zi,Iran War or Energy War ? What It Will Take to Reopen the Strait of Hormuz ?,1773281700,0.5157144128010644,0.5305954947873149,1.0,0.22034058951396568,True
+zi,India gets safe passage amid attack on tankers : Iran allows ships through Strait of Hormuz after Jaishankar speaks to counterpart,1773300600,0.51,0.5135562780732871,1.0,0.2366274946019132,False
+zi,"Dow falls nearly 600 points , oil hits $100 as Iran new leader to keep Strait of Hormuz blocked",1773329400,0.58,0.56371306898212,1.0,0.19034628617700036,True
+zi,Iran new supreme leader vows to keep Strait of Hormuz closed,1773331200,0.6,0.6077445005861709,1.0,0.15386437682039247,False
+zi,Iran New Supreme Leader Says Strait of Hormuz Will Stay Closed | NewsTalk WMEQ,1773335700,0.61,0.6244111789445133,1.0,0.14106696250185044,True
+zi,Iran New Supreme Leader Says Strait of Hormuz Will Stay Closed | Newsradio WOOD 1300 and 106 . 9 FM,1773340200,0.5899999946899995,0.5956111898224992,1.0,0.1635303097967748,False
+zi,Iran New Supreme Leader Says Strait of Hormuz Will Stay Closed | News Radio 1410 AM & 100 . 9 FM,1773342000,0.5899999946899995,0.5956111898224992,1.0,0.1635303097967748,False
+zi,Iran New Supreme Leader Says Strait of Hormuz Will Stay Closed | NewsRadio WKCY,1773345600,0.58,0.5750000008850001,1.0,0.18062499924774988,False
+zi,Iran Vows to Keep Strait of Hormuz Closed in New Leader First Statement,1773351900,0.58,0.5750000008850001,1.0,0.18062499924774988,False
+zi,Oil settles up 9 % as Iran vows to keep Strait of Hormuz closed,1773362700,0.59,0.5933333366766671,1.0,0.165377775058533,False
+zi,Treasury Secretary Bessent says US will escort ships through Strait of Hormuz as Iran war spirals,1773380700,0.59,0.5815249567679261,1.0,0.17512136180808607,False
+zi,Iran Supreme Leader vows to keep Straits of Hormuz closed as Middle East war intensifies,1773387000,0.59,0.5815249567679261,1.0,0.17512136180808607,False
+zi,World most dangerous oil bottleneck : Are there alternative routes if Iran keeps Strait of Hormuz blocked ?,1773396000,0.61,0.6192275927507418,1.0,0.14498762612239494,False
+zi,Trump says US would escort ships in Strait of Hormuz  if needed  - Fox News interview,1773403200,0.61,0.601818831288265,1.0,0.1585482431166432,False
+zi,"US could deploy escort ships in Strait of Hormuz if needed , Trump says",1773411300,0.62,0.6250000499372592,1.0,0.14062496254705809,False
+zi,Trump tells Fox News US would escort ships in Strait of Hormuz  if needed,1773416700,0.62,0.6258333584705736,1.0,0.14000067563341023,False
+zi,Pentagon not close to reopening Hormuz | Latest Market News,1773417600,0.61,0.6058333460705642,1.0,0.15536735106992763,False
+zi,"Kharg Island bombed , Trump says US to escort ships through Hormuz soon",1773453600,0.63,0.6300000000000001,1.0,0.1368999999999999,False
+zi,Trump says US will soon escort ships through Strait of Hormuz as oil prices roil global economy,1773461700,0.63,0.6300000000000001,1.0,0.1368999999999999,False
+zi,"US – Iran – Israel War :  One Way Or The Other ,: Trump Vows To Reopen Hormuz Strait",1773511200,0.6400000079200002,0.6350000385216089,1.0,0.13322497187922697,False
+zi,Trump calls for countries to send warships to reopen Hormuz,1773516600,0.6400001296000829,0.634166947888441,1.0,0.13383382201725866,False
+zi,Strait of Hormuz not closed but under Iran control : IRGC commander,1773534600,0.6400000909378448,0.6358335189476223,1.0,0.13261722592207176,False
+zi,"Strait Of Hormuz Open To All , But …: Iran Says Key Oil Route Closed For US , Israel And Their Allies | World News",1773549000,0.66,0.6749999809618393,1.0,0.1056250123748048,True
+zi,"Trump Asks China , France , Others to Send Warships to Reopen Strait of Hormuz – THISDAYLIVE",1773561600,0.66,0.6669465758794421,1.0,0.11092458331842825,False
+zi,Trump calls for countries to send warships to reopen Hormuz | Jefferson City News Tribune,1773567900,0.65,0.6461132600190272,1.0,0.12523582473436062,False
+zi,Trump urges other countries to send warships to reopen Strait of Hormuz,1773578700,0.64,0.6277799266856937,1.0,0.13854778297810755,True
+zi,Iran strikes back at UAE oil depots after US attacks on Kharg Island - as Trump wrestles to take control of Strait of Hormuz and reopen critical shipping lane,1773584100,0.64,0.6277799266856937,1.0,0.13854778297810755,True
+zi,Help I screwed up : President Donald Trump Begs for Allies to Help Open the Strait of Hormuz,1773600300,0.65,0.6558333333333334,1.0,0.11845069444444441,False
+zi,"UK discussing options with allies to reopen Strait of Hormuz , says minister",1773606600,0.640000033936074,0.6358334012054813,1.0,0.13261731167756796,False
+zi,UAE : Fujairah resumes oil loadings after drone strike tests Hormuz bypass | Hellenic Shipping News Worldwide,1773611100,0.65,0.6566666638386606,1.0,0.11787777971967531,False
+zi,US  not ready  to escort tankers through Strait of Hormuz : Wright | Hellenic Shipping News Worldwide,1773614700,0.63,0.6158333339249416,1.0,0.14758402732322545,True
+zi,"Trump all set to announce coalition to escort ships through Strait of Hormuz as threats , global appeal fail",1773616500,0.63,0.6158333339249416,1.0,0.14758402732322545,True
+zi,Donald Trump Global Appeal Fails ? US To Announce Escort Coalition For Strait of Hormuz Amid Iran War,1773625500,0.63,0.6158333339249416,1.0,0.14758402732322545,True
+zi,Trump Signals  Delaying  Beijing Summit With Xi If China Fails To Help Reopen Strait Of Hormuz,1773630000,0.66,0.675000003961281,1.0,0.10562499742516736,True
+zi,Dow Futures Rise While Oil Hovers Near $100 : Trump Warns NATO Of  Very Bad  Future If Allies Dont Help Reopen Strait Of Hormuz,1773635400,0.66,0.6741666706279477,1.0,0.10616735852967635,True
+zi,Trump says he demands seven countries escort ships through Strait of Hormuz,1773639000,0.66,0.6725000039612811,1.0,0.10725624740536091,True
+zi,Trump warns Nato faces  very bad  future if allies fail to help reopen Strait of Hormuz – Firstpost,1773640800,0.7299998430838526,0.7568019417094883,1.0,0.05914529555627511,True
+zi,The Latest : Trump calls for help to reopen the Strait of Hormuz,1773644400,0.71,0.7066666893217276,1.0,0.08604443115347588,False
+zi,Oil rises as Trump urges nations to help reopen Hormuz,1773648000,0.7399999591723972,0.7616666248929466,1.0,0.056802797689919436,True
+zi,"Live updates : Trump pressures NATO , China to reopen Strait of Hormuz ; Israel launches  limited  Lebanon ground operations",1773652500,0.7299998101998596,0.7341663312135049,1.0,0.07066753946048795,False
+zi,"Not a simple task : united kingdom Starmer on reopening Strait of Hormuz , refuses warship deployment",1773661500,0.7299996984779484,0.7391660838901885,1.0,0.0680343317931802,False
+zi,Trump Calls For Help To Reopen The Strait of Hormuz,1773662400,0.7299996984779484,0.7391660838901885,1.0,0.0680343317931802,False
+zi,Live updates : Trump calls for help to reopen Strait of Hormuz,1773670500,0.7,0.6875000056693437,1.0,0.09765624645666024,True
+zi,Western allies push back on Trump call for NATO help to reopen Hormuz,1773678600,0.73,0.749999995992518,1.0,0.06250000200374102,True
+zi,Trump upset as key US partners shun call for Hormuz warship escorts,1773696600,0.66,0.6480784137609764,1.0,0.12384880286099051,True
+zi,Trump furious as allies reject call for Hormuz warship escorts,1773701100,0.65,0.6357771263869377,1.0,0.13265830166295672,True
+zi,World News : Allies refuse Trump Hormuz escort call,1773705600,0.65,0.6391104537692578,1.0,0.13024126457863103,True
+zi,Trump upset as US partners reject call for Hormuz warship escorts,1773709200,0.65,0.6391104537692578,1.0,0.13024126457863103,True
+zi,"Dow Futures Fall 100 Points , Oil Jumps Above $95 As US Allies Reject Trump Call To Escort Tankers In Hormuz",1773715500,0.63,0.6041666679625203,1.0,0.15668402675189366,True
+zi,"Trump is publicly pushing allies to reopen the Strait of Hormuz , but the backup plan on his desk requires US boots on Iranian soil",1773716400,0.6,0.5475000012958535,1.0,0.20475624882725257,True
+zi,Iran - Israel war : Trump seeks help to reopen Strait of Hormuz amid Iran stranglehold on shipping,1773720000,0.57,0.5558333345533332,1.0,0.19728402669401127,True
+zi,Trump upset as key allies shun call for Hormuz warship escorts,1773729900,0.62,0.6383333336738056,1.0,0.13080277753150282,True
+zi,US partners reject call for Hormuz warship escorts,1773730800,0.67,0.6775000003404724,1.0,0.10400624978039529,False
+zi,European Union rejects Trump calls for military deployments to reopen Strait of Hormuz,1773765000,0.6799999945599995,0.6641666817431702,1.0,0.11278401765139315,True
+zi,"France will not take part in operation to open Hormuz Strait , says Macron",1773770400,0.58,0.5719283821438558,1.0,0.1832453100139768,False
+zi,"France ready to join Strait of Hormuz ship escorts once situation  calmer , Macron says",1773775800,0.5169767380868036,0.5624840173952559,1.0,0.19142023503459477,True
+zi,Trump blasts NATO after allies rebuff his call to help reopen Strait of Hormuz,1773785700,0.628936735778841,0.6411836653633061,1.0,0.12874916200211192,True
+zi,"Iran closed the Strait of Hormuz three weeks after Trump launched the war , so Sen . Jon Husted went on Fox Business and blamed Biden for it",1773802800,0.55,0.5558333333333335,1.0,0.19728402777777762,False
+zi,Hormuz Reopening Looks Unlikely Without a Ceasefire in Iran War,1773813600,0.63,0.63,1.0,0.1369,False
+zi,Trump  must stop bombing Iran  before united kingdom helps reopen crucial Strait of Hormuz … as Starmer calls in lawyers to decide foreign policy again,1773825300,0.62,0.6208333333333333,1.0,0.1437673611111111,False
+zi,US extends deadline ordering Iran to reopen Strait of Hormuz or risk strikes on power plants,1774269900,0.56,0.5262520219990376,1.0,0.2244371466600003,True
+zi,"US wont strike Iran power plants for 5 days , extending Trump deadline on reopening Hormuz strait – Capital Gazette",1774272600,0.6,0.6104186881732013,1.0,0.15177359852468933,True
+zi,"US wont strike Iran power plants for 5 days , extending Trump deadline on reopening Hormuz strait – Trentonian",1774276200,0.55,0.5265236534193184,1.0,0.22417985077138972,True
+zi,"US wont strike Iran power plants for 5 days , extending deadline on reopening Hormuz strait",1774280700,0.56,0.5498569861393183,1.0,0.20262873292757785,True
+zi,"US wont strike Iran power plants for 5 days , extending Trump deadline on reopening Hormuz strait",1774282500,0.56,0.5498569861393183,1.0,0.20262873292757785,True
+zi,Donald Trump touts  very big present  from Iran as report suggests Strait of Hormuz to reopen for  non - hostile ships,1774385100,0.69,0.6558333809925649,1.0,0.11845066163900896,True
+zi,"Thirteen Americans are dead and the Strait of Hormuz is closed , but Trump just made sure Hegseth owns the decision that started it all",1774389600,0.7,0.7091666666666668,1.0,0.08458402777777768,False

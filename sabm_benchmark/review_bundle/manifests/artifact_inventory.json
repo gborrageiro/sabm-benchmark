@@ -2,13 +2,13 @@
   "artifacts": [
     {
       "classification": "git",
-      "description": "Scored 13-family panel specification",
+      "description": "Scored 15-family panel specification",
       "destination_class": "git",
-      "expected_sha256": "5cf8d5cf6f89d36be195e37ed73a6c85536715e8656578a1f1cd531bd0fcb696",
+      "expected_sha256": "80ffa45796557eac5b77f0ce080a7792134bc786949527de2f67f39b47dd6984",
       "manuscript_dependency": "manuscript-input",
       "name": "scored_panel_spec",
       "relative_path": "data/panels/tier2_panel_spec.csv",
-      "size_bytes": 2094
+      "size_bytes": 2479
     },
     {
       "classification": "git",
@@ -24,57 +24,57 @@
       "classification": "git",
       "description": "Unified Tier 3C heuristic selected panel",
       "destination_class": "git",
-      "expected_sha256": "1fe01f4d5290e44c38ca4e821e63de8c0e6dae66deef0c788775249612af0490",
+      "expected_sha256": "7cd64dabe4be237a2a8eb37c14862143985f9ecbf70066b29204f0baeb643ce7",
       "manuscript_dependency": "heuristic-output",
       "name": "heuristic_panel_selected_panel",
       "relative_path": "data/panels/heuristic_panel_selected_panel.csv",
-      "size_bytes": 3486
+      "size_bytes": 3552
     },
     {
       "classification": "git",
       "description": "Unified Tier 3C heuristic panel status",
       "destination_class": "git",
-      "expected_sha256": "c8fc3e4433aca4a8937e2c7d19a649d5b5607d7810cdd0f8575082f3b3f275cb",
+      "expected_sha256": "cf2b0a1b053498c825dc2a2ba03244935d22f18670676a5683c90bb9dd0f3a3d",
       "manuscript_dependency": "heuristic-output",
       "name": "heuristic_panel_panel_status",
       "relative_path": "data/panels/heuristic_panel_panel_status.csv",
-      "size_bytes": 4258
+      "size_bytes": 4468
     },
     {
       "classification": "git",
       "description": "Unified Tier 3C heuristic manuscript matrix",
       "destination_class": "git",
-      "expected_sha256": "ef4dde50b70bc0a4d2cacec2873c9fad507b66eaf8e1467913b31eae71826d91",
+      "expected_sha256": "00de4b1e26bfcf2882695ddd3e2d0f81859edd37340403dd6ec1d704ac6d269e",
       "manuscript_dependency": "heuristic-output",
       "name": "heuristic_panel_manuscript_matrix",
       "relative_path": "data/panels/heuristic_panel_manuscript_matrix.csv",
-      "size_bytes": 8856
+      "size_bytes": 10060
     },
     {
       "classification": "git",
       "description": "Unified Tier 3C heuristic benchmark summary",
       "destination_class": "git",
-      "expected_sha256": "09ea2fc1a990afa2ee2203e09e992c9938e1f855dc35ea5f4496402cb23f889e",
+      "expected_sha256": "99c0de094bfa983e0434a0aa2a54d0df7f1cbd01c3252857f29fe823470a0e3c",
       "manuscript_dependency": "heuristic-output",
       "name": "heuristic_panel_benchmark_summary",
       "relative_path": "data/panels/heuristic_panel_benchmark_summary.csv",
-      "size_bytes": 12126
+      "size_bytes": 14474
     },
     {
       "classification": "git",
       "description": "Frozen Tier 2 family condition matrix",
       "destination_class": "git",
-      "expected_sha256": "81563ce9b502dfdb1c08df7e75f88c839aa87679b15eb9a1b32dd99831c3cb9d",
+      "expected_sha256": "aa26cef81f06a1d019fdd2a9e0acdfd1b4ef7beea773674231916fe064b7693d",
       "manuscript_dependency": "manuscript-input",
       "name": "tier2_family_condition_matrix",
       "relative_path": "data/tier2/tier2_family_condition_matrix.csv",
-      "size_bytes": 8992
+      "size_bytes": 10440
     },
     {
       "classification": "git",
       "description": "Hormuz decoded fill tape used for the manuscript figures",
       "destination_class": "git",
-      "expected_sha256": "4acee50329e4ee095460ebaff8635e1336fb78a70d74c5e35ca8573124b2db25",
+      "expected_sha256": "bac8a15b98228f667f29d2bdfee0abd1d05e622471be9f0ef54285dbd5d94ec0",
       "manuscript_dependency": "figure-input",
       "name": "hormuz_replay_fills",
       "relative_path": "data/families/semantic/how-many-ships-transit-the-strait-of-hormuz-this-week-mar-10-16/how-many-ships-transit-the-strait-of-hormuz-this-week-mar-10-16_replay_fills.parquet",
@@ -234,11 +234,31 @@
       "classification": "git",
       "description": "Per-file provenance manifest for the public review bundle",
       "destination_class": "git",
-      "expected_sha256": "17118eafcdbf8da467a8bc5c4c0a300ddcefabe620d08211e9084f7017e2e361",
+      "expected_sha256": "b18ee25efa428059e5233e7b44faea2220b49c462b4c4d3354e21e6d7d405010",
       "manuscript_dependency": "manifest",
       "name": "bundle_provenance_manifest",
       "relative_path": "manifests/bundle_provenance.csv",
-      "size_bytes": 138200
+      "size_bytes": 162598
+    },
+    {
+      "classification": "git",
+      "destination_class": "git",
+      "manuscript_dependency": "table-input",
+      "name": "hormuz_end_march_summary",
+      "relative_path": "data/families/semantic/avg-of-ships-transiting-strait-of-hormuz-end-of-march/avg-of-ships-transiting-strait-of-hormuz-end-of-march_gpt-5-4-mini_replay_summary.csv",
+      "expected_sha256": "e8bc27ffc645360e7ae552075c7fd07f174f1a728b0b8c2623f4247e808d2609",
+      "size_bytes": 436,
+      "description": "Hormuz end-of-March average transit replay summary row"
+    },
+    {
+      "classification": "git",
+      "destination_class": "git",
+      "manuscript_dependency": "table-input",
+      "name": "hormuz_mar_17_23_summary",
+      "relative_path": "data/families/semantic/how-many-ships-transit-the-strait-of-hormuz-this-week-mar-17-23/how-many-ships-transit-the-strait-of-hormuz-this-week-mar-17-23_gpt-5-4-mini_replay_summary.csv",
+      "expected_sha256": "12e7d6a7400f7ebfe778f55cfc3174606d706ec9e1747fcab41ec94d2ffd835e",
+      "size_bytes": 407,
+      "description": "Hormuz Mar 17-23 weekly transit replay summary row"
     }
   ],
   "version": 2

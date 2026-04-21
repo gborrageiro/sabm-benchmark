@@ -21,6 +21,7 @@ class CaseMetadata:
 
     event_id: int
     event_title: str
+    inventory_label: str
     matched_cached_articles: int
     text_substrate: str
     role: str
@@ -30,6 +31,7 @@ CASE_METADATA = {
     "how-many-ships-transit-the-strait-of-hormuz-this-week-mar-10-16": CaseMetadata(
         event_id=256927,
         event_title="How many ships transit the Strait of Hormuz this week? (Mar 10-16)",
+        inventory_label="Hormuz weekly transit",
         matched_cached_articles=24593,
         text_substrate=(
             "24,593 matched articles; 76 retained directional disclosures; 73 eligible "
@@ -37,9 +39,32 @@ CASE_METADATA = {
         ),
         role="Direct semantic-win core row",
     ),
+    "avg-of-ships-transiting-strait-of-hormuz-end-of-march": CaseMetadata(
+        event_id=257025,
+        event_title="Avg. # of ships transiting Strait of Hormuz end of March?",
+        inventory_label="Hormuz end-March average transit",
+        matched_cached_articles=24593,
+        text_substrate=(
+            "24,593 matched articles; 86 retained directional disclosures; 83 eligible "
+            "forecast windows"
+        ),
+        role="Direct semantic-win extension row",
+    ),
+    "how-many-ships-transit-the-strait-of-hormuz-this-week-mar-17-23": CaseMetadata(
+        event_id=277885,
+        event_title="How many ships transit the Strait of Hormuz this week? (Mar 17-23)",
+        inventory_label="Hormuz weekly transit (Mar. 17-23)",
+        matched_cached_articles=24593,
+        text_substrate=(
+            "24,593 matched articles; 45 retained directional disclosures; 19 eligible "
+            "forecast windows"
+        ),
+        role="Direct semantic-win extension row",
+    ),
     "military-action-against-iran-ends-on": CaseMetadata(
         event_id=258891,
         event_title="Military action against Iran ends on...?",
+        inventory_label="Military action duration",
         matched_cached_articles=24593,
         text_substrate="24,593 matched articles; 180 retained directional headlines",
         role="Direct high-activity near-parity row",
@@ -47,6 +72,7 @@ CASE_METADATA = {
     "what-will-crude-oil-cl-settle-at-in-march": CaseMetadata(
         event_id=242350,
         event_title="What will Crude Oil (CL) settle at in March?",
+        inventory_label="March crude oil settlement",
         matched_cached_articles=24593,
         text_substrate="24,593 matched articles; 214 retained directional headlines",
         role="Spillover parity row with semantic Brier edge",
@@ -54,6 +80,7 @@ CASE_METADATA = {
     "vietnam-communist-party-general-secretary-election": CaseMetadata(
         event_id=160345,
         event_title="Vietnam Communist Party General Secretary Election",
+        inventory_label="Vietnam general secretary",
         matched_cached_articles=502,
         text_substrate="502 matched articles; 12 directional headlines",
         role="External parity row",
@@ -61,6 +88,7 @@ CASE_METADATA = {
     "texas-house-special-election-winner": CaseMetadata(
         event_id=41298,
         event_title="Texas House Special Election Winner",
+        inventory_label="Texas House special election",
         matched_cached_articles=164,
         text_substrate="164 matched articles; 9 directional headlines",
         role="Small supplementary parity row",
@@ -68,6 +96,7 @@ CASE_METADATA = {
     "fed-decision-in-december": CaseMetadata(
         event_id=35090,
         event_title="Fed decision in December?",
+        inventory_label="Fed Dec. 2025 decision",
         matched_cached_articles=1479,
         text_substrate="1,479 cached articles; 25 directional windows",
         role="Macro-policy parity boundary row",
@@ -75,6 +104,7 @@ CASE_METADATA = {
     "fed-decision-in-january": CaseMetadata(
         event_id=45883,
         event_title="Fed decision in January?",
+        inventory_label="Fed Jan. 2026 decision",
         matched_cached_articles=1660,
         text_substrate="1,660 cached articles; 18 directional windows",
         role="Macro-policy stress-parity row",
@@ -82,6 +112,7 @@ CASE_METADATA = {
     "portugal-presidential-election": CaseMetadata(
         event_id=34587,
         event_title="Portugal Presidential Election",
+        inventory_label="Portugal presidential election",
         matched_cached_articles=356,
         text_substrate="356 matched articles; 2 late directional headlines",
         role="Late-information no-trade boundary",
@@ -89,6 +120,7 @@ CASE_METADATA = {
     "what-day-will-trump-announce-fed-chair-nominee": CaseMetadata(
         event_id=139379,
         event_title="What day will Trump announce Fed Chair nominee?",
+        inventory_label="Fed Chair nominee date",
         matched_cached_articles=8685,
         text_substrate="8,685 matched articles; 1 retained directional disclosure",
         role="Single-headline abstention boundary",
@@ -96,6 +128,7 @@ CASE_METADATA = {
     "portugal-presidential-election-1st-round-winner": CaseMetadata(
         event_id=96539,
         event_title="Portugal Presidential Election: 1st Round Winner",
+        inventory_label="Portugal 1st-round winner",
         matched_cached_articles=363,
         text_substrate="363 matched articles; 2 retained directional headlines",
         role="First-round abstention boundary",
@@ -103,6 +136,7 @@ CASE_METADATA = {
     "which-party-holds-the-most-seats-after-argentina-deputies-election": CaseMetadata(
         event_id=17819,
         event_title="Which party holds the most seats after Argentina Deputies Election?",
+        inventory_label="Argentina deputies most seats",
         matched_cached_articles=60,
         text_substrate="60 matched articles; 2 retained directional headlines",
         role="Election abstention boundary",
@@ -110,6 +144,7 @@ CASE_METADATA = {
     "portugal-presidential-election-1st-round-2nd-place": CaseMetadata(
         event_id=96544,
         event_title="Portugal Presidential Election: 1st Round 2nd Place",
+        inventory_label="Portugal 1st-round 2nd place",
         matched_cached_articles=399,
         text_substrate="399 matched articles; 2 retained directional headlines",
         role="First-round abstention boundary",
@@ -117,6 +152,7 @@ CASE_METADATA = {
     "how-many-dissent-at-the-next-fed-meeting-265": CaseMetadata(
         event_id=67950,
         event_title="How many dissent at the next Fed meeting?",
+        inventory_label="Fed dissent count",
         matched_cached_articles=8504,
         text_substrate="8,504 cached articles; 39 directional windows",
         role="Direct support parity row",
@@ -125,6 +161,8 @@ CASE_METADATA = {
 
 INVENTORY_ORDER = [
     "how-many-ships-transit-the-strait-of-hormuz-this-week-mar-10-16",
+    "how-many-ships-transit-the-strait-of-hormuz-this-week-mar-17-23",
+    "avg-of-ships-transiting-strait-of-hormuz-end-of-march",
     "military-action-against-iran-ends-on",
     "what-will-crude-oil-cl-settle-at-in-march",
     "vietnam-communist-party-general-secretary-election",
@@ -372,7 +410,7 @@ def write_extended_data_family_inventory(
         )
         rows.append(
             {
-                "case_label": metadata.event_title,
+                "case_label": metadata.inventory_label,
                 "text_substrate": metadata.text_substrate,
                 "replay_outcome": replay_outcome,
                 "role": metadata.role,
@@ -533,12 +571,16 @@ def write_role_evidence_summary(
     frame = pd.DataFrame(
         [
             {
-                "role": "Direct semantic win",
-                "comparator_pattern": direct_semantic_win,
+                "role": "Direct semantic-positive cluster",
+                "comparator_pattern": (
+                    "Representative Mar. 10-16 row: "
+                    f"{direct_semantic_win}. Additional direct wins: Mar. 17-23 and "
+                    "end-of-March average transit; see Extended Data Table 1."
+                ),
                 "interpretation": (
-                    "Shipping-disruption row where translating blockade risk into "
-                    "shipping, oil, and inflation channels adds value beyond the "
-                    "shared scaffold."
+                    "Three direct Hormuz shipping rows clear the joint PnL+Brier "
+                    "criterion, so the positive evidence is now a small within-domain "
+                    "cluster rather than a single anecdote."
                 ),
             },
             {

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import csv
 import tempfile
 import unittest
 from pathlib import Path
@@ -125,6 +126,47 @@ class ReviewWorkflowTests(unittest.TestCase):
                     / "hormuz_cumulative_pnl.png"
                 ).exists()
             )
+            extended_table = (
+                contract.output_root
+                / "outputs"
+                / "tables"
+                / "extended_data_table_1_family_inventory.csv"
+            )
+            self.assertTrue(extended_table.exists())
+            extended_text = extended_table.read_text(encoding="utf-8")
+            self.assertIn(
+                "Hormuz weekly transit (Mar. 17-23)",
+                extended_text,
+            )
+            self.assertIn("Hormuz end-March average transit", extended_text)
+
+    def test_review_bundle_panel_spec_uses_relative_artifact_dirs(self) -> None:
+        """The bundled panel spec should not contain machine-local artifact paths."""
+
+        panel_spec_path = (
+            default_review_bundle_root() / "data" / "panels" / "tier2_panel_spec.csv"
+        )
+        with panel_spec_path.open("r", encoding="utf-8", newline="") as handle:
+            rows = list(csv.DictReader(handle))
+
+        self.assertTrue(
+            any(
+                row["event_slug"]
+                == "avg-of-ships-transiting-strait-of-hormuz-end-of-march"
+                for row in rows
+            )
+        )
+        self.assertTrue(
+            any(
+                row["event_slug"]
+                == "how-many-ships-transit-the-strait-of-hormuz-this-week-mar-17-23"
+                for row in rows
+            )
+        )
+        for row in rows:
+            artifact_dir = row["artifact_dir"]
+            self.assertFalse(artifact_dir.startswith("/"))
+            self.assertNotIn("/Users/", artifact_dir)
 
 
 if __name__ == "__main__":
