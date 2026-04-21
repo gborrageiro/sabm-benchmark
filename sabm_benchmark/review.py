@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -118,6 +119,31 @@ def _validate_relative_bundle_path(name: str, path_text: str) -> ValidationCheck
     return ValidationCheck(name, "ok", f"Bundle path {path_text} is relative.")
 
 
+def _validate_embedded_metadata_paths(source_path: Path) -> list[ValidationCheck]:
+    if source_path.name != "run_metadata.json":
+        return []
+
+    payload = json.loads(source_path.read_text(encoding="utf-8"))
+    artifact_paths = payload.get("artifact_paths")
+    if not isinstance(artifact_paths, dict):
+        return []
+
+    checks: list[ValidationCheck] = []
+    for artifact_name, artifact_path in artifact_paths.items():
+        checks.append(
+            _validate_relative_bundle_path(
+                f"{source_path.parent.name}_{artifact_name}_metadata_path",
+                str(artifact_path),
+            )
+        )
+    return checks
+
+
+def _portable_report_path(path: Path) -> str:
+    repo_root = Path(__file__).resolve().parents[1]
+    return Path(os.path.relpath(path.resolve(), repo_root)).as_posix()
+
+
 def validate_bundle(contract: ReviewContract) -> list[ValidationCheck]:
     """Validate the review-bundle inputs and any already-built outputs."""
 
@@ -185,6 +211,7 @@ def validate_bundle(contract: ReviewContract) -> list[ValidationCheck]:
                 f"{artifact.classification}: {checksum_check.message}",
             )
         )
+        checks.extend(_validate_embedded_metadata_paths(source_path))
 
     for output in load_output_map(contract.output_map_path):
         path_check = _validate_relative_bundle_path(
@@ -306,8 +333,8 @@ def rebuild_outputs(contract: ReviewContract) -> list[ValidationCheck]:
         checks.append(_build_output(contract, output, inventory))
 
     build_report = {
-        "bundle_root": str(contract.bundle_root),
-        "output_root": str(contract.output_root),
+        "bundle_root": _portable_report_path(contract.bundle_root),
+        "output_root": _portable_report_path(contract.output_root),
         "outputs": [
             {
                 "name": output.name,

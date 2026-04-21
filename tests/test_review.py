@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import csv
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -45,6 +46,11 @@ class ReviewWorkflowTests(unittest.TestCase):
             self.assertTrue(
                 (output_root / "outputs" / "figures" / "hormuz_quickcheck.png").exists()
             )
+            report_path = output_root / "review_build_report.json"
+            self.assertTrue(report_path.exists())
+            report_payload = json.loads(report_path.read_text(encoding="utf-8"))
+            self.assertFalse(Path(report_payload["bundle_root"]).is_absolute())
+            self.assertFalse(Path(report_payload["output_root"]).is_absolute())
 
     def test_validate_bundle_reports_inventory_and_prompt(self) -> None:
         """Validation should report the prompt and sample artifacts as present."""
@@ -166,7 +172,7 @@ class ReviewWorkflowTests(unittest.TestCase):
         for row in rows:
             artifact_dir = row["artifact_dir"]
             self.assertFalse(artifact_dir.startswith("/"))
-            self.assertNotIn("/Users/", artifact_dir)
+            self.assertFalse(Path(artifact_dir).is_absolute())
 
 
 if __name__ == "__main__":
