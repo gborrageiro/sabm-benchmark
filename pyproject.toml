@@ -8,12 +8,6 @@ version = "0.1.0"
 description = "Public reference implementation of the Semantic Agent-Based Modelling benchmark"
 readme = "README.md"
 requires-python = ">=3.13"
-authors = [
-    { name = "Gabriel Borrageiro", email = "gabrielborrageiro@gmail.com" },
-]
-maintainers = [
-    { name = "Gabriel Borrageiro", email = "gabrielborrageiro@gmail.com" },
-]
 keywords = ["benchmark", "prediction markets", "semantic agents", "NMI"]
 classifiers = [
     "Development Status :: 3 - Alpha",
