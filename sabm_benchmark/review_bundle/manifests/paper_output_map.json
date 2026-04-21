@@ -190,7 +190,7 @@
     },
     {
       "description": "Per-file provenance manifest for the public review bundle",
-      "expected_sha256": "b18ee25efa428059e5233e7b44faea2220b49c462b4c4d3354e21e6d7d405010",
+      "expected_sha256": "7f3198904671fcaef1681f0094613ec9be44e56137908ad603b97eac43349ed2",
       "kind": "copy",
       "name": "bundle_provenance_manifest",
       "output_path": "outputs/manifests/bundle_provenance.csv",
